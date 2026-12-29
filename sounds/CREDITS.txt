@@ -1,0 +1,225 @@
+ENDLESS ROAD   /   ЗВУК ДВИГАТЕЛЕЙ
+
+Распакуйте ZIP целиком. В одном каталоге должны остаться index.html и папка sounds.
+Для GitHub Pages положите оба элемента в каталог публикации. Устаревшие звуковые
+файлы из предыдущей сборки не нужны. Если в настройках был импортирован свой
+звук автомобиля или профиля, он по-прежнему имеет приоритет.
+
+Первые четыре автомобиля сохраняют прежнее звучание. Для остальных используются
+стереозаписи с отдельными участками для тяги, сброса газа и ровных оборотов.
+Разгон воспроизводится в исходном темпе. При смене передачи или отпускании газа
+игра плавно прерывает фрагмент. На ровных оборотах используются петли с мягким
+стыком. Громкость зависит от нагрузки, тюнинга, положения камеры и настроек.
+Часть записей принадлежит машинам с близкими по звучанию двигателями. Обороты,
+комплектация и год выпуска источника могут отличаться от модели в игре.
+
+СОДЕРЖАНИЕ ДЕМО  /  по 9 секунд, машины по порядку в гараже
+
+00:00   ВАЗ-2107   /   vaz2107.js
+  Холостой ход — Lada 2101
+  Разгон — Lada 2101
+  Сброс газа — Lada 2101
+  Ровный ход — Lada 2101
+
+00:09   Daewoo Matiz   /   matiz.js
+  Холостой ход — Volkswagen I3
+  Разгон — Volkswagen up! GTI, Volkswagen Lupo 1.0, Honda Jazz
+  Сброс газа — Volkswagen Lupo 1.0
+  Ровный ход — Volkswagen Lupo 1.0, Honda Jazz
+
+00:18   Lada Priora   /   priora.js
+  Холостой ход — Renault Duster
+  Разгон — Renault Clio IV RS Trophy
+  Сброс газа — Peugeot 308
+  Ровный ход — Peugeot 308, Renault Clio IV RS Trophy
+
+00:27   VW Golf GTI   /   golf.js
+  Холостой ход — VW Jetta 1990
+  Разгон — Volkswagen Golf Mk8 with Armytrix exhaust
+  Сброс газа — Volkswagen Golf Mk8 with Armytrix exhaust
+  Ровный ход — Volkswagen Golf Mk8 with Armytrix exhaust
+
+00:36   Ford Focus ST   /   focus.js
+  Холостой ход — Saturn Vue
+  Разгон — Ford Focus ST
+  Сброс газа — Ford Focus ST
+  Ровный ход — Ford Focus ST
+
+00:45   VW Passat B5.5   /   passat.js
+  Холостой ход — VW Jetta 1990
+  Разгон — Škoda Octavia with modified exhaust, Honda Accord
+  Сброс газа — Škoda Octavia with modified exhaust
+  Ровный ход — Škoda Octavia with modified exhaust, Honda Accord
+
+00:54   Toyota Camry 3.5   /   camry.js
+  Холостой ход — Porsche Cayenne V6
+  Разгон — Nissan 370Z Nismo with Armytrix exhaust, Renault Laguna II V6
+  Сброс газа — Renault Laguna II V6
+  Ровный ход — Pontiac Fiero, Nissan 370Z Nismo with Armytrix exhaust
+
+01:03   Cadillac Escalade 2008   /   escalade.js
+  Холостой ход — Cadillac CTS-V
+  Разгон — Lexus LS400
+  Сброс газа — Chevrolet Caprice V8
+  Ровный ход — Chevrolet Caprice V8, Lexus LS400
+
+01:12   Nissan Skyline GT-R R34   /   skyline_r34.js
+  Холостой ход — Nissan Skyline R34
+  Разгон — Nissan Skyline R34
+  Сброс газа — Nissan Skyline R34
+  Ровный ход — Nissan Skyline R34
+
+01:21   Alfa Romeo Giulia Quadrifoglio   /   giulia.js
+  Холостой ход — Alfa Romeo Giulia Quadrifoglio with Ragazzon exhaust
+  Разгон — Alfa Romeo Giulia Quadrifoglio with Ragazzon exhaust, Nissan 370Z Nismo with Armytrix exhaust
+  Сброс газа — Alfa Romeo Giulia Quadrifoglio with Ragazzon exhaust
+  Ровный ход — Alfa Romeo Giulia Quadrifoglio with Ragazzon exhaust, Nissan 370Z Nismo with Armytrix exhaust
+
+01:30   Chevrolet Corvette C5   /   corvette_c5.js
+  Холостой ход — Chevrolet Corvette C6 Z06
+  Разгон — Chevrolet Corvette C6 Z06
+  Сброс газа — Chevrolet Corvette C6 Z06
+  Ровный ход — Chevrolet Caprice V8, Holden V8 Supercharged
+
+01:39   Dodge Challenger Hellcat   /   challenger.js
+  Холостой ход — Chevrolet Caprice V8
+  Разгон — Holden V8 Supercharged
+  Сброс газа — Holden V8 Supercharged
+  Ровный ход — Holden V8 Supercharged
+
+01:48   Rolls-Royce Cullinan   /   cullinan.js
+  Холостой ход — BMW M70 V12
+  Разгон — Aston Martin Vanquish, Ferrari 599 GTB Fiorano
+  Сброс газа — Ferrari 599 GTB Fiorano
+  Ровный ход — Ferrari 599 GTB Fiorano
+
+01:57   Porsche 911 Spyder   /   porsche_spyder.js
+  Холостой ход — Porsche 911 SC
+  Разгон — Porsche 911 GT3 RS
+  Сброс газа — Porsche 911 GT3 RS
+  Ровный ход — Porsche 911 GT3 RS
+
+02:06   Lamborghini Aventador   /   aventador.js
+  Холостой ход — Lamborghini Aventador SV
+  Разгон — Lamborghini Aventador
+  Сброс газа — Lamborghini Aventador
+  Ровный ход — Lamborghini Aventador, Ferrari 599 GTB Fiorano
+
+ЭФФЕКТЫ  /  effects.js
+Механизм выбора передачи — Mihacappy, gearselect.wav (CC0)
+https://freesound.org/people/Mihacappy/sounds/827343/
+Сброс наддува — nick7100, Peugeot 406 Turbo HKS, фрагменты bov1 и bov2.
+Хлопки выхлопа — craigsmith, фрагменты bf1 и bf2.
+
+АТРИБУЦИЯ
+Записи обрезаны, нормализованы, обработаны эквалайзером и сведены.
+Для петель совмещены края. Звук упакован в MP3 внутри скриптов для запуска
+с локального диска и с веб-сервера. Указанные условия сохраняются для
+соответствующих фрагментов, включая обработанные фрагменты CC BY-SA.
+
+Wikimedia Commons / CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+9000 Giri • Elaborazioni Auto Sportive — Alfa Romeo Giulia Quadrifoglio with Ragazzon exhaust - engine and exhaust sound (YouTube rRDq2o21i g).opus
+https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_Quadrifoglio_with_Ragazzon_exhaust_-_engine_and_exhaust_sound_(YouTube_rRDq2o21i_g).opus
+
+Super Cars for you — Lamborghini Aventador - engine and exhaust sound (YouTube oMKxhIcSmZs).opus
+https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_-_engine_and_exhaust_sound_(YouTube_oMKxhIcSmZs).opus
+
+Neighborhood Car Reviews — Chevrolet Corvette C6 Z06 - engine and exhaust sound (YouTube N3I-54kjT7I).opus
+https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C6_Z06_-_engine_and_exhaust_sound_(YouTube_N3I-54kjT7I).opus
+
+Whiep — Cadillac CTS-V - engine and exhaust sound (YouTube Hy 3QD QdCg).opus
+https://commons.wikimedia.org/wiki/File:Cadillac_CTS-V_-_engine_and_exhaust_sound_(YouTube_Hy_3QD_QdCg).opus
+
+Adrien's Garage — Ford Focus ST - engine and exhaust sound (YouTube BHisGu-3uz8).opus
+https://commons.wikimedia.org/wiki/File:Ford_Focus_ST_-_engine_and_exhaust_sound_(YouTube_BHisGu-3uz8).opus
+
+ARMYTRIX OFFICIAL SECOND CHANNEL — Volkswagen Golf Mk8 with Armytrix exhaust - engine and exhaust sound (YouTube RX2MS23ui1A).opus
+https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Mk8_with_Armytrix_exhaust_-_engine_and_exhaust_sound_(YouTube_RX2MS23ui1A).opus
+
+Supercars67 — Porsche 911 GT3 RS - engine and exhaust sound (YouTube 1t2wz1iLHJ4).opus
+https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS_-_engine_and_exhaust_sound_(YouTube_1t2wz1iLHJ4).opus
+
+Adrian _ (Adrijen) — Lada 2101 - engine and exhaust sound (YouTube yh69aBgYD30).opus
+https://commons.wikimedia.org/wiki/File:Lada_2101_-_engine_and_exhaust_sound_(YouTube_yh69aBgYD30).opus
+
+ApelSINKA — Nissan Skyline R34 - engine and exhaust sound (YouTube 2L4tuUZNQ Q).opus
+https://commons.wikimedia.org/wiki/File:Nissan_Skyline_R34_-_engine_and_exhaust_sound_(YouTube_2L4tuUZNQ_Q).opus
+
+Sound Effects HD Indie Studios — Volkswagen Lupo 1.0 - engine and exhaust sound (YouTube vot9lCt -bE).opus
+https://commons.wikimedia.org/wiki/File:Volkswagen_Lupo_1.0_-_engine_and_exhaust_sound_(YouTube_vot9lCt_-bE).opus
+
+djindoe — Honda Accord - engine and exhaust sound (YouTube rO67a1hqacY).opus
+https://commons.wikimedia.org/wiki/File:Honda_Accord_-_engine_and_exhaust_sound_(YouTube_rO67a1hqacY).opus
+
+Vasilis Ag — Honda Jazz - engine and exhaust sound (YouTube 1sORWeClP4o).opus
+https://commons.wikimedia.org/wiki/File:Honda_Jazz_-_engine_and_exhaust_sound_(YouTube_1sORWeClP4o).opus
+
+DriveNation — Ferrari 599 GTB Fiorano - engine and exhaust sound (YouTube pUh70jNVyFk).opus
+https://commons.wikimedia.org/wiki/File:Ferrari_599_GTB_Fiorano_-_engine_and_exhaust_sound_(YouTube_pUh70jNVyFk).opus
+
+Alfisti J — Aston Martin Vanquish - engine and exhaust sound (YouTube pGhiKHYvHEI).opus
+https://commons.wikimedia.org/wiki/File:Aston_Martin_Vanquish_-_engine_and_exhaust_sound_(YouTube_pGhiKHYvHEI).opus
+
+Ultravihlop — Škoda Octavia with modified exhaust - engine and exhaust sound (YouTube DYJ8H8aOf5s).opus
+https://commons.wikimedia.org/wiki/File:Škoda_Octavia_with_modified_exhaust_-_engine_and_exhaust_sound_(YouTube_DYJ8H8aOf5s).opus
+
+ARMYTRIX OFFICIAL SECOND CHANNEL — Nissan 370Z Nismo with Armytrix exhaust - engine and exhaust sound (YouTube GAPXwKLe8A0).opus
+https://commons.wikimedia.org/wiki/File:Nissan_370Z_Nismo_with_Armytrix_exhaust_-_engine_and_exhaust_sound_(YouTube_GAPXwKLe8A0).opus
+
+MacArony — Lexus LS400 - engine and exhaust sound (YouTube--vQft0xlHOY).opus
+https://commons.wikimedia.org/wiki/File:Lexus_LS400_-_engine_and_exhaust_sound_(YouTube--vQft0xlHOY).opus
+
+Luciano's Classics — Pontiac Fiero - engine and exhaust sound (YouTube- gEqUYRBjsw).opus
+https://commons.wikimedia.org/wiki/File:Pontiac_Fiero_-_engine_and_exhaust_sound_(YouTube-_gEqUYRBjsw).opus
+
+Abakab — Renault Laguna II V6 - engine and exhaust sound (YouTube F9eJ7lo4Zno).opus
+https://commons.wikimedia.org/wiki/File:Renault_Laguna_II_V6_-_engine_and_exhaust_sound_(YouTube_F9eJ7lo4Zno).opus
+
+Calvin MotorSport — Renault Clio IV RS Trophy - engine and exhaust sound (YouTube hNI zoxQ0qo).opus
+https://commons.wikimedia.org/wiki/File:Renault_Clio_IV_RS_Trophy_-_engine_and_exhaust_sound_(YouTube_hNI_zoxQ0qo).opus
+
+Chester Ng — Lamborghini Aventador SV - engine and exhaust sound (YouTube rhVwG9PpGgQ).opus
+https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SV_-_engine_and_exhaust_sound_(YouTube_rhVwG9PpGgQ).opus
+
+Supercars67 — Volkswagen up! GTI - engine and exhaust sound (YouTube X5nj5rDeoJI).opus
+https://commons.wikimedia.org/wiki/File:Volkswagen_up!_GTI_-_engine_and_exhaust_sound_(YouTube_X5nj5rDeoJI).opus
+
+https://github.com/vovche/city/tree/main/app/public/assets/engines
+CC BY 3.0
+jetta.wav (121.30–123.92)
+  VITO'S GARAGE, "Classic 1990 Volkswagen Jetta Cold Start & Test-Drive After 3 Months!"
+  https://commons.wikimedia.org/wiki/File:Volkswagen_Jetta_-_engine_and_exhaust_sound_(YouTube_ogWVXLrOlRs).opus
+CC0 1.0
+duster.wav (17.95–19.84)
+  semenov_nick, "00_Renault_duster_Exaust_3times_outdoor.wav"
+  https://freesound.org/people/semenov_nick/sounds/380719/
+
+Freesound / CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Nox_Sound — Peugeot 308
+https://freesound.org/people/Nox_Sound/sounds/522221/
+romanholtwick — Chevrolet Caprice V8
+https://freesound.org/people/romanholtwick/sounds/391671/
+Ears68 — Holden V8 Supercharged
+https://freesound.org/people/Ears68/sounds/177184/
+
+Подготовленные фрагменты из https://github.com/Jxstrr0/350Chev/tree/main/sounds
+
+`i3_idle.mp3` • Volkswagen 3-cylinder engine start and idle • rodrigocswm • [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) • [Freesound (HQ preview MP3)](https://freesound.org/people/rodrigocswm/sounds/584878/)
+
+`i4_idle.mp3` • 2004 Saturn Vue engine start and idle (I4) • tbsounddesigns • [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) • [Freesound (HQ preview MP3)](https://freesound.org/people/tbsounddesigns/sounds/405322/)
+
+`v6_idle.mp3` • 2019 Porsche Cayenne idling (V6) • Robo9418 • [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) • [Freesound (HQ preview MP3)](https://freesound.org/people/Robo9418/sounds/840317/)
+
+`v8x57_rev.mp3`, `v8x57_idle.mp3` • Chevrolet Caprice V8 at different speeds • romanholtwick • [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) • [Freesound (HQ preview MP3)](https://freesound.org/people/romanholtwick/sounds/391671/)
+
+`v12_idle.mp3` • BMW M70 V12 idling • Johannes Maximilian • [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) • [Wikimedia Commons (Wikimedia MP3 transcode of the original)](https://commons.wikimedia.org/wiki/File:M70.ogg)
+
+`bov1.mp3`, `bov2.mp3`, `bov3.mp3`, `bov4.mp3` • Peugeot 406 Turbo with an HKS blow-off valve • nick7100 (YouTube) • [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) • [Wikimedia Commons (the original upload)](https://commons.wikimedia.org/wiki/File:Peugeot_406_Turbo_(turbocharged,_HKS_blow-off_valve)_-_engine_and_exhaust_sound_(YouTube_kx0Tvu4_K04).opus)
+
+`bf1.mp3`, `bf2.mp3`, `bf3.mp3`, `bf4.mp3` • Car backfires, reverberant • craigsmith • [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) • [Freesound (HQ preview MP3)](https://freesound.org/people/craigsmith/sounds/675723/)
+
+Sonniss GDC Game Audio Bundle • в составе игры
+https://github.com/SamarthPD-21/Revheadz/blob/main/credits.json
+Pole Position Production — Porsche 911 SC 1981 - onboard driving at constant rpms, exhausts (Sonniss GDC 2016 Game Audio Bundle)
