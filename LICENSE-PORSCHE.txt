@@ -1,0 +1,15 @@
+Porsche prototype model — attribution and license
+
+Original model: "(FREE) Porsche 911 Carrera 4S"
+Author: Lionsharp Studios / Karol Miklas
+Original: https://sketchfab.com/3d-models/free-porsche-911-carrera-4s-d01b254483794de3819786d93e0e1ebf
+Authorized GLB source: https://developer.playcanvas.com/user-manual/web-components/loading-models/
+Original model and this adaptation: Creative Commons Attribution-ShareAlike 4.0 International
+License: https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes: removal of redundant clearcoat shell, geometry simplification, Targa-style roof conversion,
+custom visible cockpit and detailed left-hand-drive salon, material changes, wheel and brake separation, garage/gameplay level-of-detail meshes.
+The included Porsche-model-CC-BY-SA.glb contains the adapted model in a separately reusable form and is licensed
+under CC BY-SA 4.0. Other game code and assets are not relicensed by this notice.
+Porsche vehicle design, name and trademarks are associated with their respective rights holders.
+This prototype is not an official Porsche product or endorsed by Porsche AG.

@@ -1,0 +1,1630 @@
+{
+  "vaz2107": {
+    "id": "vaz2107",
+    "garage": "vaz2107-garage-mirrors.glb",
+    "race": "vaz2107-race-mirrors.glb",
+    "source": "https://sketchfab.com/3d-models/old-car-vaz-2107-91270dab9d1a47c7ba7ffaaf8c8b0beb",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-134/91270dab9d1a47c7ba7ffaaf8c8b0beb.glb",
+    "author": "Arkady Gribachev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "triangles": {
+      "garage": 19905,
+      "race": 18369
+    },
+    "axis": "glTF Y-up, front -Z, x<0 driver's side",
+    "wheelCenters": {
+      "FL": [
+        -0.68454,
+        0.29,
+        -1.212
+      ],
+      "FR": [
+        0.68454,
+        0.29,
+        -1.212
+      ],
+      "RL": [
+        -0.68454,
+        0.29,
+        1.212
+      ],
+      "RR": [
+        0.68454,
+        0.29,
+        1.212
+      ]
+    },
+    "wheelBase": 2.424,
+    "wheelRadius": 0.29,
+    "windshield": {
+      "lower": [
+        0.966,
+        -0.761
+      ],
+      "upper": [
+        1.366,
+        -0.365
+      ],
+      "halfWidth": 0.676
+    },
+    "driverEye": [
+      -0.33,
+      1.21,
+      0.16
+    ],
+    "paint": "paint",
+    "windows": "window",
+    "cabinPrefix": "cabin_",
+    "wheelPrefix": "WHEEL_",
+    "notes": "Source author provided mesh with stock steel wheels and factory seats. Nodes are explicit wheel pivots. Garage and race share already mobile-sized original geometry; textures optimized to 1024 max and neutralized body paint map. Original GLB metadata explicitly confirms license.",
+    "mirror": {
+      "node": "mirror_glass_FL",
+      "material": "mirror_glass_FL",
+      "center": [
+        -0.782882809638977,
+        1.0301237106323242,
+        -0.5137438774108887
+      ],
+      "min": [
+        -0.8443237543106079,
+        0.9906728267669678,
+        -0.5256073474884033
+      ],
+      "max": [
+        -0.7214418649673462,
+        1.0695747137069702,
+        -0.5018804669380188
+      ],
+      "width": 0.12515160242278678,
+      "height": 0.07890188694000244,
+      "normal": [
+        0.18958888947963715,
+        -5.539429253076378e-07,
+        0.9818636178970337
+      ],
+      "triangles": 10
+    },
+    "mirrors": {
+      "FL": {
+        "node": "mirror_glass_FL",
+        "material": "mirror_glass_FL",
+        "center": [
+          -0.782882809638977,
+          1.0301237106323242,
+          -0.5137438774108887
+        ],
+        "min": [
+          -0.8443237543106079,
+          0.9906728267669678,
+          -0.5256073474884033
+        ],
+        "max": [
+          -0.7214418649673462,
+          1.0695747137069702,
+          -0.5018804669380188
+        ],
+        "width": 0.12515160242278678,
+        "height": 0.07890188694000244,
+        "normal": [
+          0.18958888947963715,
+          -5.539429253076378e-07,
+          0.9818636178970337
+        ],
+        "triangles": 10
+      },
+      "FR": {
+        "node": "mirror_glass_FR",
+        "material": "mirror_glass_FR",
+        "center": [
+          0.7828824520111084,
+          1.0301237106323242,
+          -0.5137438774108887
+        ],
+        "min": [
+          0.7214415073394775,
+          0.9906728267669678,
+          -0.5256073474884033
+        ],
+        "max": [
+          0.8443233966827393,
+          1.0695747137069702,
+          -0.5018804669380188
+        ],
+        "width": 0.1251516024229219,
+        "height": 0.07890188694000244,
+        "normal": [
+          -0.18958859145641327,
+          -5.540866254705179e-07,
+          0.9818636178970337
+        ],
+        "triangles": 10
+      }
+    },
+    "garageMirrors": "vaz2107-garage-mirrors.glb",
+    "raceMirrors": "vaz2107-race-mirrors.glb",
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "raceOptimizationV65": {
+      "before": 19905,
+      "after": 18369,
+      "notes": "Race only: attribute-aware conservative mesh simplification; original garage GLB, materials, wheel transforms and mirror surfaces preserved."
+    }
+  },
+  "priora": {
+    "id": "priora",
+    "garage": "priora-garage-mirrors.glb",
+    "race": "priora-race-mirrors.glb",
+    "source": "https://getoutlines.com/blueprints/5327/2007-lada-priora-2170-sedan-blueprints",
+    "author": "Original model created for The Endless Road",
+    "license": "Original commissioned game asset; no third-party mesh",
+    "triangles": {
+      "garage": 55458,
+      "race": 34827
+    },
+    "axis": "glTF Y-up, front -Z, x<0 driver's side",
+    "wheelCenters": {
+      "FL": [
+        -0.705,
+        0.3,
+        -1.246
+      ],
+      "FR": [
+        0.705,
+        0.3,
+        -1.246
+      ],
+      "RL": [
+        -0.69,
+        0.3,
+        1.246
+      ],
+      "RR": [
+        0.69,
+        0.3,
+        1.246
+      ]
+    },
+    "wheelBase": 2.492,
+    "wheelRadius": 0.3,
+    "windshield": {
+      "lower": [
+        0.934,
+        -0.969
+      ],
+      "upper": [
+        1.371,
+        -0.295
+      ],
+      "halfWidth": 0.701
+    },
+    "driverEye": [
+      -0.33,
+      1.205,
+      0.18
+    ],
+    "mirror": {
+      "node": "mirror_glass_FL",
+      "material": "mirror_glass_FL",
+      "center": [
+        -0.8550000190734863,
+        1.0099999904632568,
+        -0.6520000100135803
+      ],
+      "min": [
+        -0.9210000038146973,
+        0.9729999899864197,
+        -0.6520000100135803
+      ],
+      "max": [
+        -0.7889999747276306,
+        1.0470000505447388,
+        -0.6520000100135803
+      ],
+      "width": 0.13200002908706665,
+      "height": 0.07400006055831909,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "triangles": 18
+    },
+    "paint": "paint",
+    "windows": "window",
+    "cabinPrefix": "cabin_",
+    "wheelPrefix": "WHEEL_",
+    "notes": "Original polygonal model designed against 2007 Lada Priora 2170 technical blueprint dimensional contours. Independent procedural geometry, no third-party mesh or image textures.",
+    "mirrors": {
+      "FL": {
+        "node": "mirror_glass_FL",
+        "material": "mirror_glass_FL",
+        "center": [
+          -0.8550000190734863,
+          1.0099999904632568,
+          -0.6520000100135803
+        ],
+        "min": [
+          -0.9210000038146973,
+          0.9729999899864197,
+          -0.6520000100135803
+        ],
+        "max": [
+          -0.7889999747276306,
+          1.0470000505447388,
+          -0.6520000100135803
+        ],
+        "width": 0.13200002908706665,
+        "height": 0.07400006055831909,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "triangles": 18
+      },
+      "FR": {
+        "node": "mirror_glass_FR",
+        "material": "mirror_glass_FR",
+        "center": [
+          0.8550000190734863,
+          1.0099999904632568,
+          -0.6520000100135803
+        ],
+        "min": [
+          0.7889999747276306,
+          0.9729999899864197,
+          -0.6520000100135803
+        ],
+        "max": [
+          0.9210000038146973,
+          1.0470000505447388,
+          -0.6520000100135803
+        ],
+        "width": 0.13200002908706665,
+        "height": 0.07400006055831909,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "triangles": 18
+      }
+    },
+    "garageMirrors": "priora-garage-mirrors.glb",
+    "raceMirrors": "priora-race-mirrors.glb",
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ]
+  },
+  "golf": {
+    "id": "golf",
+    "name": "VW Golf",
+    "source": {
+      "author": "memoov (https://sketchfab.com/movartD)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/nfs-mw-sonny-golf-gti-e0544293ddf14ce28147160be6b22d30",
+      "title": "NFS MW Sonny Golf GTI"
+    },
+    "download": "https://huggingface.co/datasets/allenai/objaverse",
+    "license": "CC-BY-4.0",
+    "changes": "Normalised to game wheelbase; authentic source body, retuned materials, separated wheels, interior refinement and mobile LOD. Explicit named actual source mirror faces (left/right) for in-game live reflection within factory casing.",
+    "coordinates": "+Y up, -Z front, x<0 left",
+    "files": {
+      "garage": "garage.glb",
+      "race": "race.glb"
+    },
+    "triangles": {
+      "garage": 45343,
+      "race": 28087
+    },
+    "wheelCenters": {
+      "WHEEL_FL": [
+        -0.7079345531315975,
+        0.32,
+        -1.315
+      ],
+      "WHEEL_FR": [
+        0.7079345531315975,
+        0.32,
+        -1.315
+      ],
+      "WHEEL_RL": [
+        -0.7079345531315975,
+        0.32,
+        1.315
+      ],
+      "WHEEL_RR": [
+        0.7079345531315975,
+        0.32,
+        1.315
+      ]
+    },
+    "wheelRadius": 0.32,
+    "windshield": {
+      "lower": [
+        0.9309197049879694,
+        -1.1785967574221914
+      ],
+      "upper": [
+        1.3709849327517227,
+        -0.3349214782620885
+      ],
+      "halfWidth": 0.7376840270001817
+    },
+    "driverEye": [
+      -0.37,
+      1.21,
+      0.12
+    ],
+    "paintMaterial": "paint",
+    "windowMaterial": "window",
+    "cabinPrefix": "cabin",
+    "wheelPrefix": "WHEEL_",
+    "brakePrefix": "CALIPER_",
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "raceOptimizationV65": {
+      "before": 29793,
+      "after": 28087,
+      "notes": "Race only: attribute-aware conservative mesh simplification; original garage GLB, materials, wheel transforms and mirror surfaces preserved."
+    }
+  },
+  "focus": {
+    "id": "focus",
+    "name": "Ford Focus",
+    "source": {
+      "author": "Savelliy 07 (https://sketchfab.com/savelliy07)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/ford-focus-st-mk3-9a4b0859a3484e2ebfbc9eb54537b5eb",
+      "title": "Ford Focus ST (MK3)"
+    },
+    "download": "https://huggingface.co/datasets/allenai/objaverse",
+    "license": "CC-BY-4.0",
+    "changes": "Normalised to game wheelbase; authentic source body, retuned materials, separated wheels, interior refinement and mobile LOD. Replaced damaged donor wheel geometry with complete clean OEM-style modeled tires and alloy rims, fixed calipers and corrected wheel arch clearances. Replaced damaged donor wheel geometry with complete clean OEM-style modeled tires and alloy rims, fixed calipers and corrected wheel arch clearances. Explicit named actual source mirror faces (left/right) for in-game live reflection within factory casing.",
+    "coordinates": "+Y up, -Z front, x<0 left",
+    "files": {
+      "garage": "garage.glb",
+      "race": "race.glb"
+    },
+    "triangles": {
+      "garage": 54209,
+      "race": 32674
+    },
+    "wheelCenters": {
+      "WHEEL_FL": [
+        -0.7623207909104325,
+        0.33,
+        -1.324
+      ],
+      "WHEEL_FR": [
+        0.7623207909104325,
+        0.33,
+        -1.324
+      ],
+      "WHEEL_RL": [
+        -0.7623207909104325,
+        0.33,
+        1.324
+      ],
+      "WHEEL_RR": [
+        0.7623207909104325,
+        0.33,
+        1.324
+      ]
+    },
+    "wheelRadius": 0.33,
+    "windshield": {
+      "lower": [
+        0.9596062881867373,
+        -1.2906704071841975
+      ],
+      "upper": [
+        1.3775627803058903,
+        -0.3378046397580253
+      ],
+      "halfWidth": 0.7869885729153248
+    },
+    "driverEye": [
+      -0.37,
+      1.22,
+      0.08
+    ],
+    "paintMaterial": "paint",
+    "windowMaterial": "window",
+    "cabinPrefix": "cabin",
+    "wheelPrefix": "WHEEL_",
+    "brakePrefix": "CALIPER_",
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "raceOptimizationV65": {
+      "before": 35182,
+      "after": 32674,
+      "notes": "Race only: attribute-aware conservative mesh simplification; original garage GLB, materials, wheel transforms and mirror surfaces preserved."
+    }
+  },
+  "passat": {
+    "id": "passat",
+    "name": "VW Passat B5.5",
+    "source": {
+      "author": "I3D (https://sketchfab.com/I3D99)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/volkswagen-passat-480c0793f02b43d78b0d0c4a0eb6acb6",
+      "title": "Volkswagen Passat"
+    },
+    "download": "https://huggingface.co/datasets/allenai/objaverse",
+    "license": "CC-BY-4.0",
+    "changes": "Normalised to game wheelbase; authentic source body, retuned materials, separated wheels, interior refinement and mobile LOD. Replaced damaged donor wheel geometry with complete clean OEM-style modeled tires and alloy rims, fixed calipers and corrected wheel arch clearances. Lowered rear headrests and added correctly fitted rear side-window gaskets. Explicit named actual source mirror faces (left/right) for in-game live reflection within factory casing.",
+    "coordinates": "+Y up, -Z front, x<0 left",
+    "files": {
+      "garage": "garage.glb",
+      "race": "race.glb"
+    },
+    "triangles": {
+      "garage": 49511,
+      "race": 30510
+    },
+    "wheelCenters": {
+      "WHEEL_FL": [
+        -0.7199048528849826,
+        0.32,
+        -1.3515
+      ],
+      "WHEEL_FR": [
+        0.7199048528849826,
+        0.32,
+        -1.3515
+      ],
+      "WHEEL_RL": [
+        -0.7199048528849826,
+        0.32,
+        1.3515
+      ],
+      "WHEEL_RR": [
+        0.7199048528849826,
+        0.32,
+        1.3515
+      ]
+    },
+    "wheelRadius": 0.32,
+    "windshield": {
+      "lower": [
+        0.982713252403874,
+        -1.1544783339774676
+      ],
+      "upper": [
+        1.344982532529502,
+        -0.4212217280137434
+      ],
+      "halfWidth": 0.6991108565902296
+    },
+    "driverEye": [
+      -0.37,
+      1.21,
+      0.12
+    ],
+    "paintMaterial": "paint",
+    "windowMaterial": "window",
+    "cabinPrefix": "cabin",
+    "wheelPrefix": "WHEEL_",
+    "brakePrefix": "CALIPER_",
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "raceOptimizationV65": {
+      "before": 34170,
+      "after": 30510,
+      "notes": "Race only: attribute-aware conservative mesh simplification; original garage GLB, materials, wheel transforms and mirror surfaces preserved."
+    }
+  },
+  "camry": {
+    "id": "camry",
+    "displayName": "Audi A7 Sportback 55 TFSI (2018)",
+    "asset": "garage-compact.glb",
+    "source": "https://sketchfab.com/3d-models/audi-a7-sportback-2018-55-tfsi-8a045bc6d5744992828026d7ff78c735",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-157/8a045bc6d5744992828026d7ff78c735.glb",
+    "author": "daelus",
+    "authorUrl": "https://sketchfab.com/chrisaelus",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "front": "-Z",
+    "up": "Y",
+    "wheelCenters": {
+      "WHEEL_FL": [
+        -0.8202072381973267,
+        0.35513097047805786,
+        -1.462999939918518
+      ],
+      "WHEEL_FR": [
+        0.8202072381973267,
+        0.35513097047805786,
+        -1.462999939918518
+      ],
+      "WHEEL_RL": [
+        -0.8261691331863403,
+        0.35513103008270264,
+        1.462999939918518
+      ],
+      "WHEEL_RR": [
+        0.8261691331863403,
+        0.35513103008270264,
+        1.462999939918518
+      ]
+    },
+    "brakeGroups": [
+      "CALIPER_FL",
+      "CALIPER_FR",
+      "CALIPER_RL",
+      "CALIPER_RR"
+    ],
+    "wheelRadius": 0.35513100028038025,
+    "paintMaterial": "paint",
+    "windowMaterial": "window",
+    "cabinPrefix": "cabin_",
+    "windshield": {
+      "lower": [
+        0.9726303219795227,
+        -1.076212763786316
+      ],
+      "upper": [
+        1.3301246166229248,
+        -0.36367809772491455
+      ],
+      "lowerCenter": [
+        0.9726303219795227,
+        -1.076212763786316
+      ],
+      "upperCenter": [
+        1.3301246166229248,
+        -0.36367809772491455
+      ],
+      "halfWidth": 0.73
+    },
+    "driverEye": [
+      -0.37,
+      1.195,
+      0.12
+    ],
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "mirrorLeft": {
+      "node": "BODY_mirror_glass_FL_4",
+      "material": "mirror_glass_FL",
+      "center": [
+        -0.9512028694152832,
+        1.0243020057678223,
+        -0.4888937473297119
+      ],
+      "min": [
+        -1.0470598936080933,
+        0.9661146998405457,
+        -0.5183609127998352
+      ],
+      "max": [
+        -0.8553459048271179,
+        1.082489252090454,
+        -0.459426611661911
+      ],
+      "width": 0.19171398878097534,
+      "height": 0.11637455224990845,
+      "normal": [
+        0.27797839045524597,
+        -0.010589558631181717,
+        0.9605289697647095
+      ],
+      "triangles": 30
+    },
+    "mirrorRight": {
+      "node": "BODY_mirror_glass_FR_6",
+      "material": "mirror_glass_FR",
+      "center": [
+        0.9474930763244629,
+        1.0243024826049805,
+        -0.4888026714324951
+      ],
+      "min": [
+        0.8516387343406677,
+        0.9661152362823486,
+        -0.5182787179946899
+      ],
+      "max": [
+        1.0433473587036133,
+        1.0824897289276123,
+        -0.4593266546726227
+      ],
+      "width": 0.19170862436294556,
+      "height": 0.11637449264526367,
+      "normal": [
+        -0.27807021141052246,
+        -0.01059004943817854,
+        0.9605023860931396
+      ],
+      "triangles": 30
+    },
+    "mirrors": {
+      "FL": {
+        "node": "BODY_mirror_glass_FL_4",
+        "material": "mirror_glass_FL",
+        "center": [
+          -0.9512028694152832,
+          1.0243020057678223,
+          -0.4888937473297119
+        ],
+        "min": [
+          -1.0470598936080933,
+          0.9661146998405457,
+          -0.5183609127998352
+        ],
+        "max": [
+          -0.8553459048271179,
+          1.082489252090454,
+          -0.459426611661911
+        ],
+        "width": 0.19171398878097534,
+        "height": 0.11637455224990845,
+        "normal": [
+          0.27797839045524597,
+          -0.010589558631181717,
+          0.9605289697647095
+        ],
+        "triangles": 30
+      },
+      "FR": {
+        "node": "BODY_mirror_glass_FR_6",
+        "material": "mirror_glass_FR",
+        "center": [
+          0.9474930763244629,
+          1.0243024826049805,
+          -0.4888026714324951
+        ],
+        "min": [
+          0.8516387343406677,
+          0.9661152362823486,
+          -0.5182787179946899
+        ],
+        "max": [
+          1.0433473587036133,
+          1.0824897289276123,
+          -0.4593266546726227
+        ],
+        "width": 0.19170862436294556,
+        "height": 0.11637449264526367,
+        "normal": [
+          -0.27807021141052246,
+          -0.01059004943817854,
+          0.9605023860931396
+        ],
+        "triangles": 30
+      }
+    },
+    "triangles": 189006,
+    "raceTriangles": 83948,
+    "garage": "garage-compact.glb",
+    "race": "race-compact.glb",
+    "paintMaterials": [
+      "paint"
+    ],
+    "windowMaterials": [
+      "window"
+    ],
+    "notes": "Original donor authenticated through embedded CC BY metadata. Body, cockpit, optic and wheel geometry retained, independently simplified for mobile with source normals transferred; numeric dimensions normalized to 2.926 m actual wheelbase, original wheel anchors aligned to axle pairs by ≤3 cm, authentic original textures reduced to mobile sizes. Real original mirror meshes preserved as actual geometry. Game slot retained as camry.",
+    "raceOptimizationV6_4": {
+      "garageTriangles": 189006,
+      "originalRaceTriangles": 100208,
+      "raceTriangles": 83948,
+      "percent": 16.23,
+      "garageByteIdentical": true,
+      "notes": "Conservative race-only optimization, original source and attribution unchanged. Preserve donor paint form, glass, mirrors, UVs and wheel pivots."
+    }
+  },
+  "escalade": {
+    "id": "escalade",
+    "name": "Cadillac Escalade GMT900 (2008 regular wheelbase)",
+    "garage": "garage-enhanced-mirrors.glb",
+    "race": "race-enhanced-mirrors.glb",
+    "source": "https://sketchfab.com/3d-models/cadillac-escalade-esv-2007-4edbe2e7fd0143b8a155c953d8f4956d",
+    "author": "3DDomino",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-151/4edbe2e7fd0143b8a155c953d8f4956d.glb",
+    "adaptation": "Original 2007 Escalade ESV GMT900 source body adapted to 2008 short wheelbase proportions via exact front/rear axle dimensional transforms; original GM grille, lamps, mirrors and chrome kept; normalized paint/window materials; authentic-inspired new left-hand-drive beige leather cabin, analog instruments, wood dashboard, realistic independent wheel pivots and stationary calipers; mobile decimation Garage/Race. Additional original handcrafted headlight projector UV, red tail optics and rear license plate/trim details fitted directly on the source surface.",
+    "wheelbase": 2.946,
+    "wheelRadius": 0.4,
+    "wheelCenters": {
+      "WHEEL_FL": [
+        -0.8420000076293945,
+        0.4000000059604645,
+        -1.4730000495910645
+      ],
+      "WHEEL_RL": [
+        -0.8420000076293945,
+        0.4000000059604645,
+        1.4730000495910645
+      ],
+      "WHEEL_FR": [
+        0.8420000076293945,
+        0.4000000059604645,
+        -1.4730000495910645
+      ],
+      "WHEEL_RR": [
+        0.8420000076293945,
+        0.4000000059604645,
+        1.4730000495910645
+      ]
+    },
+    "wheelNodes": [
+      "WHEEL_FL",
+      "WHEEL_FR",
+      "WHEEL_RL",
+      "WHEEL_RR"
+    ],
+    "caliperNodes": [
+      "CALIPER_FL",
+      "CALIPER_FR",
+      "CALIPER_RL",
+      "CALIPER_RR"
+    ],
+    "paint": "paint",
+    "window": "window",
+    "cabinPrefix": "cabin_",
+    "windshield": {
+      "lower": [
+        1.329,
+        -0.908
+      ],
+      "upper": [
+        1.699,
+        -0.467
+      ],
+      "halfWidth": 0.712
+    },
+    "driverEye": [
+      -0.405,
+      1.52,
+      0.04
+    ],
+    "triangles": {
+      "garage": 47239,
+      "race": 31257
+    },
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "mirrorFit": {
+      "FL": {
+        "center": [
+          -0.9872170090675354,
+          1.313770055770874,
+          -0.6332780122756958
+        ],
+        "width": 0.20623797178268433,
+        "height": 0.12901794910430908,
+        "normal": [
+          0.0,
+          -6.000000212225132e-06,
+          1.0
+        ]
+      },
+      "FR": {
+        "center": [
+          0.9872170090675354,
+          1.313770055770874,
+          -0.6347780227661133
+        ],
+        "width": 0.20623797178268433,
+        "height": 0.12901794910430908,
+        "normal": [
+          0.0,
+          -6.000000212225132e-06,
+          1.0
+        ]
+      }
+    },
+    "wheelArch": {
+      "frontRadialMin": 0.468,
+      "frontRadialMax": 0.482,
+      "rearUpperRadialMin": 0.479,
+      "rearUpperRadialMax": 0.481,
+      "linerNodes": [
+        "BODY_inner_fender_FL",
+        "BODY_inner_fender_FR",
+        "BODY_inner_fender_RL",
+        "BODY_inner_fender_RR"
+      ],
+      "material": "arch_liner_polymer"
+    },
+    "raceOptimizationV65": {
+      "before": 33721,
+      "after": 31257,
+      "notes": "Race only: attribute-aware conservative mesh simplification; original garage GLB, materials, wheel transforms and mirror surfaces preserved."
+    }
+  },
+  "skyline_r34": {
+    "id": "skyline_r34",
+    "source": {
+      "title": "Nissan Skyline GT-R R34",
+      "author": "Gabriel Adriano",
+      "url": "https://sketchfab.com/3d-models/0db3bfdc1fd0401c905a926fd523915a",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "distribution": "https://huggingface.co/datasets/allenai/objaverse"
+    },
+    "wheelCenters": {
+      "FL": [
+        -0.76755,
+        0.33,
+        -1.3325
+      ],
+      "FR": [
+        0.76755,
+        0.33,
+        -1.3325
+      ],
+      "RL": [
+        -0.76755,
+        0.33,
+        1.3325
+      ],
+      "RR": [
+        0.76755,
+        0.33,
+        1.3325
+      ]
+    },
+    "wheelRadius": 0.33,
+    "paintMaterials": [
+      "paint"
+    ],
+    "windowMaterials": [
+      "window"
+    ],
+    "cabinPrefix": "cabin_",
+    "windshield": {
+      "lower": [
+        0.92,
+        -0.94
+      ],
+      "upper": [
+        1.255,
+        -0.231
+      ],
+      "halfWidth": 0.732
+    },
+    "driverEye": [
+      -0.34,
+      1.115,
+      0.09
+    ],
+    "note": "Adapted licensed original donor exterior. Panel joins weld duplicate chunk positions and use meshoptimizer border-locked reduction with original normals; original fitted LHD cabin, rotating wheels, fixed calipers and fitted mirrors retained.",
+    "garageTriangles": 63954,
+    "raceTriangles": 47046,
+    "garageFile": "garage.glb",
+    "raceFile": "race.glb",
+    "caliperGroups": [
+      "CALIPER_FL",
+      "CALIPER_FR",
+      "CALIPER_RL",
+      "CALIPER_RR"
+    ],
+    "mirrorFit": {
+      "FL": {
+        "center": [
+          -0.874,
+          0.944,
+          -0.543
+        ],
+        "width": 0.22,
+        "height": 0.1,
+        "normal": [
+          0.15,
+          0,
+          0.988
+        ]
+      },
+      "FR": {
+        "center": [
+          0.874,
+          0.944,
+          -0.543
+        ],
+        "width": 0.22,
+        "height": 0.1,
+        "normal": [
+          -0.15,
+          0,
+          0.988
+        ]
+      }
+    },
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "triangles": {
+      "garage": 47042,
+      "race": 45284
+    },
+    "raceOptimizationV65": {
+      "before": 47042,
+      "after": 45284,
+      "notes": "Race only: attribute-aware conservative mesh simplification; original garage GLB, materials, wheel transforms and mirror surfaces preserved."
+    }
+  },
+  "giulia": {
+    "author": "Artem P",
+    "source": "https://sketchfab.com/3d-models/bmw-m3-e30-6d67d12a2abe4e119842f65e46fa2f67",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "additionalAttribution": [
+      {
+        "author": "Velstyde",
+        "asset": "Detailed rim and tire",
+        "source": "https://blendswap.com/blend/13152",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "adaptation": "The Endless Road: geometry optimized, transforms normalized, wheels rigged, materials and mirrors adapted for game.",
+    "id": "giulia",
+    "name": "BMW M3 E30",
+    "asset": "giulia-garage.glb",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-134/6d67d12a2abe4e119842f65e46fa2f67.glb",
+    "front": "-Z",
+    "up": "Y",
+    "wheelCenters": {
+      "WHEEL_RR": [
+        0.6585342149768839,
+        0.30988384447991846,
+        1.3103288761513474
+      ],
+      "WHEEL_FL": [
+        -0.6564115288506376,
+        0.3098795822635293,
+        -1.3103288761513474
+      ],
+      "WHEEL_FR": [
+        0.6564115288506376,
+        0.3098795822635293,
+        -1.3103288761513474
+      ],
+      "WHEEL_RL": [
+        -0.6585342149768839,
+        0.30988384447991846,
+        1.3103288761513474
+      ]
+    },
+    "brakeGroups": [
+      "CALIPER_FL",
+      "CALIPER_FR",
+      "CALIPER_RL",
+      "CALIPER_RR"
+    ],
+    "wheelRadius": 0.3098817133717239,
+    "paintMaterial": "paint",
+    "windowMaterial": "window",
+    "cabinPrefix": "cabin_",
+    "windshield": {
+      "lower": [
+        0.9217895269393921,
+        -0.8381406664848328
+      ],
+      "upper": [
+        1.3220295906066895,
+        -0.23275260627269745
+      ],
+      "halfWidth": 0.6578463315963745,
+      "lowerCenter": [
+        0.9217895269393921,
+        -0.8381406664848328
+      ],
+      "upperCenter": [
+        1.3220295906066895,
+        -0.23275260627269745
+      ]
+    },
+    "driverEye": [
+      -0.365,
+      1.19,
+      0.13
+    ],
+    "mirrorLeft": {
+      "min": [
+        -0.8735559582710266,
+        0.884486198425293,
+        -0.47150030732154846
+      ],
+      "max": [
+        -0.6995667815208435,
+        1.0136306285858154,
+        -0.4305245876312256
+      ],
+      "center": [
+        -0.7865613698959351,
+        0.9490584135055542,
+        -0.45101243257522583
+      ],
+      "triangles": 224
+    },
+    "mirrorRight": {
+      "min": [
+        0.6995669007301331,
+        0.884486198425293,
+        -0.47150012850761414
+      ],
+      "max": [
+        0.8735559582710266,
+        1.0136306285858154,
+        -0.43052443861961365
+      ],
+      "center": [
+        0.7865614295005798,
+        0.9490584135055542,
+        -0.4510122835636139
+      ],
+      "triangles": 224
+    },
+    "paintMaterials": [
+      "paint"
+    ],
+    "windowMaterials": [
+      "window",
+      "window_rear"
+    ],
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "triangles": 89283,
+    "raceTriangles": 54656,
+    "garage": "giulia-garage.glb",
+    "race": "giulia-race.glb",
+    "raceOptimizationV6_4": {
+      "garageTriangles": 89283,
+      "originalRaceTriangles": 61602,
+      "raceTriangles": 54656,
+      "percent": 11.28,
+      "garageByteIdentical": true,
+      "notes": "Conservative race-only optimization, original source and attribution unchanged. Preserve donor paint form, glass, mirrors, UVs and wheel pivots."
+    }
+  },
+  "corvette_c5": {
+    "id": "corvette_c5",
+    "model": "Chevrolet Corvette C7 Stingray",
+    "garage": "garage.glb",
+    "race": "race.glb",
+    "source": "https://sketchfab.com/3d-models/chevrolet-corvette-c7-2b509d1bce104224b147c81757f6f43a",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-000/2b509d1bce104224b147c81757f6f43a.glb",
+    "author": "Martin Trafas (TinoD2)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "triangles": {
+      "garage": 86198,
+      "race": 52995
+    },
+    "garage_triangles": 86198,
+    "race_triangles": 52995,
+    "axis": "glTF Y-up, front -Z, x<0 driver's side",
+    "wheelCenters": {
+      "FL": [
+        -0.800000011920929,
+        0.33000001311302185,
+        -1.3274999856948853
+      ],
+      "FR": [
+        0.800000011920929,
+        0.33000001311302185,
+        -1.3274999856948853
+      ],
+      "RL": [
+        -0.800000011920929,
+        0.33000001311302185,
+        1.3274999856948853
+      ],
+      "RR": [
+        0.800000011920929,
+        0.33000001311302185,
+        1.3274999856948853
+      ]
+    },
+    "wheelBase": 2.655,
+    "wheelRadius": 0.33,
+    "windshield": {
+      "lower": [
+        0.751486794982051,
+        -0.7705983885004823
+      ],
+      "upper": [
+        1.1374741794211942,
+        0.133403961097547
+      ],
+      "half_width": 0.7735252140420893
+    },
+    "driverEye": [
+      -0.408,
+      1.055,
+      0.16
+    ],
+    "paint": "paint",
+    "windows": "window",
+    "cabinPrefix": "cabin_",
+    "wheelPrefix": "WHEEL_",
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "mirror": {
+      "node": "mirror_glass_FL",
+      "material": "mirror_glass_FL",
+      "center": [
+        -0.99411940574646,
+        0.8739676475524902,
+        -0.04514878988265991
+      ],
+      "min": [
+        -1.068729043006897,
+        0.8263572454452515,
+        -0.07182211428880692
+      ],
+      "max": [
+        -0.919509768486023,
+        0.921578049659729,
+        -0.01847546547651291
+      ],
+      "width": 0.15846847266266623,
+      "height": 0.09522080421447754,
+      "normal": [
+        0.3131088316440582,
+        0.03317999467253685,
+        0.9491374492645264
+      ],
+      "triangles": 680
+    },
+    "mirrors": {
+      "FL": {
+        "node": "mirror_glass_FL",
+        "material": "mirror_glass_FL",
+        "center": [
+          -0.99411940574646,
+          0.8739676475524902,
+          -0.04514878988265991
+        ],
+        "min": [
+          -1.068729043006897,
+          0.8263572454452515,
+          -0.07182211428880692
+        ],
+        "max": [
+          -0.919509768486023,
+          0.921578049659729,
+          -0.01847546547651291
+        ],
+        "width": 0.15846847266266623,
+        "height": 0.09522080421447754,
+        "normal": [
+          0.3131088316440582,
+          0.03317999467253685,
+          0.9491374492645264
+        ],
+        "triangles": 680
+      },
+      "FR": {
+        "node": "mirror_glass_FR",
+        "material": "mirror_glass_FR",
+        "center": [
+          0.995161235332489,
+          0.8739676475524902,
+          -0.04514878988265991
+        ],
+        "min": [
+          0.9205515384674072,
+          0.8263572454452515,
+          -0.07182211428880692
+        ],
+        "max": [
+          1.0697709321975708,
+          0.921578049659729,
+          -0.01847546547651291
+        ],
+        "width": 0.15846858491417096,
+        "height": 0.09522080421447754,
+        "normal": [
+          -0.3131083846092224,
+          0.033180005848407745,
+          0.9491376280784607
+        ],
+        "triangles": 680
+      }
+    },
+    "notes": "Authentic donor exterior, cabin, wheels, brakes and original PBR maps. Normalized to existing slot axle and tire radius to preserve physics. Reduced geometry, resized source textures, separated exact reflective donor polygons, fixed caliper groups. Original paint panel boundaries preserved and donor custom normals transferred onto reduced paint geometry. CC BY attribution retained.",
+    "raceOptimizationV6_4": {
+      "garageTriangles": 86198,
+      "originalRaceTriangles": 57959,
+      "raceTriangles": 52995,
+      "percent": 8.56,
+      "garageByteIdentical": true,
+      "notes": "Conservative race-only optimization, original source and attribution unchanged. Preserve donor paint form, glass, mirrors, UVs and wheel pivots."
+    }
+  },
+  "challenger": {
+    "id": "challenger",
+    "title": "Dodge Challenger SRT DEMON SDC",
+    "garage": "demon-garage.glb",
+    "race": "demon-race.glb",
+    "source": "https://sketchfab.com/3d-models/dodge-challenger-srt-demon-sdc-54d229c2c0ff4eac8bc872f50b25e36c",
+    "sourceDownload": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-005/54d229c2c0ff4eac8bc872f50b25e36c.glb",
+    "author": "SDC PERFORMANCE™ (https://sketchfab.com/3Duae)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "triangles": {
+      "garage": 189567,
+      "race": 84964
+    },
+    "axis": "glTF Y-up, front -Z, x<0 driver's side",
+    "wheelCenters": {
+      "FL": [
+        -0.8191443085670471,
+        0.3600000739097595,
+        -1.4730000495910645
+      ],
+      "RL": [
+        -0.839195728302002,
+        0.35999998450279236,
+        1.472999930381775
+      ],
+      "FR": [
+        0.8191445469856262,
+        0.3600000739097595,
+        -1.472999930381775
+      ],
+      "RR": [
+        0.8391954898834229,
+        0.35999998450279236,
+        1.4730000495910645
+      ]
+    },
+    "wheelBase": 2.946,
+    "wheelRadius": 0.36,
+    "windshield": {
+      "lower": [
+        0.95267,
+        -0.96177
+      ],
+      "upper": [
+        1.29225,
+        -0.27254
+      ],
+      "halfWidth": 0.78082
+    },
+    "driverEye": [
+      -0.39,
+      1.195,
+      0.12
+    ],
+    "paint": "paint",
+    "windows": "window",
+    "cabinPrefix": "cabin_",
+    "wheelPrefix": "WHEEL_",
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "mirror": {
+      "node": "mirror_glass_FL",
+      "material": "mirror_glass_FL",
+      "center": [
+        -0.9924825429916382,
+        0.9943805038928986,
+        -0.2831805497407913
+      ],
+      "min": [
+        -1.0744409561157227,
+        0.9355060458183289,
+        -0.3306730091571808
+      ],
+      "max": [
+        -0.9105241298675537,
+        1.0532549619674683,
+        -0.23568809032440186
+      ],
+      "width": 0.16391682624816895,
+      "height": 0.1177489161491394,
+      "normal": [
+        0.5019673705101013,
+        -0.0236306544393301,
+        0.8645636439323425
+      ],
+      "triangles": 16
+    },
+    "mirrors": {
+      "FL": {
+        "node": "mirror_glass_FL",
+        "material": "mirror_glass_FL",
+        "center": [
+          -0.9924825429916382,
+          0.9943805038928986,
+          -0.2831805497407913
+        ],
+        "min": [
+          -1.0744409561157227,
+          0.9355060458183289,
+          -0.3306730091571808
+        ],
+        "max": [
+          -0.9105241298675537,
+          1.0532549619674683,
+          -0.23568809032440186
+        ],
+        "width": 0.16391682624816895,
+        "height": 0.1177489161491394,
+        "normal": [
+          0.5019673705101013,
+          -0.0236306544393301,
+          0.8645636439323425
+        ],
+        "triangles": 16
+      },
+      "FR": {
+        "node": "mirror_glass_FR",
+        "material": "mirror_glass_FR",
+        "center": [
+          0.992482602596283,
+          0.9943805038928986,
+          -0.2831803560256958
+        ],
+        "min": [
+          0.9105242490768433,
+          0.9355060458183289,
+          -0.33067283034324646
+        ],
+        "max": [
+          1.0744409561157227,
+          1.0532549619674683,
+          -0.23568788170814514
+        ],
+        "width": 0.1639167070388794,
+        "height": 0.1177489161491394,
+        "normal": [
+          -0.5019678473472595,
+          -0.023630764335393906,
+          0.8645634055137634
+        ],
+        "triangles": 16
+      }
+    },
+    "notes": "Authentic SDC PERFORMANCE Demon source GLB via Objaverse. Uniform fit after leveling source axle pitch, optimized mobile garage/race meshes with original source normal transfer; all four actual wheel assemblies separated; rotors rotate in WHEEL groups, fixed calipers have BRAKE groups. True glass surfaces from donor retained. Donor interior contains floor, door cards and headliner only; existing game Challenger cabin supplement supplies seats and dash without reusing any old exterior. Game driving cockpit code unchanged. Original color is adjustable; original carbon-fiber texture retained at mobile resolution.",
+    "raceOptimizationV6_4": {
+      "garageTriangles": 189567,
+      "originalRaceTriangles": 98963,
+      "raceTriangles": 84964,
+      "percent": 14.15,
+      "garageByteIdentical": true,
+      "notes": "Conservative race-only optimization, original source and attribution unchanged. Preserve donor paint form, glass, mirrors, UVs and wheel pivots."
+    }
+  },
+  "cullinan": {
+    "id": "cullinan",
+    "name": "Rolls-Royce Cullinan 2019",
+    "garage": "garage-mirrors.glb",
+    "race": "race-mirrors.glb",
+    "source": "https://sketchfab.com/3d-models/rolls-royce-cullinan-61f16a1d5be2403abcdd8fa552f730f7",
+    "author": "NewViStudios",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-144/61f16a1d5be2403abcdd8fa552f730f7.glb",
+    "adaptation": "Original professionally authored body and full cabin; neutral paint UV atlas, PBR chrome, physical LED signature and new round tyre carcass preserving original wheels/rims; aligned to exact game proportions.",
+    "wheelbase": 3.295,
+    "wheelRadius": 0.4,
+    "wheelCenters": {
+      "WHEEL_FL": [
+        -0.8353,
+        0.4,
+        -1.6475
+      ],
+      "WHEEL_RL": [
+        -0.8353,
+        0.4,
+        1.6475
+      ],
+      "WHEEL_RR": [
+        0.8353,
+        0.4,
+        1.6475
+      ],
+      "WHEEL_FR": [
+        0.8353,
+        0.4,
+        -1.6475
+      ]
+    },
+    "wheelNodes": [
+      "WHEEL_FL",
+      "WHEEL_FR",
+      "WHEEL_RL",
+      "WHEEL_RR"
+    ],
+    "paint": "paint",
+    "window": "window",
+    "cabinPrefix": "cabin_",
+    "windshield": {
+      "lower": [
+        1.202,
+        -1.058
+      ],
+      "upper": [
+        1.607,
+        -0.347
+      ],
+      "halfWidth": 0.765
+    },
+    "driverEye": [
+      -0.4,
+      1.49,
+      0.14
+    ],
+    "triangles": {
+      "garage": 18048,
+      "race": 16789
+    },
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "mirrorFit": {
+      "FL": {
+        "center": [
+          -0.9781320095062256,
+          1.2551310062408447,
+          -0.46079400181770325
+        ],
+        "width": 0.21705293655395508,
+        "height": 0.13041400909423828,
+        "normal": [
+          0.2868269979953766,
+          0.0038109999150037766,
+          0.9579749703407288
+        ]
+      },
+      "FR": {
+        "center": [
+          0.9781320095062256,
+          1.2548409700393677,
+          -0.46079400181770325
+        ],
+        "width": 0.21705293655395508,
+        "height": 0.13099396228790283,
+        "normal": [
+          -0.28592801094055176,
+          0.008070999756455421,
+          0.9582170248031616
+        ]
+      }
+    },
+    "raceOptimizationV65": {
+      "before": 18265,
+      "after": 16789,
+      "notes": "Race only: attribute-aware conservative mesh simplification; original garage GLB, materials, wheel transforms and mirror surfaces preserved."
+    }
+  },
+  "aventador": {
+    "id": "aventador",
+    "source": {
+      "title": "Lamborghini Aventador",
+      "author": "Arion Digital",
+      "url": "https://sketchfab.com/3d-models/888e37a3641d4f7b94bc1a39396e2441",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "distribution": "https://huggingface.co/datasets/allenai/objaverse"
+    },
+    "wheelCenters": {
+      "FL": [
+        -0.8729,
+        0.35,
+        -1.35
+      ],
+      "FR": [
+        0.8729,
+        0.35,
+        -1.35
+      ],
+      "RL": [
+        -0.8729,
+        0.35,
+        1.35
+      ],
+      "RR": [
+        0.8729,
+        0.35,
+        1.35
+      ]
+    },
+    "wheelRadius": 0.35,
+    "paintMaterials": [
+      "paint"
+    ],
+    "windowMaterials": [
+      "window"
+    ],
+    "cabinPrefix": "cabin_",
+    "windshield": {
+      "lower": [
+        0.786,
+        -1.527
+      ],
+      "upper": [
+        1.123,
+        -0.548
+      ],
+      "halfWidth": 0.841
+    },
+    "driverEye": [
+      -0.37,
+      0.895,
+      -0.25
+    ],
+    "note": "Adapted donor exterior, original custom modeled left-hand-drive garage cabin, separate wheel pivots.",
+    "garageTriangles": 17614,
+    "raceTriangles": 11565,
+    "garageFile": "garage.glb",
+    "raceFile": "race.glb",
+    "caliperGroups": [
+      "CALIPER_FL",
+      "CALIPER_FR",
+      "CALIPER_RL",
+      "CALIPER_RR"
+    ],
+    "mirrorFit": {
+      "FL": {
+        "center": [
+          -1.0352244079113007,
+          0.8934690058231354,
+          -0.7457390427589417
+        ],
+        "width": 0.2222476601600647,
+        "height": 0.0908159613609314,
+        "normal": [
+          0.357,
+          0,
+          0.934
+        ]
+      },
+      "FR": {
+        "center": [
+          1.0352244675159454,
+          0.8934690058231354,
+          -0.7457388639450073
+        ],
+        "width": 0.22224754095077515,
+        "height": 0.0908159613609314,
+        "normal": [
+          -0.357,
+          0,
+          0.934
+        ]
+      }
+    },
+    "mirrorMaterials": [
+      "mirror_glass_FL",
+      "mirror_glass_FR"
+    ],
+    "triangles": {
+      "garage": 11565,
+      "race": 10581
+    },
+    "raceOptimizationV65": {
+      "before": 11565,
+      "after": 10581,
+      "notes": "Race only: attribute-aware conservative mesh simplification; original garage GLB, materials, wheel transforms and mirror surfaces preserved."
+    }
+  }
+}

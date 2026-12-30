@@ -1,0 +1,93 @@
+The Endless Road, vehicle assets
+The model payloads in models/*.js contain original GLB bytes as base64 values garage and race; CC assets retain their respective licenses.
+
+vaz2107
+Old Car - VAZ 2107 by Arkady Gribachev (https://sketchfab.com/prephonat)
+Original: https://sketchfab.com/3d-models/old-car-vaz-2107-91270dab9d1a47c7ba7ffaaf8c8b0beb
+Source archive via Objaverse: https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-134/91270dab9d1a47c7ba7ffaaf8c8b0beb.glb
+Licensed CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ as verified in original GLB metadata and author listing.
+Changes: normalized body dimensions/axis, separated four wheel pivots & paint/trim, neutralized paint atlas, optimized PBR textures and clear window material.
+
+
+priora
+Original 3D model developed for The Endless Road. No third-party model or raster texture is distributed. Technical reference used only for dimensions and contours: 2007 Lada Priora 2170 sedan blueprint, https://getoutlines.com/blueprints/5327/2007-lada-priora-2170-sedan-blueprints .
+
+
+golf
+NFS MW Sonny Golf GTI by memoov (https://sketchfab.com/movartD)
+Source: https://sketchfab.com/3d-models/nfs-mw-sonny-golf-gti-e0544293ddf14ce28147160be6b22d30
+CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/
+Retrieved via the openly distributed Objaverse 1.0 dataset (https://huggingface.co/datasets/allenai/objaverse).
+Adaptation: Normalised to game wheelbase; authentic source body, retuned materials, separated wheels, interior refinement and mobile LOD.
+
+
+focus
+Ford Focus ST (MK3) by Savelliy 07 (https://sketchfab.com/savelliy07)
+Source: https://sketchfab.com/3d-models/ford-focus-st-mk3-9a4b0859a3484e2ebfbc9eb54537b5eb
+CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/
+Retrieved via the openly distributed Objaverse 1.0 dataset (https://huggingface.co/datasets/allenai/objaverse).
+Adaptation: Normalised body, new clean ST-inspired alloy rims and tires, separate brake calipers, corrected wheel arch clearances and optimized mobile LOD.
+
+
+passat
+Volkswagen Passat by I3D (https://sketchfab.com/I3D99)
+Source: https://sketchfab.com/3d-models/volkswagen-passat-480c0793f02b43d78b0d0c4a0eb6acb6
+CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/
+Retrieved via the openly distributed Objaverse 1.0 dataset (https://huggingface.co/datasets/allenai/objaverse).
+Adaptation: Normalised body, new clean OEM-inspired alloy rims and tires, separate brake calipers, wheel arch clearances, revised rear headrests and window seals, optimized mobile LOD.
+
+
+camry
+Audi A7 Sportback 2018 55 TFSI by daelus (chrisaelus)
+Original: https://sketchfab.com/3d-models/audi-a7-sportback-2018-55-tfsi-8a045bc6d5744992828026d7ff78c735
+Public GLB distribution (Objaverse): https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-157/8a045bc6d5744992828026d7ff78c735.glb
+Licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: source geometry and materials adapted to The Endless Road; coordinates, wheel pivots, brake and mirror geometry, paint/glass/cabin classification, and mobile garage/race LODs.
+
+escalade
+"Cadillac- Escalade ESV-2007" by 3DDomino (https://sketchfab.com/3DDomino), https://sketchfab.com/3d-models/cadillac-escalade-esv-2007-4edbe2e7fd0143b8a155c953d8f4956d — CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: Original 2007 Escalade ESV GMT900 source body adapted to 2008 short wheelbase proportions via exact front/rear axle dimensional transforms; original GM grille, lamps, mirrors and chrome kept; normalized paint/window materials; authentic-inspired new left-hand-drive beige leather cabin, analog instruments, wood dashboard, realistic independent wheel pivots and stationary calipers; mobile decimation Garage/Race. Additional original handcrafted headlight projector UV, red tail optics and rear license plate/trim details fitted directly on the source surface.
+
+
+skyline_r34
+Nissan Skyline GT-R R34 by Gabriel Adriano
+https://sketchfab.com/3d-models/0db3bfdc1fd0401c905a926fd523915a
+Original publicly redistributed by Objaverse 1.0 at https://huggingface.co/datasets/allenai/objaverse.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Modified: normalized dimensions, optimized geometry, separated wheel pivots, custom cabin and textures.
+
+
+giulia
+BMW M3 E30 by Artem P
+Original: https://sketchfab.com/3d-models/bmw-m3-e30-6d67d12a2abe4e119842f65e46fa2f67
+Public GLB distribution (Objaverse): https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-134/6d67d12a2abe4e119842f65e46fa2f67.glb
+Licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Original wheel component: Detailed rim and tire by Velstyde, https://blendswap.com/blend/13152, CC BY 4.0.
+Changes: source geometry and materials adapted to The Endless Road; coordinates, wheel pivots, brake and mirror geometry, paint/glass/cabin classification, and mobile garage/race LODs.
+
+corvette_c5
+Chevrolet Corvette (C7) by Martin Trafas
+Original: https://sketchfab.com/3d-models/chevrolet-corvette-c7-2b509d1bce104224b147c81757f6f43a
+Public GLB distribution (Objaverse): https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-000/2b509d1bce104224b147c81757f6f43a.glb
+Licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: source geometry and materials adapted to The Endless Road; coordinates, wheel pivots, brake and mirror geometry, paint/glass/cabin classification, and mobile garage/race LODs.
+
+challenger
+Dodge Challenger SRT DEMON SDC by SDC PERFORMANCE™
+Original: https://sketchfab.com/3d-models/dodge-challenger-srt-demon-sdc-54d229c2c0ff4eac8bc872f50b25e36c
+Public GLB distribution (Objaverse): https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-005/54d229c2c0ff4eac8bc872f50b25e36c.glb
+Licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: source geometry and materials adapted to The Endless Road; coordinates, wheel pivots, brake and mirror geometry, paint/glass/cabin classification, and mobile garage/race LODs.
+
+cullinan
+"Rolls Royce Cullinan" by NewViStudios (https://sketchfab.com/newvistudios), https://sketchfab.com/3d-models/rolls-royce-cullinan-61f16a1d5be2403abcdd8fa552f730f7 — CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: Original professionally authored body and full cabin; neutral paint UV atlas, PBR chrome, physical LED signature and new round tyre carcass preserving original wheels/rims; aligned to exact game proportions.
+
+
+aventador
+Lamborghini Aventador by Arion Digital
+https://sketchfab.com/3d-models/888e37a3641d4f7b94bc1a39396e2441
+Original publicly redistributed by Objaverse 1.0 at https://huggingface.co/datasets/allenai/objaverse.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Modified: normalized dimensions, optimized geometry, separated wheel pivots, custom cabin and textures.
+
