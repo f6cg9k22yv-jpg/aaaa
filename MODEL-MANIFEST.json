@@ -161,60 +161,6 @@
       ]
     }
   },
-  "golf": {
-    "id": "golf",
-    "width": 1.8,
-    "length": 4.27,
-    "height": 1.44,
-    "belt": 0.87,
-    "wheelBase": 2.63,
-    "wheelRadius": 0.32,
-    "script": "models/golf.js",
-    "fit": {
-      "windshield": {
-        "lower": [
-          0.9309197049879694,
-          -1.1785967574221914
-        ],
-        "upper": [
-          1.3709849327517227,
-          -0.3349214782620885
-        ],
-        "halfWidth": 0.7376840270001817
-      },
-      "driverEye": [
-        -0.37,
-        1.21,
-        0.12
-      ]
-    },
-    "mirrorMaterials": [
-      "mirror_glass_FL",
-      "mirror_glass_FR"
-    ],
-    "wheelCenters": {
-      "WHEEL_FL": [
-        -0.7079345531315975,
-        0.32,
-        -1.315
-      ],
-      "WHEEL_FR": [
-        0.7079345531315975,
-        0.32,
-        -1.315
-      ],
-      "WHEEL_RL": [
-        -0.7079345531315975,
-        0.32,
-        1.315
-      ],
-      "WHEEL_RR": [
-        0.7079345531315975,
-        0.32,
-        1.315
-      ]
-    }
-  },
   "focus": {
     "id": "focus",
     "width": 1.82,

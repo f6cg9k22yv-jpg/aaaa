@@ -1,0 +1,410 @@
+{
+  "giulia": {
+    "id": "giulia",
+    "source": "existing game Race asset / Scene",
+    "geometryTriangles": [
+      8303,
+      827,
+      272
+    ],
+    "sourceTriangles": 50427,
+    "wheelCenters": {
+      "RR": [
+        0.6585342149768839,
+        0.30988384447991846,
+        1.3103288761513474
+      ],
+      "FL": [
+        -0.6564115288506376,
+        0.3098795822635293,
+        -1.3103288761513474
+      ],
+      "FR": [
+        0.6564115288506376,
+        0.3098795822635293,
+        -1.3103288761513474
+      ],
+      "RL": [
+        -0.6585342149768839,
+        0.30988384447991846,
+        1.3103288761513474
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "focus": {
+    "id": "focus",
+    "source": "existing game Race asset / Scene",
+    "geometryTriangles": [
+      7643,
+      942,
+      354
+    ],
+    "sourceTriangles": 26183,
+    "wheelCenters": {
+      "FL": [
+        -0.7623207909104325,
+        0.33,
+        -1.324
+      ],
+      "FR": [
+        0.7623207909104325,
+        0.33,
+        -1.324
+      ],
+      "RL": [
+        -0.7623207909104325,
+        0.33,
+        1.324
+      ],
+      "RR": [
+        0.7623207909104325,
+        0.33,
+        1.324
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "corvette_c5": {
+    "id": "corvette_c5",
+    "source": "existing game Race asset / Scene",
+    "geometryTriangles": [
+      9993,
+      956,
+      323
+    ],
+    "sourceTriangles": 50991,
+    "wheelCenters": {
+      "FL": [
+        -0.800000011920929,
+        0.33000001311302185,
+        -1.3274999856948853
+      ],
+      "FR": [
+        0.800000011920929,
+        0.33000001311302185,
+        -1.3274999856948853
+      ],
+      "RL": [
+        -0.800000011920929,
+        0.33000001311302185,
+        1.3274999856948853
+      ],
+      "RR": [
+        0.800000011920929,
+        0.33000001311302185,
+        1.3274999856948853
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "aventador": {
+    "id": "aventador",
+    "source": "existing game Race asset / Race",
+    "geometryTriangles": [
+      4329,
+      946,
+      333
+    ],
+    "sourceTriangles": 6954,
+    "wheelCenters": {
+      "FL": [
+        -0.8729,
+        0.35,
+        -1.35
+      ],
+      "FR": [
+        0.8729,
+        0.35,
+        -1.35
+      ],
+      "RL": [
+        -0.8729,
+        0.35,
+        1.35
+      ],
+      "RR": [
+        0.8729,
+        0.35,
+        1.35
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "passat": {
+    "id": "passat",
+    "source": "existing game Race asset / Scene",
+    "geometryTriangles": [
+      6632,
+      926,
+      325
+    ],
+    "sourceTriangles": 27091,
+    "wheelCenters": {
+      "FL": [
+        -0.7199048528849826,
+        0.32,
+        -1.3515
+      ],
+      "FR": [
+        0.7199048528849826,
+        0.32,
+        -1.3515
+      ],
+      "RL": [
+        -0.7199048528849826,
+        0.32,
+        1.3515
+      ],
+      "RR": [
+        0.7199048528849826,
+        0.32,
+        1.3515
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "challenger": {
+    "id": "challenger",
+    "source": "existing game Race asset / Scene",
+    "geometryTriangles": [
+      8081,
+      950,
+      268
+    ],
+    "sourceTriangles": 80525,
+    "wheelCenters": {
+      "FL": [
+        -0.8191443085670471,
+        0.3600000739097595,
+        -1.4730000495910645
+      ],
+      "RL": [
+        -0.839195728302002,
+        0.35999998450279236,
+        1.472999930381775
+      ],
+      "FR": [
+        0.8191445469856262,
+        0.3600000739097595,
+        -1.472999930381775
+      ],
+      "RR": [
+        0.8391954898834229,
+        0.35999998450279236,
+        1.4730000495910645
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "porsche_spyder": {
+    "id": "porsche_spyder",
+    "source": "existing game Race asset / Race",
+    "geometryTriangles": [
+      7841,
+      874,
+      288
+    ],
+    "sourceTriangles": 29419,
+    "wheelCenters": {
+      "RL": [
+        -0.7174950242042542,
+        0.30777111649513245,
+        1.224937081336975
+      ],
+      "RR": [
+        0.7098761796951294,
+        0.30777111649513245,
+        1.224937081336975
+      ],
+      "FL": [
+        -0.7073507905006409,
+        0.30778664350509644,
+        -1.1268513202667236
+      ],
+      "FR": [
+        0.7073508501052856,
+        0.30778661370277405,
+        -1.0576789379119873
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "camry": {
+    "id": "camry",
+    "source": "existing game Race asset / Scene",
+    "geometryTriangles": [
+      8303,
+      855,
+      269
+    ],
+    "sourceTriangles": 79932,
+    "wheelCenters": {
+      "FL": [
+        -0.8202072381973267,
+        0.35513097047805786,
+        -1.462999939918518
+      ],
+      "FR": [
+        0.8202072381973267,
+        0.35513097047805786,
+        -1.462999939918518
+      ],
+      "RL": [
+        -0.8261691331863403,
+        0.35513103008270264,
+        1.462999939918518
+      ],
+      "RR": [
+        0.8261691331863403,
+        0.35513103008270264,
+        1.462999939918518
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "cullinan": {
+    "id": "cullinan",
+    "source": "existing game Race asset / Race",
+    "geometryTriangles": [
+      4656,
+      994,
+      329
+    ],
+    "sourceTriangles": 15467,
+    "wheelCenters": {
+      "FL": [
+        -0.8353,
+        0.4,
+        -1.6475
+      ],
+      "RL": [
+        -0.8353,
+        0.4,
+        1.6475
+      ],
+      "RR": [
+        0.8353,
+        0.4,
+        1.6475
+      ],
+      "FR": [
+        0.8353,
+        0.4,
+        -1.6475
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "escalade": {
+    "id": "escalade",
+    "source": "existing game Race asset / Scene",
+    "geometryTriangles": [
+      8540,
+      900,
+      318
+    ],
+    "sourceTriangles": 25758,
+    "wheelCenters": {
+      "FL": [
+        -0.8420000076293945,
+        0.4000000059604645,
+        -1.4730000495910645
+      ],
+      "RL": [
+        -0.8420000076293945,
+        0.4000000059604645,
+        1.4730000495910645
+      ],
+      "FR": [
+        0.8420000076293945,
+        0.4000000059604645,
+        -1.4730000495910645
+      ],
+      "RR": [
+        0.8420000076293945,
+        0.4000000059604645,
+        1.4730000495910645
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "skyline_r34": {
+    "id": "skyline_r34",
+    "source": "existing game Race asset / Race",
+    "geometryTriangles": [
+      8583,
+      957,
+      340
+    ],
+    "sourceTriangles": 40911,
+    "wheelCenters": {
+      "FL": [
+        -0.76755,
+        0.33,
+        -1.3325
+      ],
+      "FR": [
+        0.76755,
+        0.33,
+        -1.3325
+      ],
+      "RL": [
+        -0.76755,
+        0.33,
+        1.3325
+      ],
+      "RR": [
+        0.76755,
+        0.33,
+        1.3325
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  },
+  "vaz2107": {
+    "id": "vaz2107",
+    "source": "existing game Race asset / Race",
+    "geometryTriangles": [
+      6666,
+      820,
+      300
+    ],
+    "sourceTriangles": 17371,
+    "wheelCenters": {
+      "FL": [
+        -0.68454,
+        0.29,
+        -1.212
+      ],
+      "RL": [
+        -0.68454,
+        0.29,
+        1.212
+      ],
+      "FR": [
+        0.68454,
+        0.29,
+        -1.212
+      ],
+      "RR": [
+        0.68454,
+        0.29,
+        1.212
+      ]
+    },
+    "interiorIncluded": false,
+    "windowMaterial": "opaque vertex-colored tinted exterior"
+  }
+}

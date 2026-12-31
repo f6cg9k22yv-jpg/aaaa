@@ -1,0 +1,10 @@
+{
+  "name": "The Endless Road 4.0",
+  "short_name": "Endless Road",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#060b14",
+  "background_color": "#060b14"
+}

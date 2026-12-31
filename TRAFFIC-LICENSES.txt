@@ -1,0 +1,98 @@
+Vehicle traffic derivatives for The Endless Road v6.19
+These are independent lower-detail versions of the existing licensed Race geometry: opaque tint, complete cabin removal, real exterior geometry simplification, source texture/colour baking to indexed vertex colors, and source-fitted simpler tire geometry with reduced original near rim faces. Existing PLAYER models and original licenses are unchanged.
+Meshoptimizer (Arseny Kapoulkine, MIT) is used offline to create these geometry datasets; it is not included in game runtime.
+
+giulia
+
+Artem P
+https://sketchfab.com/3d-models/bmw-m3-e30-6d67d12a2abe4e119842f65e46fa2f67
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-134/6d67d12a2abe4e119842f65e46fa2f67.glb
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.
+
+focus
+
+
+{'author': 'Savelliy 07 (https://sketchfab.com/savelliy07)', 'license': 'CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)', 'source': 'https://sketchfab.com/3d-models/ford-focus-st-mk3-9a4b0859a3484e2ebfbc9eb54537b5eb', 'title': 'Ford Focus ST (MK3)'}
+
+CC-BY-4.0 
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.
+
+corvette_c5
+
+Martin Trafas (TinoD2)
+https://sketchfab.com/3d-models/chevrolet-corvette-c7-2b509d1bce104224b147c81757f6f43a
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-000/2b509d1bce104224b147c81757f6f43a.glb
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.
+
+
+aventador
+
+
+{'title': 'Lamborghini Aventador', 'author': 'Arion Digital', 'url': 'https://sketchfab.com/3d-models/888e37a3641d4f7b94bc1a39396e2441', 'license': 'CC BY 4.0', 'licenseUrl': 'https://creativecommons.org/licenses/by/4.0/', 'distribution': 'https://huggingface.co/datasets/allenai/objaverse'}
+
+ 
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.
+
+passat
+
+
+{'author': 'I3D (https://sketchfab.com/I3D99)', 'license': 'CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)', 'source': 'https://sketchfab.com/3d-models/volkswagen-passat-480c0793f02b43d78b0d0c4a0eb6acb6', 'title': 'Volkswagen Passat'}
+
+CC-BY-4.0 
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.
+
+challenger
+Dodge Challenger SRT DEMON SDC
+SDC PERFORMANCE™ (https://sketchfab.com/3Duae)
+https://sketchfab.com/3d-models/dodge-challenger-srt-demon-sdc-54d229c2c0ff4eac8bc872f50b25e36c
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-005/54d229c2c0ff4eac8bc872f50b25e36c.glb
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.
+
+porsche_spyder (separately reusable payload traffic-porsche.js)
+Original: (FREE) Porsche 911 Carrera 4S, Lionsharp Studios / Karol Miklas
+https://sketchfab.com/3d-models/free-porsche-911-carrera-4s-d01b254483794de3819786d93e0e1ebf
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+This Porsche traffic model derivative is distributed under CC BY-SA 4.0; see LICENSE-PORSCHE.txt. An opaque blank opening cover replaces the complete cabin. Other code and assets are not relicensed.
+
+camry
+
+daelus
+https://sketchfab.com/3d-models/audi-a7-sportback-2018-55-tfsi-8a045bc6d5744992828026d7ff78c735
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-157/8a045bc6d5744992828026d7ff78c735.glb
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.
+
+cullinan
+
+NewViStudios
+https://sketchfab.com/3d-models/rolls-royce-cullinan-61f16a1d5be2403abcdd8fa552f730f7
+
+CC BY 4.0 
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.
+
+escalade
+
+3DDomino
+https://sketchfab.com/3d-models/cadillac-escalade-esv-2007-4edbe2e7fd0143b8a155c953d8f4956d
+
+CC BY 4.0 
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.
+
+skyline_r34
+
+
+{'title': 'Nissan Skyline GT-R R34', 'author': 'Gabriel Adriano', 'url': 'https://sketchfab.com/3d-models/0db3bfdc1fd0401c905a926fd523915a', 'license': 'CC BY 4.0', 'licenseUrl': 'https://creativecommons.org/licenses/by/4.0/', 'distribution': 'https://huggingface.co/datasets/allenai/objaverse'}
+
+ 
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.
+
+vaz2107
+
+Arkady Gribachev
+https://sketchfab.com/3d-models/old-car-vaz-2107-91270dab9d1a47c7ba7ffaaf8c8b0beb
+https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-134/91270dab9d1a47c7ba7ffaaf8c8b0beb.glb
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes: as summarized above. See MODEL-LICENSES.txt for full original attribution.

@@ -13,13 +13,6 @@ priora
 Original 3D model developed for The Endless Road. No third-party model or raster texture is distributed. Technical reference used only for dimensions and contours: 2007 Lada Priora 2170 sedan blueprint, https://getoutlines.com/blueprints/5327/2007-lada-priora-2170-sedan-blueprints .
 
 
-golf
-NFS MW Sonny Golf GTI by memoov (https://sketchfab.com/movartD)
-Source: https://sketchfab.com/3d-models/nfs-mw-sonny-golf-gti-e0544293ddf14ce28147160be6b22d30
-CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/
-Retrieved via the openly distributed Objaverse 1.0 dataset (https://huggingface.co/datasets/allenai/objaverse).
-Adaptation: Normalised to game wheelbase; authentic source body, retuned materials, separated wheels, interior refinement and mobile LOD.
-
 
 focus
 Ford Focus ST (MK3) by Savelliy 07 (https://sketchfab.com/savelliy07)

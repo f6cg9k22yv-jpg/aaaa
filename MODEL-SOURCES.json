@@ -300,81 +300,6 @@
       "mirror_glass_FR"
     ]
   },
-  "golf": {
-    "id": "golf",
-    "name": "VW Golf",
-    "source": {
-      "author": "memoov (https://sketchfab.com/movartD)",
-      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
-      "source": "https://sketchfab.com/3d-models/nfs-mw-sonny-golf-gti-e0544293ddf14ce28147160be6b22d30",
-      "title": "NFS MW Sonny Golf GTI"
-    },
-    "download": "https://huggingface.co/datasets/allenai/objaverse",
-    "license": "CC-BY-4.0",
-    "changes": "Normalised to game wheelbase; authentic source body, retuned materials, separated wheels, interior refinement and mobile LOD. Explicit named actual source mirror faces (left/right) for in-game live reflection within factory casing.",
-    "coordinates": "+Y up, -Z front, x<0 left",
-    "files": {
-      "garage": "garage.glb",
-      "race": "race.glb"
-    },
-    "triangles": {
-      "garage": 45343,
-      "race": 28087
-    },
-    "wheelCenters": {
-      "WHEEL_FL": [
-        -0.7079345531315975,
-        0.32,
-        -1.315
-      ],
-      "WHEEL_FR": [
-        0.7079345531315975,
-        0.32,
-        -1.315
-      ],
-      "WHEEL_RL": [
-        -0.7079345531315975,
-        0.32,
-        1.315
-      ],
-      "WHEEL_RR": [
-        0.7079345531315975,
-        0.32,
-        1.315
-      ]
-    },
-    "wheelRadius": 0.32,
-    "windshield": {
-      "lower": [
-        0.9309197049879694,
-        -1.1785967574221914
-      ],
-      "upper": [
-        1.3709849327517227,
-        -0.3349214782620885
-      ],
-      "halfWidth": 0.7376840270001817
-    },
-    "driverEye": [
-      -0.37,
-      1.21,
-      0.12
-    ],
-    "paintMaterial": "paint",
-    "windowMaterial": "window",
-    "cabinPrefix": "cabin",
-    "wheelPrefix": "WHEEL_",
-    "brakePrefix": "CALIPER_",
-    "mirrorMaterials": [
-      "mirror_glass_FL",
-      "mirror_glass_FR"
-    ],
-    "raceOptimizationV65": {
-      "before": 29793,
-      "after": 28087,
-      "notes": "Race only: attribute-aware conservative mesh simplification; original garage GLB, materials, wheel transforms and mirror surfaces preserved."
-    }
-  },
   "focus": {
     "id": "focus",
     "name": "Ford Focus",
@@ -461,15 +386,15 @@
     },
     "download": "https://huggingface.co/datasets/allenai/objaverse",
     "license": "CC-BY-4.0",
-    "changes": "Normalised to game wheelbase; authentic source body, retuned materials, separated wheels, interior refinement and mobile LOD. Replaced damaged donor wheel geometry with complete clean OEM-style modeled tires and alloy rims, fixed calipers and corrected wheel arch clearances. Lowered rear headrests and added correctly fitted rear side-window gaskets. Explicit named actual source mirror faces (left/right) for in-game live reflection within factory casing.",
+    "changes": "Normalised to game wheelbase; authentic source body, retuned materials, separated wheels, interior refinement and mobile LOD. Replaced damaged donor wheel geometry with complete clean OEM-style modeled tires and alloy rims, fixed calipers and corrected wheel arch clearances. Lowered rear headrests and added correctly fitted rear side-window gaskets. Explicit named actual source mirror faces (left/right) for in-game live reflection within factory casing. Rebalanced front lamp lens and reflector materials, chrome and red rear lamps for clear unlit detail. Corrected door seam shading normals, added four body-colored stock handles and subtle fitted panel seams. Separate clear front lamp cover, graphite inner housing, four projector bezels and narrow rubber perimeter gasket.",
     "coordinates": "+Y up, -Z front, x<0 left",
     "files": {
       "garage": "garage.glb",
       "race": "race.glb"
     },
     "triangles": {
-      "garage": 49511,
-      "race": 30510
+      "garage": 51203,
+      "race": 32202
     },
     "wheelCenters": {
       "WHEEL_FL": [
