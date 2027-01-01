@@ -1,0 +1,794 @@
+{
+  "variant": "after",
+  "frames": [
+    {
+      "label": "garage-default",
+      "id": "focus",
+      "state": "garage",
+      "inspect": false,
+      "yaw": 2.24,
+      "pitch": 0.17,
+      "room": {
+        "meshes": 18,
+        "tris": 3804,
+        "instances": 66,
+        "lights": 3,
+        "geos": 12,
+        "materials": 12,
+        "textures": 2
+      },
+      "pit": {
+        "meshes": 5,
+        "tris": 552,
+        "instances": 46,
+        "lights": 0,
+        "geos": 1,
+        "materials": 5,
+        "textures": 2
+      },
+      "pitFit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      },
+      "ownedTextures": 4,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Workshop",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 101,
+        "calls": 130,
+        "triangles": 163813,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 53,
+        "textures": 19
+      },
+      "gl": 0
+    },
+    {
+      "label": "garage-inspect-0",
+      "id": "focus",
+      "state": "garage",
+      "inspect": true,
+      "yaw": 0,
+      "pitch": 0.035,
+      "room": {
+        "meshes": 18,
+        "tris": 3804,
+        "instances": 66,
+        "lights": 3,
+        "geos": 12,
+        "materials": 12,
+        "textures": 2
+      },
+      "pit": {
+        "meshes": 5,
+        "tris": 552,
+        "instances": 46,
+        "lights": 0,
+        "geos": 1,
+        "materials": 5,
+        "textures": 2
+      },
+      "pitFit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      },
+      "ownedTextures": 4,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Workshop",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 105,
+        "calls": 126,
+        "triangles": 162285,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 53,
+        "textures": 19
+      },
+      "gl": 0
+    },
+    {
+      "label": "garage-inspect-1",
+      "id": "focus",
+      "state": "garage",
+      "inspect": true,
+      "yaw": 1.57,
+      "pitch": 0.035,
+      "room": {
+        "meshes": 18,
+        "tris": 3804,
+        "instances": 66,
+        "lights": 3,
+        "geos": 12,
+        "materials": 12,
+        "textures": 2
+      },
+      "pit": {
+        "meshes": 5,
+        "tris": 552,
+        "instances": 46,
+        "lights": 0,
+        "geos": 1,
+        "materials": 5,
+        "textures": 2
+      },
+      "pitFit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      },
+      "ownedTextures": 4,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Workshop",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 107,
+        "calls": 126,
+        "triangles": 162285,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 53,
+        "textures": 19
+      },
+      "gl": 0
+    },
+    {
+      "label": "garage-inspect-2",
+      "id": "focus",
+      "state": "garage",
+      "inspect": true,
+      "yaw": 3.14,
+      "pitch": 0.035,
+      "room": {
+        "meshes": 18,
+        "tris": 3804,
+        "instances": 66,
+        "lights": 3,
+        "geos": 12,
+        "materials": 12,
+        "textures": 2
+      },
+      "pit": {
+        "meshes": 5,
+        "tris": 552,
+        "instances": 46,
+        "lights": 0,
+        "geos": 1,
+        "materials": 5,
+        "textures": 2
+      },
+      "pitFit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      },
+      "ownedTextures": 4,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Workshop",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 109,
+        "calls": 126,
+        "triangles": 162285,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 53,
+        "textures": 19
+      },
+      "gl": 0
+    },
+    {
+      "label": "garage-inspect-3",
+      "id": "focus",
+      "state": "garage",
+      "inspect": true,
+      "yaw": 4.71,
+      "pitch": 0.035,
+      "room": {
+        "meshes": 18,
+        "tris": 3804,
+        "instances": 66,
+        "lights": 3,
+        "geos": 12,
+        "materials": 12,
+        "textures": 2
+      },
+      "pit": {
+        "meshes": 5,
+        "tris": 552,
+        "instances": 46,
+        "lights": 0,
+        "geos": 1,
+        "materials": 5,
+        "textures": 2
+      },
+      "pitFit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      },
+      "ownedTextures": 4,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Workshop",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 111,
+        "calls": 126,
+        "triangles": 162285,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 53,
+        "textures": 19
+      },
+      "gl": 0
+    },
+    {
+      "label": "garage-inspect-4",
+      "id": "focus",
+      "state": "garage",
+      "inspect": true,
+      "yaw": 2.24,
+      "pitch": 0.61,
+      "room": {
+        "meshes": 18,
+        "tris": 3804,
+        "instances": 66,
+        "lights": 3,
+        "geos": 12,
+        "materials": 12,
+        "textures": 2
+      },
+      "pit": {
+        "meshes": 5,
+        "tris": 552,
+        "instances": 46,
+        "lights": 0,
+        "geos": 1,
+        "materials": 5,
+        "textures": 2
+      },
+      "pitFit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      },
+      "ownedTextures": 4,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Workshop",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 113,
+        "calls": 131,
+        "triangles": 163853,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 58,
+        "textures": 19
+      },
+      "gl": 0
+    },
+    {
+      "label": "garage-inspect-5",
+      "id": "focus",
+      "state": "garage",
+      "inspect": true,
+      "yaw": 5.38,
+      "pitch": 0.61,
+      "room": {
+        "meshes": 18,
+        "tris": 3804,
+        "instances": 66,
+        "lights": 3,
+        "geos": 12,
+        "materials": 12,
+        "textures": 2
+      },
+      "pit": {
+        "meshes": 5,
+        "tris": 552,
+        "instances": 46,
+        "lights": 0,
+        "geos": 1,
+        "materials": 5,
+        "textures": 2
+      },
+      "pitFit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      },
+      "ownedTextures": 4,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Workshop",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 115,
+        "calls": 131,
+        "triangles": 163853,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 59,
+        "textures": 19
+      },
+      "gl": 0
+    },
+    {
+      "label": "showroom-default",
+      "id": "focus",
+      "state": "showroom",
+      "inspect": false,
+      "yaw": 2.24,
+      "pitch": 0.17,
+      "room": {
+        "meshes": 11,
+        "tris": 5422,
+        "instances": 18,
+        "lights": 4,
+        "geos": 10,
+        "materials": 8,
+        "textures": 1
+      },
+      "pit": {
+        "meshes": 0,
+        "tris": 0,
+        "instances": 0,
+        "lights": 0,
+        "geos": 0,
+        "materials": 0,
+        "textures": 0
+      },
+      "pitFit": null,
+      "ownedTextures": 2,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Premium showroom",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 173,
+        "calls": 201,
+        "triangles": 274053,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 54,
+        "textures": 23
+      },
+      "gl": 0
+    },
+    {
+      "label": "showroom-inspect-0",
+      "id": "focus",
+      "state": "showroom",
+      "inspect": true,
+      "yaw": 0,
+      "pitch": 0.035,
+      "room": {
+        "meshes": 11,
+        "tris": 5422,
+        "instances": 18,
+        "lights": 4,
+        "geos": 10,
+        "materials": 8,
+        "textures": 1
+      },
+      "pit": {
+        "meshes": 0,
+        "tris": 0,
+        "instances": 0,
+        "lights": 0,
+        "geos": 0,
+        "materials": 0,
+        "textures": 0
+      },
+      "pitFit": null,
+      "ownedTextures": 2,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Premium showroom",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 178,
+        "calls": 243,
+        "triangles": 333374,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 54,
+        "textures": 23
+      },
+      "gl": 0
+    },
+    {
+      "label": "showroom-inspect-1",
+      "id": "focus",
+      "state": "showroom",
+      "inspect": true,
+      "yaw": 1.57,
+      "pitch": 0.035,
+      "room": {
+        "meshes": 11,
+        "tris": 5422,
+        "instances": 18,
+        "lights": 4,
+        "geos": 10,
+        "materials": 8,
+        "textures": 1
+      },
+      "pit": {
+        "meshes": 0,
+        "tris": 0,
+        "instances": 0,
+        "lights": 0,
+        "geos": 0,
+        "materials": 0,
+        "textures": 0
+      },
+      "pitFit": null,
+      "ownedTextures": 2,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Premium showroom",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 181,
+        "calls": 243,
+        "triangles": 333374,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 54,
+        "textures": 23
+      },
+      "gl": 0
+    },
+    {
+      "label": "showroom-inspect-2",
+      "id": "focus",
+      "state": "showroom",
+      "inspect": true,
+      "yaw": 3.14,
+      "pitch": 0.035,
+      "room": {
+        "meshes": 11,
+        "tris": 5422,
+        "instances": 18,
+        "lights": 4,
+        "geos": 10,
+        "materials": 8,
+        "textures": 1
+      },
+      "pit": {
+        "meshes": 0,
+        "tris": 0,
+        "instances": 0,
+        "lights": 0,
+        "geos": 0,
+        "materials": 0,
+        "textures": 0
+      },
+      "pitFit": null,
+      "ownedTextures": 2,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Premium showroom",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 184,
+        "calls": 241,
+        "triangles": 333286,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 54,
+        "textures": 23
+      },
+      "gl": 0
+    },
+    {
+      "label": "showroom-inspect-3",
+      "id": "focus",
+      "state": "showroom",
+      "inspect": true,
+      "yaw": 4.71,
+      "pitch": 0.035,
+      "room": {
+        "meshes": 11,
+        "tris": 5422,
+        "instances": 18,
+        "lights": 4,
+        "geos": 10,
+        "materials": 8,
+        "textures": 1
+      },
+      "pit": {
+        "meshes": 0,
+        "tris": 0,
+        "instances": 0,
+        "lights": 0,
+        "geos": 0,
+        "materials": 0,
+        "textures": 0
+      },
+      "pitFit": null,
+      "ownedTextures": 2,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Premium showroom",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 187,
+        "calls": 243,
+        "triangles": 333374,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 54,
+        "textures": 23
+      },
+      "gl": 0
+    },
+    {
+      "label": "showroom-inspect-4",
+      "id": "focus",
+      "state": "showroom",
+      "inspect": true,
+      "yaw": 2.24,
+      "pitch": 0.61,
+      "room": {
+        "meshes": 11,
+        "tris": 5422,
+        "instances": 18,
+        "lights": 4,
+        "geos": 10,
+        "materials": 8,
+        "textures": 1
+      },
+      "pit": {
+        "meshes": 0,
+        "tris": 0,
+        "instances": 0,
+        "lights": 0,
+        "geos": 0,
+        "materials": 0,
+        "textures": 0
+      },
+      "pitFit": null,
+      "ownedTextures": 2,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Premium showroom",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 190,
+        "calls": 250,
+        "triangles": 333562,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 57,
+        "textures": 23
+      },
+      "gl": 0
+    },
+    {
+      "label": "showroom-inspect-5",
+      "id": "focus",
+      "state": "showroom",
+      "inspect": true,
+      "yaw": 5.38,
+      "pitch": 0.61,
+      "room": {
+        "meshes": 11,
+        "tris": 5422,
+        "instances": 18,
+        "lights": 4,
+        "geos": 10,
+        "materials": 8,
+        "textures": 1
+      },
+      "pit": {
+        "meshes": 0,
+        "tris": 0,
+        "instances": 0,
+        "lights": 0,
+        "geos": 0,
+        "materials": 0,
+        "textures": 0
+      },
+      "pitFit": null,
+      "ownedTextures": 2,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Premium showroom",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 193,
+        "calls": 250,
+        "triangles": 333562,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 57,
+        "textures": 23
+      },
+      "gl": 0
+    },
+    {
+      "label": "garage-return",
+      "id": "focus",
+      "state": "garage",
+      "inspect": false,
+      "yaw": 2.24,
+      "pitch": 0.17,
+      "room": {
+        "meshes": 18,
+        "tris": 3804,
+        "instances": 66,
+        "lights": 3,
+        "geos": 12,
+        "materials": 12,
+        "textures": 2
+      },
+      "pit": {
+        "meshes": 5,
+        "tris": 552,
+        "instances": 46,
+        "lights": 0,
+        "geos": 1,
+        "materials": 5,
+        "textures": 2
+      },
+      "pitFit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      },
+      "ownedTextures": 4,
+      "rooms": [
+        [
+          "Parking",
+          false
+        ],
+        [
+          "Workshop",
+          true
+        ]
+      ],
+      "stats": {
+        "frame": 258,
+        "calls": 130,
+        "triangles": 163813,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 53,
+        "textures": 20
+      },
+      "gl": 0
+    }
+  ],
+  "errors": [],
+  "menuRooms": [
+    [
+      "Parking",
+      true
+    ]
+  ]
+}

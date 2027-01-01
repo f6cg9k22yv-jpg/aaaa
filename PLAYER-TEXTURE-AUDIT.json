@@ -1,0 +1,5033 @@
+{
+  "aventador": {
+    "garage": {
+      "changedImages": [
+        {
+          "image": 1,
+          "name": "Image_1",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "body_atlas_trim:pbrMetallicRoughness.metallicRoughnessTexture",
+            "paint:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "auxiliary metallic/roughness atlas; diffuse paint and detailed optical/trim atlas unchanged",
+          "bytesBefore": 252677,
+          "bytesAfter": 104688
+        }
+      ],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 429931,
+          "sha256": "a7ee14231ab49c809d1381e08139d2da5844d5feb516c1febf29972b9fa383dc",
+          "uses": [
+            "body_atlas_trim:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 252677,
+          "sha256": "502e898ed72c8719fcf1b895fa449e0c5811543e4ffd5a688db67a60ffb2c21b",
+          "uses": [
+            "body_atlas_trim:pbrMetallicRoughness.metallicRoughnessTexture",
+            "paint:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Aventador paint detail neutral",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 614884,
+          "sha256": "8579d3a20737687d999f38695255182c9c7f95917f88578461741b5b3f9dcc57",
+          "uses": [
+            "paint:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "dashboard-atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 42439,
+          "sha256": "a7d9041dd1acec0297fee8a75e5acf32463e5d4b858ce063e404b072d81a1913",
+          "uses": [
+            "cabin_instruments:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 429931,
+          "sha256": "a7ee14231ab49c809d1381e08139d2da5844d5feb516c1febf29972b9fa383dc",
+          "uses": [
+            "body_atlas_trim:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_1",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 104688,
+          "sha256": "1188affff9279c14491fd86f2b119d7eb8f2842477c9c9eef18c96330f845b73",
+          "uses": [
+            "body_atlas_trim:pbrMetallicRoughness.metallicRoughnessTexture",
+            "paint:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Aventador paint detail neutral",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 614884,
+          "sha256": "8579d3a20737687d999f38695255182c9c7f95917f88578461741b5b3f9dcc57",
+          "uses": [
+            "paint:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "dashboard-atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 42439,
+          "sha256": "a7d9041dd1acec0297fee8a75e5acf32463e5d4b858ce063e404b072d81a1913",
+          "uses": [
+            "cabin_instruments:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 2097640,
+      "glbBytesAfter": 1949644,
+      "RGBA8MipsMiBAllBefore": 21.333,
+      "RGBA8MipsMiBAllAfter": 17.333,
+      "RGBA8MipsMiBActiveBefore": 21.333,
+      "RGBA8MipsMiBActiveAfter": 17.333
+    },
+    "race": {
+      "changedImages": [
+        {
+          "image": 1,
+          "name": "Image_1",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "body_atlas_trim:pbrMetallicRoughness.metallicRoughnessTexture",
+            "paint:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "auxiliary metallic/roughness atlas; diffuse paint and detailed optical/trim atlas unchanged",
+          "bytesBefore": 252677,
+          "bytesAfter": 104688
+        }
+      ],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 429931,
+          "sha256": "a7ee14231ab49c809d1381e08139d2da5844d5feb516c1febf29972b9fa383dc",
+          "uses": [
+            "body_atlas_trim:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 252677,
+          "sha256": "502e898ed72c8719fcf1b895fa449e0c5811543e4ffd5a688db67a60ffb2c21b",
+          "uses": [
+            "body_atlas_trim:pbrMetallicRoughness.metallicRoughnessTexture",
+            "paint:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Aventador paint detail neutral",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 614884,
+          "sha256": "8579d3a20737687d999f38695255182c9c7f95917f88578461741b5b3f9dcc57",
+          "uses": [
+            "paint:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "dashboard-atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 42439,
+          "sha256": "a7d9041dd1acec0297fee8a75e5acf32463e5d4b858ce063e404b072d81a1913",
+          "uses": [
+            "cabin_instruments:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 429931,
+          "sha256": "a7ee14231ab49c809d1381e08139d2da5844d5feb516c1febf29972b9fa383dc",
+          "uses": [
+            "body_atlas_trim:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_1",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 104688,
+          "sha256": "1188affff9279c14491fd86f2b119d7eb8f2842477c9c9eef18c96330f845b73",
+          "uses": [
+            "body_atlas_trim:pbrMetallicRoughness.metallicRoughnessTexture",
+            "paint:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Aventador paint detail neutral",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 614884,
+          "sha256": "8579d3a20737687d999f38695255182c9c7f95917f88578461741b5b3f9dcc57",
+          "uses": [
+            "paint:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "dashboard-atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 42439,
+          "sha256": "a7d9041dd1acec0297fee8a75e5acf32463e5d4b858ce063e404b072d81a1913",
+          "uses": [
+            "cabin_instruments:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 1866076,
+      "glbBytesAfter": 1718084,
+      "RGBA8MipsMiBAllBefore": 21.333,
+      "RGBA8MipsMiBAllAfter": 17.333,
+      "RGBA8MipsMiBActiveBefore": 21.333,
+      "RGBA8MipsMiBActiveAfter": 17.333
+    },
+    "combinedBefore": {
+      "activeMiBSeparate": 42.666,
+      "activeMiBByteUnique": 21.333,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    "combinedAfter": {
+      "activeMiBSeparate": 34.666,
+      "activeMiBByteUnique": 17.333,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  "camry": {
+    "garage": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_6",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 31570,
+          "sha256": "66c17dfa6df86c1546658ac11a7f2148e6687e1f497e03cd573dda1d9d85deec",
+          "uses": [
+            "cabin_Aircons_001:normalTexture",
+            "cabin_Aircons_001:pbrMetallicRoughness.baseColorTexture",
+            "cabin_LED_SCREEN_001:emissiveTexture",
+            "cabin_LED_SCREEN_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_7",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 8343,
+          "sha256": "029826e398848cb2cdf11aebc680142d05c361edb412f1a59dd928d7be7f9db1",
+          "uses": [
+            "cabin_Black_Carbon_004:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_8",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 65720,
+          "sha256": "9267b525867c2cf362b6a172e66108c25e7164abc5da147bf5cc31bbf06484d8",
+          "uses": [
+            "cabin_Carbon_2_001:normalTexture",
+            "cabin_Carbon_2_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_12",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 20177,
+          "sha256": "7c260525d539c96e0192ee7d8e33d0424c902090804bdba1b92c82660d091381",
+          "uses": [
+            "cabin_Leather_001:normalTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_10",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 42676,
+          "sha256": "43adbef3ae2a9b0abbc9d90005e132d5078a6728f42dd7551f7b439451df04c5",
+          "uses": [
+            "cabin_Leather_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_11",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 80390,
+          "sha256": "bfc553f6981a04d8fe5077d6912331eae39b00cd2903bfe2f6561bd2ec0b654f",
+          "uses": [
+            "cabin_Leather_001:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_9",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 77411,
+          "sha256": "28d6b4026cc06e6cbac7a630dfe6316aead1b3658b47356145c325d2e7ea5e5f",
+          "uses": [
+            "cabin_Main_LED_screen_001:emissiveTexture",
+            "cabin_Main_LED_screen_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Image_0",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 148773,
+          "sha256": "786970b9c3cab942396f7e88ba72c0ca699e782067ed0087c7dcee4f89b1eb73",
+          "uses": [
+            "front_led:normalTexture",
+            "indicator_002:normalTexture",
+            "reflector_002:normalTexture",
+            "reflector_rear:normalTexture"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Image_2",
+          "width": 256,
+          "height": 256,
+          "mode": "L",
+          "bytes": 11268,
+          "sha256": "61b27f7d68ec2b3e60d836480e4aa9efe28a9e1cd1337ada46119c0dc09b2304",
+          "uses": [
+            "hazard_light:emissiveTexture"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Image_5",
+          "width": 128,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 4626,
+          "sha256": "b23fc636daf41a68d49aed6bbc2ff55a0e556cf100f7a012bc4344752516a86d",
+          "uses": [
+            "led_light_017:normalTexture"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 93162,
+          "sha256": "be71529d0f657a8b69f6ab209be86f0713d5edd835800a374c512ab05a876e8a",
+          "uses": [
+            "lower_trim_paint:normalTexture"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 53011,
+          "sha256": "2f7c413def5c919dbaf520eee00ad4bbc66a2ef709924bc08531d6d7a0aa4ead",
+          "uses": [
+            "plate_number_002:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Image_1",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 71553,
+          "sha256": "0f8eb17718bb32af1e88c3ae159221dd9a05940bd81e80aaa48198cc62140597",
+          "uses": [
+            "tail_window:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Image_14",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 36818,
+          "sha256": "669f1dfe97bb6575acaa6d7423c92619ecdfb6fbb533331925ae1cc9c9ead0ac",
+          "uses": [
+            "brake_caliper:normalTexture"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "Image_13",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 56895,
+          "sha256": "01f004a825288df889333f72a5ce8f089e98eff0cd118b0fbe78aa81a7eb506f",
+          "uses": [
+            "brake_rotor_002:pbrMetallicRoughness.metallicRoughnessTexture",
+            "brake_rotor_003:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_6",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 31570,
+          "sha256": "66c17dfa6df86c1546658ac11a7f2148e6687e1f497e03cd573dda1d9d85deec",
+          "uses": [
+            "cabin_Aircons_001:normalTexture",
+            "cabin_Aircons_001:pbrMetallicRoughness.baseColorTexture",
+            "cabin_LED_SCREEN_001:emissiveTexture",
+            "cabin_LED_SCREEN_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_7",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 8343,
+          "sha256": "029826e398848cb2cdf11aebc680142d05c361edb412f1a59dd928d7be7f9db1",
+          "uses": [
+            "cabin_Black_Carbon_004:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_8",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 65720,
+          "sha256": "9267b525867c2cf362b6a172e66108c25e7164abc5da147bf5cc31bbf06484d8",
+          "uses": [
+            "cabin_Carbon_2_001:normalTexture",
+            "cabin_Carbon_2_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_12",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 20177,
+          "sha256": "7c260525d539c96e0192ee7d8e33d0424c902090804bdba1b92c82660d091381",
+          "uses": [
+            "cabin_Leather_001:normalTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_10",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 42676,
+          "sha256": "43adbef3ae2a9b0abbc9d90005e132d5078a6728f42dd7551f7b439451df04c5",
+          "uses": [
+            "cabin_Leather_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_11",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 80390,
+          "sha256": "bfc553f6981a04d8fe5077d6912331eae39b00cd2903bfe2f6561bd2ec0b654f",
+          "uses": [
+            "cabin_Leather_001:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_9",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 77411,
+          "sha256": "28d6b4026cc06e6cbac7a630dfe6316aead1b3658b47356145c325d2e7ea5e5f",
+          "uses": [
+            "cabin_Main_LED_screen_001:emissiveTexture",
+            "cabin_Main_LED_screen_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Image_0",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 148773,
+          "sha256": "786970b9c3cab942396f7e88ba72c0ca699e782067ed0087c7dcee4f89b1eb73",
+          "uses": [
+            "front_led:normalTexture",
+            "indicator_002:normalTexture",
+            "reflector_002:normalTexture",
+            "reflector_rear:normalTexture"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Image_2",
+          "width": 256,
+          "height": 256,
+          "mode": "L",
+          "bytes": 11268,
+          "sha256": "61b27f7d68ec2b3e60d836480e4aa9efe28a9e1cd1337ada46119c0dc09b2304",
+          "uses": [
+            "hazard_light:emissiveTexture"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Image_5",
+          "width": 128,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 4626,
+          "sha256": "b23fc636daf41a68d49aed6bbc2ff55a0e556cf100f7a012bc4344752516a86d",
+          "uses": [
+            "led_light_017:normalTexture"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 93162,
+          "sha256": "be71529d0f657a8b69f6ab209be86f0713d5edd835800a374c512ab05a876e8a",
+          "uses": [
+            "lower_trim_paint:normalTexture"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 53011,
+          "sha256": "2f7c413def5c919dbaf520eee00ad4bbc66a2ef709924bc08531d6d7a0aa4ead",
+          "uses": [
+            "plate_number_002:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Image_1",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 71553,
+          "sha256": "0f8eb17718bb32af1e88c3ae159221dd9a05940bd81e80aaa48198cc62140597",
+          "uses": [
+            "tail_window:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Image_14",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 36818,
+          "sha256": "669f1dfe97bb6575acaa6d7423c92619ecdfb6fbb533331925ae1cc9c9ead0ac",
+          "uses": [
+            "brake_caliper:normalTexture"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "Image_13",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 56895,
+          "sha256": "01f004a825288df889333f72a5ce8f089e98eff0cd118b0fbe78aa81a7eb506f",
+          "uses": [
+            "brake_rotor_002:pbrMetallicRoughness.metallicRoughnessTexture",
+            "brake_rotor_003:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 6204108,
+      "glbBytesAfter": 6204108,
+      "RGBA8MipsMiBAllBefore": 11.167,
+      "RGBA8MipsMiBAllAfter": 11.167,
+      "RGBA8MipsMiBActiveBefore": 11.167,
+      "RGBA8MipsMiBActiveAfter": 11.167
+    },
+    "race": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_6",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 31570,
+          "sha256": "66c17dfa6df86c1546658ac11a7f2148e6687e1f497e03cd573dda1d9d85deec",
+          "uses": [
+            "cabin_Aircons_001:normalTexture",
+            "cabin_Aircons_001:pbrMetallicRoughness.baseColorTexture",
+            "cabin_LED_SCREEN_001:emissiveTexture",
+            "cabin_LED_SCREEN_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_7",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 8343,
+          "sha256": "029826e398848cb2cdf11aebc680142d05c361edb412f1a59dd928d7be7f9db1",
+          "uses": [
+            "cabin_Black_Carbon_004:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_8",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 65720,
+          "sha256": "9267b525867c2cf362b6a172e66108c25e7164abc5da147bf5cc31bbf06484d8",
+          "uses": [
+            "cabin_Carbon_2_001:normalTexture",
+            "cabin_Carbon_2_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_12",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 20177,
+          "sha256": "7c260525d539c96e0192ee7d8e33d0424c902090804bdba1b92c82660d091381",
+          "uses": [
+            "cabin_Leather_001:normalTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_10",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 42676,
+          "sha256": "43adbef3ae2a9b0abbc9d90005e132d5078a6728f42dd7551f7b439451df04c5",
+          "uses": [
+            "cabin_Leather_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_11",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 80390,
+          "sha256": "bfc553f6981a04d8fe5077d6912331eae39b00cd2903bfe2f6561bd2ec0b654f",
+          "uses": [
+            "cabin_Leather_001:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_9",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 77411,
+          "sha256": "28d6b4026cc06e6cbac7a630dfe6316aead1b3658b47356145c325d2e7ea5e5f",
+          "uses": [
+            "cabin_Main_LED_screen_001:emissiveTexture",
+            "cabin_Main_LED_screen_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Image_0",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 148773,
+          "sha256": "786970b9c3cab942396f7e88ba72c0ca699e782067ed0087c7dcee4f89b1eb73",
+          "uses": [
+            "front_led:normalTexture",
+            "indicator_002:normalTexture",
+            "reflector_002:normalTexture",
+            "reflector_rear:normalTexture"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Image_2",
+          "width": 256,
+          "height": 256,
+          "mode": "L",
+          "bytes": 11268,
+          "sha256": "61b27f7d68ec2b3e60d836480e4aa9efe28a9e1cd1337ada46119c0dc09b2304",
+          "uses": [
+            "hazard_light:emissiveTexture"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Image_5",
+          "width": 128,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 4626,
+          "sha256": "b23fc636daf41a68d49aed6bbc2ff55a0e556cf100f7a012bc4344752516a86d",
+          "uses": [
+            "led_light_017:normalTexture"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 93162,
+          "sha256": "be71529d0f657a8b69f6ab209be86f0713d5edd835800a374c512ab05a876e8a",
+          "uses": [
+            "lower_trim_paint:normalTexture"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 53011,
+          "sha256": "2f7c413def5c919dbaf520eee00ad4bbc66a2ef709924bc08531d6d7a0aa4ead",
+          "uses": [
+            "plate_number_002:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Image_1",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 71553,
+          "sha256": "0f8eb17718bb32af1e88c3ae159221dd9a05940bd81e80aaa48198cc62140597",
+          "uses": [
+            "tail_window:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Image_14",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 36818,
+          "sha256": "669f1dfe97bb6575acaa6d7423c92619ecdfb6fbb533331925ae1cc9c9ead0ac",
+          "uses": [
+            "brake_caliper:normalTexture"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "Image_13",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 56895,
+          "sha256": "01f004a825288df889333f72a5ce8f089e98eff0cd118b0fbe78aa81a7eb506f",
+          "uses": [
+            "brake_rotor_002:pbrMetallicRoughness.metallicRoughnessTexture",
+            "brake_rotor_003:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_6",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 31570,
+          "sha256": "66c17dfa6df86c1546658ac11a7f2148e6687e1f497e03cd573dda1d9d85deec",
+          "uses": [
+            "cabin_Aircons_001:normalTexture",
+            "cabin_Aircons_001:pbrMetallicRoughness.baseColorTexture",
+            "cabin_LED_SCREEN_001:emissiveTexture",
+            "cabin_LED_SCREEN_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_7",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 8343,
+          "sha256": "029826e398848cb2cdf11aebc680142d05c361edb412f1a59dd928d7be7f9db1",
+          "uses": [
+            "cabin_Black_Carbon_004:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_8",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 65720,
+          "sha256": "9267b525867c2cf362b6a172e66108c25e7164abc5da147bf5cc31bbf06484d8",
+          "uses": [
+            "cabin_Carbon_2_001:normalTexture",
+            "cabin_Carbon_2_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_12",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 20177,
+          "sha256": "7c260525d539c96e0192ee7d8e33d0424c902090804bdba1b92c82660d091381",
+          "uses": [
+            "cabin_Leather_001:normalTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_10",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 42676,
+          "sha256": "43adbef3ae2a9b0abbc9d90005e132d5078a6728f42dd7551f7b439451df04c5",
+          "uses": [
+            "cabin_Leather_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_11",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 80390,
+          "sha256": "bfc553f6981a04d8fe5077d6912331eae39b00cd2903bfe2f6561bd2ec0b654f",
+          "uses": [
+            "cabin_Leather_001:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_9",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 77411,
+          "sha256": "28d6b4026cc06e6cbac7a630dfe6316aead1b3658b47356145c325d2e7ea5e5f",
+          "uses": [
+            "cabin_Main_LED_screen_001:emissiveTexture",
+            "cabin_Main_LED_screen_001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Image_0",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 148773,
+          "sha256": "786970b9c3cab942396f7e88ba72c0ca699e782067ed0087c7dcee4f89b1eb73",
+          "uses": [
+            "front_led:normalTexture",
+            "indicator_002:normalTexture",
+            "reflector_002:normalTexture",
+            "reflector_rear:normalTexture"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Image_2",
+          "width": 256,
+          "height": 256,
+          "mode": "L",
+          "bytes": 11268,
+          "sha256": "61b27f7d68ec2b3e60d836480e4aa9efe28a9e1cd1337ada46119c0dc09b2304",
+          "uses": [
+            "hazard_light:emissiveTexture"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Image_5",
+          "width": 128,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 4626,
+          "sha256": "b23fc636daf41a68d49aed6bbc2ff55a0e556cf100f7a012bc4344752516a86d",
+          "uses": [
+            "led_light_017:normalTexture"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 93162,
+          "sha256": "be71529d0f657a8b69f6ab209be86f0713d5edd835800a374c512ab05a876e8a",
+          "uses": [
+            "lower_trim_paint:normalTexture"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 53011,
+          "sha256": "2f7c413def5c919dbaf520eee00ad4bbc66a2ef709924bc08531d6d7a0aa4ead",
+          "uses": [
+            "plate_number_002:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Image_1",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 71553,
+          "sha256": "0f8eb17718bb32af1e88c3ae159221dd9a05940bd81e80aaa48198cc62140597",
+          "uses": [
+            "tail_window:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Image_14",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 36818,
+          "sha256": "669f1dfe97bb6575acaa6d7423c92619ecdfb6fbb533331925ae1cc9c9ead0ac",
+          "uses": [
+            "brake_caliper:normalTexture"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "Image_13",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 56895,
+          "sha256": "01f004a825288df889333f72a5ce8f089e98eff0cd118b0fbe78aa81a7eb506f",
+          "uses": [
+            "brake_rotor_002:pbrMetallicRoughness.metallicRoughnessTexture",
+            "brake_rotor_003:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 3518268,
+      "glbBytesAfter": 3518268,
+      "RGBA8MipsMiBAllBefore": 11.167,
+      "RGBA8MipsMiBAllAfter": 11.167,
+      "RGBA8MipsMiBActiveBefore": 11.167,
+      "RGBA8MipsMiBActiveAfter": 11.167
+    },
+    "combinedBefore": {
+      "activeMiBSeparate": 22.334,
+      "activeMiBByteUnique": 11.167,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ]
+      ]
+    },
+    "combinedAfter": {
+      "activeMiBSeparate": 22.334,
+      "activeMiBByteUnique": 11.167,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          14
+        ]
+      ]
+    }
+  },
+  "challenger": {
+    "garage": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "L",
+          "bytes": 348962,
+          "sha256": "c749adbe56c261c5195284776912e120c8591553767b0924ec92cc43b63807d1",
+          "uses": [
+            "carbon_fiber:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "L",
+          "bytes": 348962,
+          "sha256": "c749adbe56c261c5195284776912e120c8591553767b0924ec92cc43b63807d1",
+          "uses": [
+            "carbon_fiber:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 5448736,
+      "glbBytesAfter": 5448736,
+      "RGBA8MipsMiBAllBefore": 5.333,
+      "RGBA8MipsMiBAllAfter": 5.333,
+      "RGBA8MipsMiBActiveBefore": 5.333,
+      "RGBA8MipsMiBActiveAfter": 5.333
+    },
+    "race": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "L",
+          "bytes": 348962,
+          "sha256": "c749adbe56c261c5195284776912e120c8591553767b0924ec92cc43b63807d1",
+          "uses": [
+            "carbon_fiber:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "L",
+          "bytes": 348962,
+          "sha256": "c749adbe56c261c5195284776912e120c8591553767b0924ec92cc43b63807d1",
+          "uses": [
+            "carbon_fiber:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 2820104,
+      "glbBytesAfter": 2820104,
+      "RGBA8MipsMiBAllBefore": 5.333,
+      "RGBA8MipsMiBAllAfter": 5.333,
+      "RGBA8MipsMiBActiveBefore": 5.333,
+      "RGBA8MipsMiBActiveAfter": 5.333
+    },
+    "combinedBefore": {
+      "activeMiBSeparate": 10.666,
+      "activeMiBByteUnique": 5.333,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "combinedAfter": {
+      "activeMiBSeparate": 10.666,
+      "activeMiBByteUnique": 5.333,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "corvette_c5": {
+    "garage": {
+      "changedImages": [
+        {
+          "image": 0,
+          "name": "Image_11",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "Glossy_Plastic:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "nearly uniform glossy plastic roughness map",
+          "bytesBefore": 296714,
+          "bytesAfter": 27997
+        },
+        {
+          "image": 1,
+          "name": "Image_12",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "Wipers:pbrMetallicRoughness.baseColorTexture"
+          ],
+          "reason": "low-contrast small wiper trim base colour (not plate/optic/paint)",
+          "bytesBefore": 646206,
+          "bytesAfter": 166827
+        },
+        {
+          "image": 2,
+          "name": "Image_13",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "Wipers:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "low contrast wiper roughness",
+          "bytesBefore": 224380,
+          "bytesAfter": 26945
+        },
+        {
+          "image": 4,
+          "name": "Image_1",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "CorvetteWingEmblem:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "emblem metallic/roughness only; original emblem colour map unchanged",
+          "bytesBefore": 188310,
+          "bytesAfter": 76115
+        },
+        {
+          "image": 5,
+          "name": "Image_14",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "window:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "nearly uniform window roughness",
+          "bytesBefore": 295656,
+          "bytesAfter": 23868
+        },
+        {
+          "image": 6,
+          "name": "Image_17",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "Exhaust:normalTexture"
+          ],
+          "reason": "near-flat exhaust normal map",
+          "bytesBefore": 54534,
+          "bytesAfter": 4394
+        },
+        {
+          "image": 7,
+          "name": "Image_15",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "Exhaust:pbrMetallicRoughness.baseColorTexture"
+          ],
+          "reason": "low-contrast exhaust trim base colour",
+          "bytesBefore": 452430,
+          "bytesAfter": 131081
+        },
+        {
+          "image": 8,
+          "name": "Image_16",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "Exhaust:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "low-contrast exhaust roughness",
+          "bytesBefore": 363434,
+          "bytesAfter": 27562
+        },
+        {
+          "image": 11,
+          "name": "Image_4",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "Brake_Disc:normalTexture"
+          ],
+          "reason": "brake rotor auxiliary normal only; rotor base details unchanged",
+          "bytesBefore": 375802,
+          "bytesAfter": 121781
+        },
+        {
+          "image": 13,
+          "name": "Image_3",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "Brake_Disc:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "brake rotor roughness only",
+          "bytesBefore": 13572,
+          "bytesAfter": 12324
+        },
+        {
+          "image": 16,
+          "name": "Image_6",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "TireMaterial:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "tire roughness only, original garage tire tread normal and actual sidewall lettering retained",
+          "bytesBefore": 258692,
+          "bytesAfter": 114401
+        },
+        {
+          "image": 17,
+          "name": "Image_10",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "Brake_Caliper:normalTexture"
+          ],
+          "reason": "brake caliper auxiliary normal only, actual caliper logo colour map unchanged",
+          "bytesBefore": 498782,
+          "bytesAfter": 145692
+        }
+      ],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_11",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 296714,
+          "sha256": "eb40edf633f0901c11694825ef40c45588176ca029c33e5276b70b118555a786",
+          "uses": [
+            "Glossy_Plastic:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_12",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 646206,
+          "sha256": "571af9468aac7675ea25818d4ee4f513be5ff7268dc89b2d9d63e0c12ef7312b",
+          "uses": [
+            "Wipers:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_13",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 224380,
+          "sha256": "ec56bdc9e2135bd53fcddc9c6dc6b69020ece44185e2ecc50fac9b15070ffc10",
+          "uses": [
+            "Wipers:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 215355,
+          "sha256": "6ed793b7afae3092ac15314d0362b40713294d94f4e19b450c5fed232ed4d584",
+          "uses": [
+            "CorvetteWingEmblem:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 188310,
+          "sha256": "097c703d8bb0a5ef815e9092858ab9e3660645a5c465a29ce5a32139e3768e80",
+          "uses": [
+            "CorvetteWingEmblem:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_14",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 295656,
+          "sha256": "a1cd18a9e1caac9acb98fb341ae12445e095afd4071a8bd8eef7973d048026cc",
+          "uses": [
+            "window:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_17",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 54534,
+          "sha256": "27234cb43757cba61b8a87ca472e7f4faedd695345dd69c4d5569045261e9b0a",
+          "uses": [
+            "Exhaust:normalTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Image_15",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 452430,
+          "sha256": "57bd2333eabf34c6dfaca362312efeb90ec0cdf34347a07a25000e6d42bb55c7",
+          "uses": [
+            "Exhaust:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Image_16",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 363434,
+          "sha256": "29157324f874d79a25109c79642b7e44653212e23f6b15ffab0e08d0ef201bde",
+          "uses": [
+            "Exhaust:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Image_19",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 38913,
+          "sha256": "90e9e0e57bc9f02cee304141780e424855c87d6f117833f6b836d21210288c9a",
+          "uses": [
+            "License_Plate:normalTexture"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Image_18",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 72067,
+          "sha256": "1877e3f71c87de79d225743e327fa09680496bb04e7e0137af60524290ec04bd",
+          "uses": [
+            "License_Plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Image_4",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 375802,
+          "sha256": "1af4fd3de3ad2313527b820ca6d1e31b670c6c63babbe9511ed6666e8b31be87",
+          "uses": [
+            "Brake_Disc:normalTexture"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Image_2",
+          "width": 1024,
+          "height": 1024,
+          "mode": "L",
+          "bytes": 38153,
+          "sha256": "5c23341d2a42f1ba573658180a7b5ef367c2b9d9d4702083335978f26c0e2d37",
+          "uses": [
+            "Brake_Disc:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Image_3",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 13572,
+          "sha256": "2bed588ade51f5cee30c37931c930cd2b4bfec4731015388d816d474ab5da277",
+          "uses": [
+            "Brake_Disc:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "Image_7",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 804000,
+          "sha256": "5ade24ec1e4a7bdbed59be1270427edfaa7de48123f0a0934ec30319e1657121",
+          "uses": [
+            "TireMaterial:normalTexture"
+          ]
+        },
+        {
+          "index": 15,
+          "name": "Image_5",
+          "width": 1024,
+          "height": 1024,
+          "mode": "L",
+          "bytes": 153553,
+          "sha256": "5ec04e3653c69b53c05a9428f3a106fad784eed0e09817ed43ffb29aed44c770",
+          "uses": [
+            "TireMaterial:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 16,
+          "name": "Image_6",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 258692,
+          "sha256": "9b7a8369a6088d90cce29213a73609e47604fa0d24b1c8a8ab5f3c9b4bd0cd76",
+          "uses": [
+            "TireMaterial:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 17,
+          "name": "Image_10",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 498782,
+          "sha256": "6635fa5ef2fe39bc8914caa44a78848387a3b5c09ba7c57413fa0dfeccc1880a",
+          "uses": [
+            "Brake_Caliper:normalTexture"
+          ]
+        },
+        {
+          "index": 18,
+          "name": "Image_8",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 16469,
+          "sha256": "4f7526b51bcf5759e988195648cacc4d03e18d38466936791d65dd186d15431f",
+          "uses": [
+            "Brake_Caliper:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 19,
+          "name": "Image_9",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 10144,
+          "sha256": "93302c1371d04100d80dedb9ca7cdb41acf4b58fe8fc3f3f2f754d10cd13174f",
+          "uses": [
+            "Brake_Caliper:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_11",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 27997,
+          "sha256": "22d452c8407f8738d89bbe2b42b422ccdc669fbece89486cac4b41f83b1780cc",
+          "uses": [
+            "Glossy_Plastic:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_12",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 166827,
+          "sha256": "cada8284c9df9a44fd869ede36e34ec51d31793feded4e5d027e67958e073769",
+          "uses": [
+            "Wipers:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_13",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 26945,
+          "sha256": "54edfb6a6e01accf2e3a77052ed4d107cfb73073fd21d5e078a087da44870c12",
+          "uses": [
+            "Wipers:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 215355,
+          "sha256": "6ed793b7afae3092ac15314d0362b40713294d94f4e19b450c5fed232ed4d584",
+          "uses": [
+            "CorvetteWingEmblem:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_1",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 76115,
+          "sha256": "b5570fabcac9932e5de1e50b70d035a617a70f4f18779ed108b85ceceaa01e9d",
+          "uses": [
+            "CorvetteWingEmblem:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_14",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 23868,
+          "sha256": "89a0c67bff303a6c0a5921f140da3c55025eda19a8e8ef5320d36cb8d71d897c",
+          "uses": [
+            "window:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_17",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 4394,
+          "sha256": "ea9b6af5158129ca0687ef8a4ce2345d90739c917b252cf27d0e630d42d47a73",
+          "uses": [
+            "Exhaust:normalTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Image_15",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 131081,
+          "sha256": "27cafefd0eccf5b136e62086dfc7cf3fc0d85d50c77675a9c55361dfaecfff76",
+          "uses": [
+            "Exhaust:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Image_16",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 27562,
+          "sha256": "4f227215b81d68500be54c0ef1508fad8c7ad45f68a8dd94545766f1d5c250d6",
+          "uses": [
+            "Exhaust:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Image_19",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 38913,
+          "sha256": "90e9e0e57bc9f02cee304141780e424855c87d6f117833f6b836d21210288c9a",
+          "uses": [
+            "License_Plate:normalTexture"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Image_18",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 72067,
+          "sha256": "1877e3f71c87de79d225743e327fa09680496bb04e7e0137af60524290ec04bd",
+          "uses": [
+            "License_Plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 121781,
+          "sha256": "6e4e4815d9b2b9016c6afd0b4725b0fb4e83f8beaa026af8cd8a2ade65cf0d0f",
+          "uses": [
+            "Brake_Disc:normalTexture"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Image_2",
+          "width": 1024,
+          "height": 1024,
+          "mode": "L",
+          "bytes": 38153,
+          "sha256": "5c23341d2a42f1ba573658180a7b5ef367c2b9d9d4702083335978f26c0e2d37",
+          "uses": [
+            "Brake_Disc:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 12324,
+          "sha256": "e6e3be2d6d02e71b044f5feb8c94e8bf35d019eb0638956295f1dd59fadd4049",
+          "uses": [
+            "Brake_Disc:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "Image_7",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 804000,
+          "sha256": "5ade24ec1e4a7bdbed59be1270427edfaa7de48123f0a0934ec30319e1657121",
+          "uses": [
+            "TireMaterial:normalTexture"
+          ]
+        },
+        {
+          "index": 15,
+          "name": "Image_5",
+          "width": 1024,
+          "height": 1024,
+          "mode": "L",
+          "bytes": 153553,
+          "sha256": "5ec04e3653c69b53c05a9428f3a106fad784eed0e09817ed43ffb29aed44c770",
+          "uses": [
+            "TireMaterial:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 16,
+          "name": "Image_6",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 114401,
+          "sha256": "21fd6ba004d30ec9c8b3972835385d3f99510ff34caf7148edd5acf45edc36cc",
+          "uses": [
+            "TireMaterial:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 17,
+          "name": "Image_10",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 145692,
+          "sha256": "834b4c44e22ccbe15e3db38fda66dc2b481c87b10807156171a823fb8a5415b7",
+          "uses": [
+            "Brake_Caliper:normalTexture"
+          ]
+        },
+        {
+          "index": 18,
+          "name": "Image_8",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 16469,
+          "sha256": "4f7526b51bcf5759e988195648cacc4d03e18d38466936791d65dd186d15431f",
+          "uses": [
+            "Brake_Caliper:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 19,
+          "name": "Image_9",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 10144,
+          "sha256": "93302c1371d04100d80dedb9ca7cdb41acf4b58fe8fc3f3f2f754d10cd13174f",
+          "uses": [
+            "Brake_Caliper:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 7924080,
+      "glbBytesAfter": 5134536,
+      "RGBA8MipsMiBAllBefore": 90.667,
+      "RGBA8MipsMiBAllAfter": 37.667,
+      "RGBA8MipsMiBActiveBefore": 90.667,
+      "RGBA8MipsMiBActiveAfter": 37.667
+    },
+    "race": {
+      "changedImages": [
+        {
+          "image": 0,
+          "name": "Image_11",
+          "before": [
+            512,
+            512
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "Glossy_Plastic:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "nearly uniform glossy plastic roughness map",
+          "bytesBefore": 99839,
+          "bytesAfter": 29351
+        },
+        {
+          "image": 1,
+          "name": "Image_12",
+          "before": [
+            512,
+            512
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "Wipers:pbrMetallicRoughness.baseColorTexture"
+          ],
+          "reason": "low-contrast small wiper trim base colour (not plate/optic/paint)",
+          "bytesBefore": 171127,
+          "bytesAfter": 43211
+        },
+        {
+          "image": 2,
+          "name": "Image_13",
+          "before": [
+            512,
+            512
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "Wipers:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "low contrast wiper roughness",
+          "bytesBefore": 70343,
+          "bytesAfter": 29376
+        },
+        {
+          "image": 5,
+          "name": "Image_14",
+          "before": [
+            512,
+            512
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "window:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "nearly uniform window roughness",
+          "bytesBefore": 92639,
+          "bytesAfter": 25958
+        },
+        {
+          "image": 6,
+          "name": "Image_17",
+          "before": [
+            512,
+            512
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "Exhaust:normalTexture"
+          ],
+          "reason": "near-flat exhaust normal map",
+          "bytesBefore": 16866,
+          "bytesAfter": 4795
+        },
+        {
+          "image": 7,
+          "name": "Image_15",
+          "before": [
+            512,
+            512
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "Exhaust:pbrMetallicRoughness.baseColorTexture"
+          ],
+          "reason": "low-contrast exhaust trim base colour",
+          "bytesBefore": 125520,
+          "bytesAfter": 35489
+        },
+        {
+          "image": 8,
+          "name": "Image_16",
+          "before": [
+            512,
+            512
+          ],
+          "after": [
+            256,
+            256
+          ],
+          "role": [
+            "Exhaust:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "low-contrast exhaust roughness",
+          "bytesBefore": 108902,
+          "bytesAfter": 30331
+        }
+      ],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_11",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 99839,
+          "sha256": "7665343006a91e9c69ac006f95f8916f7a8b948e67263d35ec76ccd922128da5",
+          "uses": [
+            "Glossy_Plastic:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_12",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 171127,
+          "sha256": "bab66ee932c09cdc3ba141c512643ce8302825916e6498aeed7f8a7e11b699a9",
+          "uses": [
+            "Wipers:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_13",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 70343,
+          "sha256": "accbe7aa4d0c8bede8987909f942f0a97aabe7b827feda056b7aba0dadc20c60",
+          "uses": [
+            "Wipers:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_0",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 115743,
+          "sha256": "a1bceeb564b474151dfe8a6a92f738b0bf4a946330a9df2e0761dca7ceb85cfb",
+          "uses": [
+            "CorvetteWingEmblem:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_1",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 109542,
+          "sha256": "560369cdc62bfb84bd15b8394bae1ee65e439fbdd60a5404b08e816b08d1ab98",
+          "uses": [
+            "CorvetteWingEmblem:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_14",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 92639,
+          "sha256": "ed29d904d2d7832771f272cc9f1b2271e6b11c3f8a0bdf1ee9a7b6d6ee3d22d7",
+          "uses": [
+            "window:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_17",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 16866,
+          "sha256": "5351b4fda5fd16983b7bad2f4af88d7bf0ce35b1d881519ac79601868207a0ad",
+          "uses": [
+            "Exhaust:normalTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Image_15",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 125520,
+          "sha256": "f78a40315b4e8ed5a6f51badfecf13b5b93f1b01ae901e79ea0cab78bc1b495a",
+          "uses": [
+            "Exhaust:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Image_16",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 108902,
+          "sha256": "822304c398b97282285a00f62a9e37c0df3fb0eef580412e03ca927f57a77f2b",
+          "uses": [
+            "Exhaust:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Image_19",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 38913,
+          "sha256": "90e9e0e57bc9f02cee304141780e424855c87d6f117833f6b836d21210288c9a",
+          "uses": [
+            "License_Plate:normalTexture"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Image_18",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 72067,
+          "sha256": "1877e3f71c87de79d225743e327fa09680496bb04e7e0137af60524290ec04bd",
+          "uses": [
+            "License_Plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 154854,
+          "sha256": "d8b2c52e033ad2ed653eb36492810ff2936882189c98e27d956926173e541547",
+          "uses": [
+            "Brake_Disc:normalTexture"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Image_2",
+          "width": 512,
+          "height": 512,
+          "mode": "L",
+          "bytes": 34509,
+          "sha256": "1259d357ccf9b8bbae98a3635b6e73556df9ef005bc87e66f32d3f6d1e209380",
+          "uses": [
+            "Brake_Disc:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 5277,
+          "sha256": "34e4816f7ccb697ee545978de203f5020dc7d7a3ea087dd4eff28802d9ce4522",
+          "uses": [
+            "Brake_Disc:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "Image_7",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 252715,
+          "sha256": "26ae74425538a65e7d7804afa5d5afd68c9939d5416968dc73399c7ef7f7289e",
+          "uses": [
+            "TireMaterial:normalTexture"
+          ]
+        },
+        {
+          "index": 15,
+          "name": "Image_5",
+          "width": 512,
+          "height": 512,
+          "mode": "L",
+          "bytes": 53719,
+          "sha256": "efd35d4354025d0a803fc6dff0139722735c754cd4855b2c2514e475ce738bc9",
+          "uses": [
+            "TireMaterial:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 16,
+          "name": "Image_6",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 98468,
+          "sha256": "64ec2a6c5b682964ce2bd57c840c3a9aa9c3f48b270b5c4c8b3dab28151e5a8d",
+          "uses": [
+            "TireMaterial:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 17,
+          "name": "Image_10",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 107731,
+          "sha256": "19cfab237a704e820a176c6b3f630ea52929fd2087e12b7635bf51c1f802596d",
+          "uses": [
+            "Brake_Caliper:normalTexture"
+          ]
+        },
+        {
+          "index": 18,
+          "name": "Image_8",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 16469,
+          "sha256": "4f7526b51bcf5759e988195648cacc4d03e18d38466936791d65dd186d15431f",
+          "uses": [
+            "Brake_Caliper:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 19,
+          "name": "Image_9",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 10144,
+          "sha256": "93302c1371d04100d80dedb9ca7cdb41acf4b58fe8fc3f3f2f754d10cd13174f",
+          "uses": [
+            "Brake_Caliper:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_11",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 29351,
+          "sha256": "ea88b4de17baff1f6f954728d83a61bd32fbfaad31f819ba1c382ab0e2bcdab5",
+          "uses": [
+            "Glossy_Plastic:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_12",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 43211,
+          "sha256": "086f4a6e5ef6c1b484cd8ad284b6ef6156e0151bc235850906de144f0243354f",
+          "uses": [
+            "Wipers:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_13",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 29376,
+          "sha256": "b070b375d7141ea50e42e3eba66c7ffd55edf89de743e3eae411fe49fc383354",
+          "uses": [
+            "Wipers:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_0",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 115743,
+          "sha256": "a1bceeb564b474151dfe8a6a92f738b0bf4a946330a9df2e0761dca7ceb85cfb",
+          "uses": [
+            "CorvetteWingEmblem:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_1",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 109542,
+          "sha256": "560369cdc62bfb84bd15b8394bae1ee65e439fbdd60a5404b08e816b08d1ab98",
+          "uses": [
+            "CorvetteWingEmblem:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_14",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 25958,
+          "sha256": "7874f4e97ea3323a6c4a6ff0e7ab0c13f9d8ce724eae3077438e1d0376fd90a9",
+          "uses": [
+            "window:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_17",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 4795,
+          "sha256": "0d69fce045eb9756e1fafada9ac55ee23703ac57009d356e4fe9b0e93774d1ea",
+          "uses": [
+            "Exhaust:normalTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Image_15",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 35489,
+          "sha256": "c1949177f47a2bd9c97e2150ea4a87a62f1defb5f6c1b3ab966d9acdd4af1add",
+          "uses": [
+            "Exhaust:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Image_16",
+          "width": 256,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 30331,
+          "sha256": "9449242b0bb8fd2967a5a5d299552c886bcdc00342f2d23b32074aac612fc93f",
+          "uses": [
+            "Exhaust:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Image_19",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 38913,
+          "sha256": "90e9e0e57bc9f02cee304141780e424855c87d6f117833f6b836d21210288c9a",
+          "uses": [
+            "License_Plate:normalTexture"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Image_18",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 72067,
+          "sha256": "1877e3f71c87de79d225743e327fa09680496bb04e7e0137af60524290ec04bd",
+          "uses": [
+            "License_Plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 154854,
+          "sha256": "d8b2c52e033ad2ed653eb36492810ff2936882189c98e27d956926173e541547",
+          "uses": [
+            "Brake_Disc:normalTexture"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Image_2",
+          "width": 512,
+          "height": 512,
+          "mode": "L",
+          "bytes": 34509,
+          "sha256": "1259d357ccf9b8bbae98a3635b6e73556df9ef005bc87e66f32d3f6d1e209380",
+          "uses": [
+            "Brake_Disc:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 5277,
+          "sha256": "34e4816f7ccb697ee545978de203f5020dc7d7a3ea087dd4eff28802d9ce4522",
+          "uses": [
+            "Brake_Disc:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "Image_7",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 252715,
+          "sha256": "26ae74425538a65e7d7804afa5d5afd68c9939d5416968dc73399c7ef7f7289e",
+          "uses": [
+            "TireMaterial:normalTexture"
+          ]
+        },
+        {
+          "index": 15,
+          "name": "Image_5",
+          "width": 512,
+          "height": 512,
+          "mode": "L",
+          "bytes": 53719,
+          "sha256": "efd35d4354025d0a803fc6dff0139722735c754cd4855b2c2514e475ce738bc9",
+          "uses": [
+            "TireMaterial:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 16,
+          "name": "Image_6",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 98468,
+          "sha256": "64ec2a6c5b682964ce2bd57c840c3a9aa9c3f48b270b5c4c8b3dab28151e5a8d",
+          "uses": [
+            "TireMaterial:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 17,
+          "name": "Image_10",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 107731,
+          "sha256": "19cfab237a704e820a176c6b3f630ea52929fd2087e12b7635bf51c1f802596d",
+          "uses": [
+            "Brake_Caliper:normalTexture"
+          ]
+        },
+        {
+          "index": 18,
+          "name": "Image_8",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 16469,
+          "sha256": "4f7526b51bcf5759e988195648cacc4d03e18d38466936791d65dd186d15431f",
+          "uses": [
+            "Brake_Caliper:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 19,
+          "name": "Image_9",
+          "width": 512,
+          "height": 512,
+          "mode": "P",
+          "bytes": 10144,
+          "sha256": "93302c1371d04100d80dedb9ca7cdb41acf4b58fe8fc3f3f2f754d10cd13174f",
+          "uses": [
+            "Brake_Caliper:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 3692620,
+      "glbBytesAfter": 3205868,
+      "RGBA8MipsMiBAllBefore": 26.667,
+      "RGBA8MipsMiBAllAfter": 19.667,
+      "RGBA8MipsMiBActiveBefore": 26.667,
+      "RGBA8MipsMiBActiveAfter": 19.667
+    },
+    "combinedBefore": {
+      "activeMiBSeparate": 117.334,
+      "activeMiBByteUnique": 112.0,
+      "duplicateImagePairs": [
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ]
+      ]
+    },
+    "combinedAfter": {
+      "activeMiBSeparate": 57.334,
+      "activeMiBByteUnique": 52.0,
+      "duplicateImagePairs": [
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          19
+        ]
+      ]
+    }
+  },
+  "cullinan": {
+    "garage": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "paint-neutral",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 413541,
+          "sha256": "268a9f1dcbed9df378a4b66726d2f0edf50b2f4920750cde3994c6fd9d1dd2db",
+          "uses": [
+            "paint:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 534903,
+          "sha256": "e4a038d79612e1e5aaa44d8e917251e19757cf568a434fb81b3c6a7330a08596",
+          "uses": [
+            "wheel_atlas:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 415904,
+          "sha256": "69b26b457a69b3f63712f32b75b42f6d085c9636474f729f7d620bdc7605d1e4",
+          "uses": [
+            "body_atlas:pbrMetallicRoughness.baseColorTexture",
+            "chrome_atlas:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_2",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 635486,
+          "sha256": "d91a0951ff3775f21c983442ba009d7834be250283a3ae0ec45a044cbcfb51f6",
+          "uses": [
+            "cabin_trim_atlas:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "paint-neutral",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 413541,
+          "sha256": "268a9f1dcbed9df378a4b66726d2f0edf50b2f4920750cde3994c6fd9d1dd2db",
+          "uses": [
+            "paint:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 534903,
+          "sha256": "e4a038d79612e1e5aaa44d8e917251e19757cf568a434fb81b3c6a7330a08596",
+          "uses": [
+            "wheel_atlas:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 415904,
+          "sha256": "69b26b457a69b3f63712f32b75b42f6d085c9636474f729f7d620bdc7605d1e4",
+          "uses": [
+            "body_atlas:pbrMetallicRoughness.baseColorTexture",
+            "chrome_atlas:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_2",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 635486,
+          "sha256": "d91a0951ff3775f21c983442ba009d7834be250283a3ae0ec45a044cbcfb51f6",
+          "uses": [
+            "cabin_trim_atlas:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 2911680,
+      "glbBytesAfter": 2911680,
+      "RGBA8MipsMiBAllBefore": 21.333,
+      "RGBA8MipsMiBAllAfter": 21.333,
+      "RGBA8MipsMiBActiveBefore": 21.333,
+      "RGBA8MipsMiBActiveAfter": 21.333
+    }
+  },
+  "escalade": {
+    "garage": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "headlamp",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 30808,
+          "sha256": "2a40e45c893652da72c007fd18bae11a5ff532a5930fb76f1f4701637d005fa6",
+          "uses": [
+            "headlamp_optics:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "taillamp",
+          "width": 192,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 13561,
+          "sha256": "b827ab9a25addd8c98c0445352aa3fd95f788bc97826f213662235c5bd545802",
+          "uses": [
+            "taillamp_red:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "crest",
+          "width": 400,
+          "height": 400,
+          "mode": "RGB",
+          "bytes": 5569,
+          "sha256": "d3d95908e4e5c7d98b59d78f329f7170681f6890e550537607afbd7c7f484c42",
+          "uses": [
+            "cadillac_crest:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "plate",
+          "width": 512,
+          "height": 220,
+          "mode": "RGB",
+          "bytes": 9688,
+          "sha256": "c51eb2a49410cb504c7f9046c644800a385a5bb023fe5dc4140be6699a1a9650",
+          "uses": [
+            "rear_plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "headlamp",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 30808,
+          "sha256": "2a40e45c893652da72c007fd18bae11a5ff532a5930fb76f1f4701637d005fa6",
+          "uses": [
+            "headlamp_optics:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "taillamp",
+          "width": 192,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 13561,
+          "sha256": "b827ab9a25addd8c98c0445352aa3fd95f788bc97826f213662235c5bd545802",
+          "uses": [
+            "taillamp_red:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "crest",
+          "width": 400,
+          "height": 400,
+          "mode": "RGB",
+          "bytes": 5569,
+          "sha256": "d3d95908e4e5c7d98b59d78f329f7170681f6890e550537607afbd7c7f484c42",
+          "uses": [
+            "cadillac_crest:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "plate",
+          "width": 512,
+          "height": 220,
+          "mode": "RGB",
+          "bytes": 9688,
+          "sha256": "c51eb2a49410cb504c7f9046c644800a385a5bb023fe5dc4140be6699a1a9650",
+          "uses": [
+            "rear_plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 2161456,
+      "glbBytesAfter": 2161456,
+      "RGBA8MipsMiBAllBefore": 3.22,
+      "RGBA8MipsMiBAllAfter": 3.22,
+      "RGBA8MipsMiBActiveBefore": 3.22,
+      "RGBA8MipsMiBActiveAfter": 3.22
+    },
+    "race": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "headlamp",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 30808,
+          "sha256": "2a40e45c893652da72c007fd18bae11a5ff532a5930fb76f1f4701637d005fa6",
+          "uses": [
+            "headlamp_optics:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "taillamp",
+          "width": 192,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 13561,
+          "sha256": "b827ab9a25addd8c98c0445352aa3fd95f788bc97826f213662235c5bd545802",
+          "uses": [
+            "taillamp_red:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "plate",
+          "width": 512,
+          "height": 220,
+          "mode": "RGB",
+          "bytes": 9688,
+          "sha256": "c51eb2a49410cb504c7f9046c644800a385a5bb023fe5dc4140be6699a1a9650",
+          "uses": [
+            "rear_plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "crest",
+          "width": 400,
+          "height": 400,
+          "mode": "RGB",
+          "bytes": 5569,
+          "sha256": "d3d95908e4e5c7d98b59d78f329f7170681f6890e550537607afbd7c7f484c42",
+          "uses": [
+            "cadillac_crest:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "headlamp",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 30808,
+          "sha256": "2a40e45c893652da72c007fd18bae11a5ff532a5930fb76f1f4701637d005fa6",
+          "uses": [
+            "headlamp_optics:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "taillamp",
+          "width": 192,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 13561,
+          "sha256": "b827ab9a25addd8c98c0445352aa3fd95f788bc97826f213662235c5bd545802",
+          "uses": [
+            "taillamp_red:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "plate",
+          "width": 512,
+          "height": 220,
+          "mode": "RGB",
+          "bytes": 9688,
+          "sha256": "c51eb2a49410cb504c7f9046c644800a385a5bb023fe5dc4140be6699a1a9650",
+          "uses": [
+            "rear_plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "crest",
+          "width": 400,
+          "height": 400,
+          "mode": "RGB",
+          "bytes": 5569,
+          "sha256": "d3d95908e4e5c7d98b59d78f329f7170681f6890e550537607afbd7c7f484c42",
+          "uses": [
+            "cadillac_crest:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 1330752,
+      "glbBytesAfter": 1330752,
+      "RGBA8MipsMiBAllBefore": 3.22,
+      "RGBA8MipsMiBAllAfter": 3.22,
+      "RGBA8MipsMiBActiveBefore": 3.22,
+      "RGBA8MipsMiBActiveAfter": 3.22
+    },
+    "combinedBefore": {
+      "activeMiBSeparate": 6.44,
+      "activeMiBByteUnique": 3.22,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    "combinedAfter": {
+      "activeMiBSeparate": 6.44,
+      "activeMiBByteUnique": 3.22,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    }
+  },
+  "focus": {
+    "garage": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [],
+      "imagesAfter": [],
+      "glbBytesBefore": 3967932,
+      "glbBytesAfter": 3967932,
+      "RGBA8MipsMiBAllBefore": 0.0,
+      "RGBA8MipsMiBAllAfter": 0.0,
+      "RGBA8MipsMiBActiveBefore": 0.0,
+      "RGBA8MipsMiBActiveAfter": 0.0
+    },
+    "race": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [],
+      "imagesAfter": [],
+      "glbBytesBefore": 2400040,
+      "glbBytesAfter": 2400040,
+      "RGBA8MipsMiBAllBefore": 0.0,
+      "RGBA8MipsMiBAllAfter": 0.0,
+      "RGBA8MipsMiBActiveBefore": 0.0,
+      "RGBA8MipsMiBActiveAfter": 0.0
+    },
+    "combinedBefore": {
+      "activeMiBSeparate": 0.0,
+      "activeMiBByteUnique": 0.0,
+      "duplicateImagePairs": []
+    },
+    "combinedAfter": {
+      "activeMiBSeparate": 0.0,
+      "activeMiBByteUnique": 0.0,
+      "duplicateImagePairs": []
+    }
+  },
+  "giulia": {
+    "garage": {
+      "changedImages": [
+        {
+          "image": 1,
+          "name": "Image_4",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "bmw_logo:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "BMW logo roughness/metallic only; logo base art untouched",
+          "bytesBefore": 131865,
+          "bytesAfter": 55970
+        }
+      ],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_3",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 521006,
+          "sha256": "2e67c83716bccf0b5a9806c143d087c91825ea07f039a75466ffc40b5149c944",
+          "uses": [
+            "bmw_logo:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_4",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 131865,
+          "sha256": "b8483b7eb8e95e3b29343f2ef601f7317813a29340d81393fde478e4eee50fb0",
+          "uses": [
+            "bmw_logo:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_9",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 26482,
+          "sha256": "71e000cedcfced73edae84c2461ff1f153bd0cd9fe93d3a93783b3729388fc4d",
+          "uses": [
+            "cabin_dash:emissiveTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_6",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 518943,
+          "sha256": "5f4f8f71592a5abd6beeb9bf96525391e934b82406b3c4272fb8b8d786228899",
+          "uses": [
+            "glass_light_back:extensions.KHR_materials_clearcoat.clearcoatNormalTexture",
+            "orange_glass_light_back:extensions.KHR_materials_clearcoat.clearcoatNormalTexture",
+            "red_light_glass:extensions.KHR_materials_clearcoat.clearcoatNormalTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_8",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 254110,
+          "sha256": "5fc0198092184cc5d49eaa5c7c8258004aafc96bfb6ec9cd01313490e5d8bf4d",
+          "uses": [
+            "number_plate:normalTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_7",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 99417,
+          "sha256": "2e95bf6e84a0177b7e7ceda0db8828df627880bf936bafed795d70c6909651a4",
+          "uses": [
+            "number_plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_5",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 43504,
+          "sha256": "0de58864d29d69c2e999d64d86c104111b829f410e81d800dc9dad4b21811066",
+          "uses": [
+            "orange_glass_light_front:normalTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_3",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 521006,
+          "sha256": "2e67c83716bccf0b5a9806c143d087c91825ea07f039a75466ffc40b5149c944",
+          "uses": [
+            "bmw_logo:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 55970,
+          "sha256": "02d1e619932ef923dfd04272f53272ae3e0e2c5e6547a4e28363e34d3fd4c632",
+          "uses": [
+            "bmw_logo:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_9",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 26482,
+          "sha256": "71e000cedcfced73edae84c2461ff1f153bd0cd9fe93d3a93783b3729388fc4d",
+          "uses": [
+            "cabin_dash:emissiveTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_6",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 518943,
+          "sha256": "5f4f8f71592a5abd6beeb9bf96525391e934b82406b3c4272fb8b8d786228899",
+          "uses": [
+            "glass_light_back:extensions.KHR_materials_clearcoat.clearcoatNormalTexture",
+            "orange_glass_light_back:extensions.KHR_materials_clearcoat.clearcoatNormalTexture",
+            "red_light_glass:extensions.KHR_materials_clearcoat.clearcoatNormalTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_8",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 254110,
+          "sha256": "5fc0198092184cc5d49eaa5c7c8258004aafc96bfb6ec9cd01313490e5d8bf4d",
+          "uses": [
+            "number_plate:normalTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_7",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 99417,
+          "sha256": "2e95bf6e84a0177b7e7ceda0db8828df627880bf936bafed795d70c6909651a4",
+          "uses": [
+            "number_plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_5",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 43504,
+          "sha256": "0de58864d29d69c2e999d64d86c104111b829f410e81d800dc9dad4b21811066",
+          "uses": [
+            "orange_glass_light_front:normalTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 4284744,
+      "glbBytesAfter": 4208836,
+      "RGBA8MipsMiBAllBefore": 19.333,
+      "RGBA8MipsMiBAllAfter": 15.333,
+      "RGBA8MipsMiBActiveBefore": 19.333,
+      "RGBA8MipsMiBActiveAfter": 15.333
+    },
+    "race": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 193853,
+          "sha256": "16cdceb8e324841f7c103ffa84c4d0e12b38809102cd238e02155e67877685ae",
+          "uses": [
+            "bmw_logo:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 75045,
+          "sha256": "0dedb57ed20996068d4bf4f92a91f6df0b39b025b2b18b8fec98940992d85541",
+          "uses": [
+            "bmw_logo:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_9",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 26482,
+          "sha256": "71e000cedcfced73edae84c2461ff1f153bd0cd9fe93d3a93783b3729388fc4d",
+          "uses": [
+            "cabin_dash:emissiveTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_6",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 249672,
+          "sha256": "6211e24765e0d9dd55229c804281f6739c019ecb816c36c4cbc262d7b4ace28a",
+          "uses": [
+            "glass_light_back:extensions.KHR_materials_clearcoat.clearcoatNormalTexture",
+            "orange_glass_light_back:extensions.KHR_materials_clearcoat.clearcoatNormalTexture",
+            "red_light_glass:extensions.KHR_materials_clearcoat.clearcoatNormalTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_8",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 254110,
+          "sha256": "5fc0198092184cc5d49eaa5c7c8258004aafc96bfb6ec9cd01313490e5d8bf4d",
+          "uses": [
+            "number_plate:normalTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_7",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 99417,
+          "sha256": "2e95bf6e84a0177b7e7ceda0db8828df627880bf936bafed795d70c6909651a4",
+          "uses": [
+            "number_plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_5",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 43504,
+          "sha256": "0de58864d29d69c2e999d64d86c104111b829f410e81d800dc9dad4b21811066",
+          "uses": [
+            "orange_glass_light_front:normalTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 193853,
+          "sha256": "16cdceb8e324841f7c103ffa84c4d0e12b38809102cd238e02155e67877685ae",
+          "uses": [
+            "bmw_logo:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 75045,
+          "sha256": "0dedb57ed20996068d4bf4f92a91f6df0b39b025b2b18b8fec98940992d85541",
+          "uses": [
+            "bmw_logo:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_9",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 26482,
+          "sha256": "71e000cedcfced73edae84c2461ff1f153bd0cd9fe93d3a93783b3729388fc4d",
+          "uses": [
+            "cabin_dash:emissiveTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_6",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 249672,
+          "sha256": "6211e24765e0d9dd55229c804281f6739c019ecb816c36c4cbc262d7b4ace28a",
+          "uses": [
+            "glass_light_back:extensions.KHR_materials_clearcoat.clearcoatNormalTexture",
+            "orange_glass_light_back:extensions.KHR_materials_clearcoat.clearcoatNormalTexture",
+            "red_light_glass:extensions.KHR_materials_clearcoat.clearcoatNormalTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_8",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 254110,
+          "sha256": "5fc0198092184cc5d49eaa5c7c8258004aafc96bfb6ec9cd01313490e5d8bf4d",
+          "uses": [
+            "number_plate:normalTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_7",
+          "width": 512,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 99417,
+          "sha256": "2e95bf6e84a0177b7e7ceda0db8828df627880bf936bafed795d70c6909651a4",
+          "uses": [
+            "number_plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_5",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 43504,
+          "sha256": "0de58864d29d69c2e999d64d86c104111b829f410e81d800dc9dad4b21811066",
+          "uses": [
+            "orange_glass_light_front:normalTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 2659448,
+      "glbBytesAfter": 2659448,
+      "RGBA8MipsMiBAllBefore": 7.333,
+      "RGBA8MipsMiBAllAfter": 7.333,
+      "RGBA8MipsMiBActiveBefore": 7.333,
+      "RGBA8MipsMiBActiveAfter": 7.333
+    },
+    "combinedBefore": {
+      "activeMiBSeparate": 26.666,
+      "activeMiBByteUnique": 23.333,
+      "duplicateImagePairs": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    "combinedAfter": {
+      "activeMiBSeparate": 22.666,
+      "activeMiBByteUnique": 19.333,
+      "duplicateImagePairs": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    }
+  },
+  "golf": {
+    "garage": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [],
+      "imagesAfter": [],
+      "glbBytesBefore": 2304800,
+      "glbBytesAfter": 2304800,
+      "RGBA8MipsMiBAllBefore": 0.0,
+      "RGBA8MipsMiBAllAfter": 0.0,
+      "RGBA8MipsMiBActiveBefore": 0.0,
+      "RGBA8MipsMiBActiveAfter": 0.0
+    },
+    "race": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [],
+      "imagesAfter": [],
+      "glbBytesBefore": 1544876,
+      "glbBytesAfter": 1544876,
+      "RGBA8MipsMiBAllBefore": 0.0,
+      "RGBA8MipsMiBAllAfter": 0.0,
+      "RGBA8MipsMiBActiveBefore": 0.0,
+      "RGBA8MipsMiBActiveAfter": 0.0
+    },
+    "combinedBefore": {
+      "activeMiBSeparate": 0.0,
+      "activeMiBByteUnique": 0.0,
+      "duplicateImagePairs": []
+    },
+    "combinedAfter": {
+      "activeMiBSeparate": 0.0,
+      "activeMiBByteUnique": 0.0,
+      "duplicateImagePairs": []
+    }
+  },
+  "passat": {
+    "garage": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 162265,
+          "sha256": "bd395ad27e481eb9ad5e42e5a0887b9407f818b9429c5bed25eb61fff16889cf",
+          "uses": [
+            "plate_plate:normalTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 512,
+          "mode": "RGBA",
+          "bytes": 55138,
+          "sha256": "6e9544cd098a28272c5fa3f067215583a47093fa889451ca9a4a5c497b8b7aee",
+          "uses": [
+            "plate_plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_2",
+          "width": 128,
+          "height": 128,
+          "mode": "P",
+          "bytes": 388,
+          "sha256": "67a127ebea5847c9d14db097dfa70bb0c63edba7191b68339b286702c4bbdc34",
+          "uses": [
+            "tail_skin_rearlight_cover:normalTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 162265,
+          "sha256": "bd395ad27e481eb9ad5e42e5a0887b9407f818b9429c5bed25eb61fff16889cf",
+          "uses": [
+            "plate_plate:normalTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 512,
+          "mode": "RGBA",
+          "bytes": 55138,
+          "sha256": "6e9544cd098a28272c5fa3f067215583a47093fa889451ca9a4a5c497b8b7aee",
+          "uses": [
+            "plate_plate:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_2",
+          "width": 128,
+          "height": 128,
+          "mode": "P",
+          "bytes": 388,
+          "sha256": "67a127ebea5847c9d14db097dfa70bb0c63edba7191b68339b286702c4bbdc34",
+          "uses": [
+            "tail_skin_rearlight_cover:normalTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 1360136,
+      "glbBytesAfter": 1360136,
+      "RGBA8MipsMiBAllBefore": 5.417,
+      "RGBA8MipsMiBAllAfter": 5.417,
+      "RGBA8MipsMiBActiveBefore": 5.417,
+      "RGBA8MipsMiBActiveAfter": 5.417
+    },
+    "race": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 162265,
+          "sha256": "bd395ad27e481eb9ad5e42e5a0887b9407f818b9429c5bed25eb61fff16889cf",
+          "uses": [
+            "plate_plate.001:normalTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 512,
+          "mode": "RGBA",
+          "bytes": 55138,
+          "sha256": "6e9544cd098a28272c5fa3f067215583a47093fa889451ca9a4a5c497b8b7aee",
+          "uses": [
+            "plate_plate.001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_2",
+          "width": 128,
+          "height": 128,
+          "mode": "P",
+          "bytes": 388,
+          "sha256": "67a127ebea5847c9d14db097dfa70bb0c63edba7191b68339b286702c4bbdc34",
+          "uses": [
+            "tail_skin_rearlight_cover.001:normalTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 162265,
+          "sha256": "bd395ad27e481eb9ad5e42e5a0887b9407f818b9429c5bed25eb61fff16889cf",
+          "uses": [
+            "plate_plate.001:normalTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 512,
+          "mode": "RGBA",
+          "bytes": 55138,
+          "sha256": "6e9544cd098a28272c5fa3f067215583a47093fa889451ca9a4a5c497b8b7aee",
+          "uses": [
+            "plate_plate.001:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_2",
+          "width": 128,
+          "height": 128,
+          "mode": "P",
+          "bytes": 388,
+          "sha256": "67a127ebea5847c9d14db097dfa70bb0c63edba7191b68339b286702c4bbdc34",
+          "uses": [
+            "tail_skin_rearlight_cover.001:normalTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 1027048,
+      "glbBytesAfter": 1027048,
+      "RGBA8MipsMiBAllBefore": 5.417,
+      "RGBA8MipsMiBAllAfter": 5.417,
+      "RGBA8MipsMiBActiveBefore": 5.417,
+      "RGBA8MipsMiBActiveAfter": 5.417
+    },
+    "combinedBefore": {
+      "activeMiBSeparate": 10.834,
+      "activeMiBByteUnique": 5.417,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "combinedAfter": {
+      "activeMiBSeparate": 10.834,
+      "activeMiBByteUnique": 5.417,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    }
+  },
+  "skyline_r34": {
+    "garage": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "dashboard-atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 43865,
+          "sha256": "15c23445b04b19d73213007192b0b67f6611bc6274e11982964d8e2aefeaa9d5",
+          "uses": [
+            "cabin_instruments:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "dashboard-atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 43865,
+          "sha256": "15c23445b04b19d73213007192b0b67f6611bc6274e11982964d8e2aefeaa9d5",
+          "uses": [
+            "cabin_instruments:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 1562860,
+      "glbBytesAfter": 1562860,
+      "RGBA8MipsMiBAllBefore": 5.333,
+      "RGBA8MipsMiBAllAfter": 5.333,
+      "RGBA8MipsMiBActiveBefore": 5.333,
+      "RGBA8MipsMiBActiveAfter": 5.333
+    },
+    "race": {
+      "changedImages": [],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "dashboard-atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 43865,
+          "sha256": "15c23445b04b19d73213007192b0b67f6611bc6274e11982964d8e2aefeaa9d5",
+          "uses": [
+            "cabin_instruments:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "dashboard-atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 43865,
+          "sha256": "15c23445b04b19d73213007192b0b67f6611bc6274e11982964d8e2aefeaa9d5",
+          "uses": [
+            "cabin_instruments:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 1190556,
+      "glbBytesAfter": 1190556,
+      "RGBA8MipsMiBAllBefore": 5.333,
+      "RGBA8MipsMiBAllAfter": 5.333,
+      "RGBA8MipsMiBActiveBefore": 5.333,
+      "RGBA8MipsMiBActiveAfter": 5.333
+    },
+    "combinedBefore": {
+      "activeMiBSeparate": 10.666,
+      "activeMiBByteUnique": 5.333,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "combinedAfter": {
+      "activeMiBSeparate": 10.666,
+      "activeMiBByteUnique": 5.333,
+      "duplicateImagePairs": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "vaz2107": {
+    "garage": {
+      "changedImages": [
+        {
+          "image": 0,
+          "name": "Image_1",
+          "before": [
+            768,
+            768
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "cabin_factory_upholstery:normalTexture"
+          ],
+          "reason": "upholstery normal only; seat, dash and original cabin base colour unchanged",
+          "bytesBefore": 340748,
+          "bytesAfter": 259297
+        },
+        {
+          "image": 8,
+          "name": "Image_4",
+          "before": [
+            768,
+            768
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "underbody:normalTexture",
+            "wheel_tire_rim:normalTexture",
+            "wheel_tire_rim.001:normalTexture",
+            "wheel_tire_rim.002:normalTexture",
+            "wheel_tire_rim.003:normalTexture"
+          ],
+          "reason": "underbody/tire-rim auxiliary normal only; same UV and actual wheel base map retained",
+          "bytesBefore": 211568,
+          "bytesAfter": 187821
+        },
+        {
+          "image": 9,
+          "name": "Image_3",
+          "before": [
+            768,
+            768
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "underbody:occlusionTexture",
+            "underbody:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim:occlusionTexture",
+            "wheel_tire_rim:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim.001:occlusionTexture",
+            "wheel_tire_rim.001:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim.002:occlusionTexture",
+            "wheel_tire_rim.002:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim.003:occlusionTexture",
+            "wheel_tire_rim.003:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "underbody/wheel metallic-roughness and AO",
+          "bytesBefore": 213858,
+          "bytesAfter": 222648
+        },
+        {
+          "image": 12,
+          "name": "Image_13",
+          "before": [
+            768,
+            768
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "paint:occlusionTexture",
+            "body_textured_trim:occlusionTexture",
+            "body_textured_trim:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "paint/trim broad AO and trim metallic-roughness; actual neutral paint normal/base and optical atlas unchanged",
+          "bytesBefore": 203310,
+          "bytesAfter": 205673
+        }
+      ],
+      "exactDuplicateImages": [
+        {
+          "image": 7,
+          "canonical": 6,
+          "textureReferencesRepointed": 1
+        }
+      ],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_1",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 340748,
+          "sha256": "c953b671d997b14c731834b190310f4a72a408ebc659c0806d51bc6946c26a95",
+          "uses": [
+            "cabin_factory_upholstery:normalTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 214409,
+          "sha256": "532fbfc7fb127c84c6bed4fd76164463934eec7f33b82d5194c4fb4859a894ca",
+          "uses": [
+            "cabin_factory_upholstery:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_7",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 11612,
+          "sha256": "49ff4d49ba5b1fc7646ed9eee163ca4eac78afee5034f066e7bd3280ff5abb6d",
+          "uses": []
+        },
+        {
+          "index": 3,
+          "name": "Image_6",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 99352,
+          "sha256": "5888fbc335036db5a9344ae495fc47bca87d9417b3cc9d2e94ff71c814d7f3b4",
+          "uses": []
+        },
+        {
+          "index": 4,
+          "name": "Image_10",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 198974,
+          "sha256": "5c636f161cf241334270fe89b26e548375e4e24bf22b9e01264e7b0f1af2542a",
+          "uses": [
+            "details:normalTexture",
+            "lamp_glass:normalTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_9",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 240210,
+          "sha256": "d3ad0d89225ba0af78df856c3fd13bd4a6dd30770ad3b9e2f0a93e64f376ab6b",
+          "uses": [
+            "details:occlusionTexture",
+            "details:pbrMetallicRoughness.metallicRoughnessTexture",
+            "lamp_glass:occlusionTexture",
+            "lamp_glass:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_8",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 258885,
+          "sha256": "10593872b20ce7084ab70ac3834d64de1153531dad3447e5d8f16eaa3e65f397",
+          "uses": [
+            "details:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Image_11",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 258885,
+          "sha256": "10593872b20ce7084ab70ac3834d64de1153531dad3447e5d8f16eaa3e65f397",
+          "uses": [
+            "lamp_glass:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Image_4",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 211568,
+          "sha256": "6759e9ec5d630eaaa142159c5237ec84d4906b32410c45a2a3d89420d197a107",
+          "uses": [
+            "underbody:normalTexture",
+            "wheel_tire_rim:normalTexture",
+            "wheel_tire_rim.001:normalTexture",
+            "wheel_tire_rim.002:normalTexture",
+            "wheel_tire_rim.003:normalTexture"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Image_3",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 213858,
+          "sha256": "825e3b258d2a9d440c3357b11deb98e2151eb97951e3705da5c187577da30999",
+          "uses": [
+            "underbody:occlusionTexture",
+            "underbody:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim:occlusionTexture",
+            "wheel_tire_rim:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim.001:occlusionTexture",
+            "wheel_tire_rim.001:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim.002:occlusionTexture",
+            "wheel_tire_rim.002:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim.003:occlusionTexture",
+            "wheel_tire_rim.003:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Image_2",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 213202,
+          "sha256": "9ccfa876a564cf0a88d8aa3b3d7f76fb801c33dbe000f5ed46736141582fe821",
+          "uses": [
+            "underbody:pbrMetallicRoughness.baseColorTexture",
+            "wheel_tire_rim:pbrMetallicRoughness.baseColorTexture",
+            "wheel_tire_rim.001:pbrMetallicRoughness.baseColorTexture",
+            "wheel_tire_rim.002:pbrMetallicRoughness.baseColorTexture",
+            "wheel_tire_rim.003:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Image_14",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 171549,
+          "sha256": "204e29204deff4d032eb8a3d339086809becaf9462051da508bd793b8786b0e3",
+          "uses": [
+            "paint:normalTexture",
+            "body_textured_trim:normalTexture"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Image_13",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 203310,
+          "sha256": "80822bed14ccda17808fe145305af1724e94e6be9c79015b6488ee256a61975c",
+          "uses": [
+            "paint:occlusionTexture",
+            "body_textured_trim:occlusionTexture",
+            "body_textured_trim:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Image_12",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 218912,
+          "sha256": "6babe3f1c80d05af3a5afd0d8d3e90da44723ca63837f82077460970f12b2480",
+          "uses": [
+            "body_textured_trim:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "VAZ 2107 neutralized paint atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 163792,
+          "sha256": "d2454c9bae43d7300975b2c59c00a628c1c676ec4a75372c83a8093a475eb9da",
+          "uses": [
+            "paint:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_1",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 259297,
+          "sha256": "70e5c655ddea160c0d886ec0b9b30a1c756540789545e580016cd309ce1c3a09",
+          "uses": [
+            "cabin_factory_upholstery:normalTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_0",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 214409,
+          "sha256": "532fbfc7fb127c84c6bed4fd76164463934eec7f33b82d5194c4fb4859a894ca",
+          "uses": [
+            "cabin_factory_upholstery:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_7",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 11612,
+          "sha256": "49ff4d49ba5b1fc7646ed9eee163ca4eac78afee5034f066e7bd3280ff5abb6d",
+          "uses": []
+        },
+        {
+          "index": 3,
+          "name": "Image_6",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 99352,
+          "sha256": "5888fbc335036db5a9344ae495fc47bca87d9417b3cc9d2e94ff71c814d7f3b4",
+          "uses": []
+        },
+        {
+          "index": 4,
+          "name": "Image_10",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 198974,
+          "sha256": "5c636f161cf241334270fe89b26e548375e4e24bf22b9e01264e7b0f1af2542a",
+          "uses": [
+            "details:normalTexture",
+            "lamp_glass:normalTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_9",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 240210,
+          "sha256": "d3ad0d89225ba0af78df856c3fd13bd4a6dd30770ad3b9e2f0a93e64f376ab6b",
+          "uses": [
+            "details:occlusionTexture",
+            "details:pbrMetallicRoughness.metallicRoughnessTexture",
+            "lamp_glass:occlusionTexture",
+            "lamp_glass:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_8",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 258885,
+          "sha256": "10593872b20ce7084ab70ac3834d64de1153531dad3447e5d8f16eaa3e65f397",
+          "uses": [
+            "details:pbrMetallicRoughness.baseColorTexture",
+            "lamp_glass:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Image_11",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 258885,
+          "sha256": "10593872b20ce7084ab70ac3834d64de1153531dad3447e5d8f16eaa3e65f397",
+          "uses": []
+        },
+        {
+          "index": 8,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 187821,
+          "sha256": "b34d10cb6a03ea48f77bf6f5d094461d7d29fdc1a2e0c1e320677d94d51072c3",
+          "uses": [
+            "underbody:normalTexture",
+            "wheel_tire_rim:normalTexture",
+            "wheel_tire_rim.001:normalTexture",
+            "wheel_tire_rim.002:normalTexture",
+            "wheel_tire_rim.003:normalTexture"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 222648,
+          "sha256": "a42edc6a7937c49768d456419570590ef9ee92b940fb939b947e64f67d85c57e",
+          "uses": [
+            "underbody:occlusionTexture",
+            "underbody:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim:occlusionTexture",
+            "wheel_tire_rim:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim.001:occlusionTexture",
+            "wheel_tire_rim.001:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim.002:occlusionTexture",
+            "wheel_tire_rim.002:pbrMetallicRoughness.metallicRoughnessTexture",
+            "wheel_tire_rim.003:occlusionTexture",
+            "wheel_tire_rim.003:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Image_2",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 213202,
+          "sha256": "9ccfa876a564cf0a88d8aa3b3d7f76fb801c33dbe000f5ed46736141582fe821",
+          "uses": [
+            "underbody:pbrMetallicRoughness.baseColorTexture",
+            "wheel_tire_rim:pbrMetallicRoughness.baseColorTexture",
+            "wheel_tire_rim.001:pbrMetallicRoughness.baseColorTexture",
+            "wheel_tire_rim.002:pbrMetallicRoughness.baseColorTexture",
+            "wheel_tire_rim.003:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Image_14",
+          "width": 768,
+          "height": 768,
+          "mode": "RGB",
+          "bytes": 171549,
+          "sha256": "204e29204deff4d032eb8a3d339086809becaf9462051da508bd793b8786b0e3",
+          "uses": [
+            "paint:normalTexture",
+            "body_textured_trim:normalTexture"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Image_13",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 205673,
+          "sha256": "22dfbec6c2cb2ebfc8df3fc0ef9b64240cbd17ec242b2d9bd54662a737131fec",
+          "uses": [
+            "paint:occlusionTexture",
+            "body_textured_trim:occlusionTexture",
+            "body_textured_trim:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Image_12",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 218912,
+          "sha256": "6babe3f1c80d05af3a5afd0d8d3e90da44723ca63837f82077460970f12b2480",
+          "uses": [
+            "body_textured_trim:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "VAZ 2107 neutralized paint atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 163792,
+          "sha256": "d2454c9bae43d7300975b2c59c00a628c1c676ec4a75372c83a8093a475eb9da",
+          "uses": [
+            "paint:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 4108208,
+      "glbBytesAfter": 3755280,
+      "RGBA8MipsMiBAllBefore": 59.0,
+      "RGBA8MipsMiBAllAfter": 52.333,
+      "RGBA8MipsMiBActiveBefore": 53.0,
+      "RGBA8MipsMiBActiveAfter": 41.0
+    }
+  },
+  "porsche_spyder": {
+    "shared": {
+      "changedImages": [
+        {
+          "image": 1,
+          "name": "Image_4",
+          "before": [
+            1024,
+            1024
+          ],
+          "after": [
+            512,
+            512
+          ],
+          "role": [
+            "rubber:pbrMetallicRoughness.metallicRoughnessTexture"
+          ],
+          "reason": "rubber metallic/roughness only; original tire normal, logo, cockpit and lamp maps untouched",
+          "bytesBefore": 251338,
+          "bytesAfter": 100237
+        }
+      ],
+      "exactDuplicateImages": [],
+      "imagesBefore": [
+        {
+          "index": 0,
+          "name": "Image_5",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 503349,
+          "sha256": "842c0b191e41a80ca99823d7fb4d15b8fcd49d204dc915db7b5cdecc93fdee82",
+          "uses": [
+            "rubber:normalTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_4",
+          "width": 1024,
+          "height": 1024,
+          "mode": "P",
+          "bytes": 251338,
+          "sha256": "7257268605c3d2bb2bbdeceb3c84feaf4af48bc333b889c06d4792fa836ce1ec",
+          "uses": [
+            "rubber:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_7",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 72392,
+          "sha256": "c2e0ba63d93e0ea063b5ee9f4fed686cc2253ec8511d64d86e5bbdf839ad2601",
+          "uses": [
+            "tex_shiny:emissiveTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_6",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 519206,
+          "sha256": "afad5dafe7d8db4d2f6b8687ac37cf51daa4bcb943d28578667d7c2fcaccfa62",
+          "uses": [
+            "tex_shiny:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "RGBA",
+          "bytes": 201707,
+          "sha256": "788e7026c4c4c7091179fbd30357bf412c7d3b05f12ef7619f5b96bb2c47cfc6",
+          "uses": [
+            "logo:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_2",
+          "width": 1024,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 46995,
+          "sha256": "1eb385c8ba1e9dfe4a1a6fb2f7a634253c1e78954588e914fd3a5ace1d52d849",
+          "uses": [
+            "license:normalTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 256,
+          "mode": "RGBA",
+          "bytes": 156022,
+          "sha256": "fe664221ac57349b00057cacfa0dd65525875408cc6fc80a5140e2788caec4e2",
+          "uses": [
+            "license:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "cockpit-atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 65071,
+          "sha256": "303f8a9c69edd1b8c8f90669076da27a2a17b2696afe48f46e3770cbf1aef73b",
+          "uses": [
+            "911 instrument and control graphics:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "imagesAfter": [
+        {
+          "index": 0,
+          "name": "Image_5",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 503349,
+          "sha256": "842c0b191e41a80ca99823d7fb4d15b8fcd49d204dc915db7b5cdecc93fdee82",
+          "uses": [
+            "rubber:normalTexture"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Image_4",
+          "width": 512,
+          "height": 512,
+          "mode": "RGB",
+          "bytes": 100237,
+          "sha256": "1613cca2ff4c7f033a959e2762e88d117be3b63e43caff29dcd78bc2341d9e13",
+          "uses": [
+            "rubber:pbrMetallicRoughness.metallicRoughnessTexture"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Image_7",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 72392,
+          "sha256": "c2e0ba63d93e0ea063b5ee9f4fed686cc2253ec8511d64d86e5bbdf839ad2601",
+          "uses": [
+            "tex_shiny:emissiveTexture"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Image_6",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 519206,
+          "sha256": "afad5dafe7d8db4d2f6b8687ac37cf51daa4bcb943d28578667d7c2fcaccfa62",
+          "uses": [
+            "tex_shiny:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Image_3",
+          "width": 512,
+          "height": 512,
+          "mode": "RGBA",
+          "bytes": 201707,
+          "sha256": "788e7026c4c4c7091179fbd30357bf412c7d3b05f12ef7619f5b96bb2c47cfc6",
+          "uses": [
+            "logo:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Image_2",
+          "width": 1024,
+          "height": 256,
+          "mode": "RGB",
+          "bytes": 46995,
+          "sha256": "1eb385c8ba1e9dfe4a1a6fb2f7a634253c1e78954588e914fd3a5ace1d52d849",
+          "uses": [
+            "license:normalTexture"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Image_1",
+          "width": 1024,
+          "height": 256,
+          "mode": "RGBA",
+          "bytes": 156022,
+          "sha256": "fe664221ac57349b00057cacfa0dd65525875408cc6fc80a5140e2788caec4e2",
+          "uses": [
+            "license:pbrMetallicRoughness.baseColorTexture"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "cockpit-atlas",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGB",
+          "bytes": 65071,
+          "sha256": "303f8a9c69edd1b8c8f90669076da27a2a17b2696afe48f46e3770cbf1aef73b",
+          "uses": [
+            "911 instrument and control graphics:pbrMetallicRoughness.baseColorTexture"
+          ]
+        }
+      ],
+      "glbBytesBefore": 4176084,
+      "glbBytesAfter": 4024984,
+      "RGBA8MipsMiBAllBefore": 30.667,
+      "RGBA8MipsMiBAllAfter": 26.667,
+      "RGBA8MipsMiBActiveBefore": 30.667,
+      "RGBA8MipsMiBActiveAfter": 26.667
+    }
+  },
+  "changedFiles": [
+    "Porsche-model-CC-BY-SA.glb",
+    "game-sources-1.js",
+    "models/giulia.js",
+    "models/vaz2107.js",
+    "models/aventador.js",
+    "models/corvette_c5.js",
+    "PLAYER-TEXTURE-AUDIT.json"
+  ],
+  "notes": "All tested active input textures already <=1024px. RGBA8 + full mip chain estimate only, actual sampler/colorSpace variants may allocate separately; unused images excluded in active estimate. Original material/scenes/nodes/mesh/accessors & non-image views verified exact. Porsche shared GLB scene info counted once.",
+  "verification": {
+    "browser": "real game index.html with Chromium WebGL2 SwiftShader, fixed Ultra 1094x615 rendered frame, same geometry and camera; not physical iPhone performance",
+    "beforePageErrors": [],
+    "afterPageErrors": [],
+    "runtimeSharingBefore": {
+      "corvette_c5": {
+        "garageSources": 19,
+        "raceSources": 31,
+        "crossTierCommonSources": 0,
+        "uploadedPairs": 0,
+        "sameHandlePairs": 0,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 50,
+        "glError": 0
+      },
+      "vaz2107": {
+        "garageSources": 13,
+        "raceSources": 26,
+        "crossTierCommonSources": 13,
+        "uploadedPairs": 0,
+        "sameHandlePairs": 0,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 26,
+        "glError": 0
+      },
+      "aventador": {
+        "garageSources": 4,
+        "raceSources": 18,
+        "crossTierCommonSources": 0,
+        "uploadedPairs": 0,
+        "sameHandlePairs": 0,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 22,
+        "glError": 0
+      },
+      "giulia": {
+        "garageSources": 7,
+        "raceSources": 19,
+        "crossTierCommonSources": 0,
+        "uploadedPairs": 0,
+        "sameHandlePairs": 0,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 26,
+        "glError": 0
+      },
+      "porsche_spyder": {
+        "garageSources": 8,
+        "raceSources": 22,
+        "crossTierCommonSources": 8,
+        "uploadedPairs": 0,
+        "sameHandlePairs": 0,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 22,
+        "glError": 0
+      },
+      "camry": {
+        "garageSources": 15,
+        "raceSources": 27,
+        "crossTierCommonSources": 0,
+        "uploadedPairs": 0,
+        "sameHandlePairs": 0,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 42,
+        "glError": 0
+      },
+      "passat": {
+        "garageSources": 3,
+        "raceSources": 14,
+        "crossTierCommonSources": 0,
+        "uploadedPairs": 0,
+        "sameHandlePairs": 0,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 17,
+        "glError": 0
+      }
+    },
+    "runtimeSharingAfter": {
+      "corvette_c5": {
+        "garageSources": 19,
+        "raceSources": 31,
+        "crossTierCommonSources": 4,
+        "uploadedPairs": 4,
+        "sameHandlePairs": 4,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 46,
+        "glError": 0
+      },
+      "vaz2107": {
+        "garageSources": 12,
+        "raceSources": 25,
+        "crossTierCommonSources": 12,
+        "uploadedPairs": 0,
+        "sameHandlePairs": 0,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 25,
+        "glError": 0
+      },
+      "aventador": {
+        "garageSources": 4,
+        "raceSources": 18,
+        "crossTierCommonSources": 4,
+        "uploadedPairs": 4,
+        "sameHandlePairs": 4,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 18,
+        "glError": 0
+      },
+      "giulia": {
+        "garageSources": 7,
+        "raceSources": 19,
+        "crossTierCommonSources": 4,
+        "uploadedPairs": 4,
+        "sameHandlePairs": 4,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 22,
+        "glError": 0
+      },
+      "porsche_spyder": {
+        "garageSources": 8,
+        "raceSources": 22,
+        "crossTierCommonSources": 8,
+        "uploadedPairs": 0,
+        "sameHandlePairs": 0,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 22,
+        "glError": 0
+      },
+      "camry": {
+        "garageSources": 15,
+        "raceSources": 27,
+        "crossTierCommonSources": 15,
+        "uploadedPairs": 36,
+        "sameHandlePairs": 34,
+        "independentSamplerPairs": 2,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 27,
+        "glError": 0
+      },
+      "passat": {
+        "garageSources": 3,
+        "raceSources": 14,
+        "crossTierCommonSources": 3,
+        "uploadedPairs": 3,
+        "sameHandlePairs": 3,
+        "independentSamplerPairs": 0,
+        "cloneDisposeSafe": true,
+        "combinedUniqueSources": 14,
+        "glError": 0
+      }
+    },
+    "pixelComparison": {
+      "corvette_c5": {
+        "garage": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.00304,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 20,
+          "sharePixelsIdentical": 0.993881
+        },
+        "wheel": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.00894,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 29,
+          "sharePixelsIdentical": 0.983866
+        },
+        "road": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.511042,
+          "p95": 1.0,
+          "p99": 2.0,
+          "max": 4,
+          "sharePixelsIdentical": 0.285176
+        }
+      },
+      "vaz2107": {
+        "garage": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.210734,
+          "p95": 1.0,
+          "p99": 4.0,
+          "max": 160,
+          "sharePixelsIdentical": 0.863241
+        },
+        "wheel": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.355599,
+          "p95": 2.0,
+          "p99": 6.0,
+          "max": 180,
+          "sharePixelsIdentical": 0.821427
+        },
+        "road": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.523921,
+          "p95": 1.0,
+          "p99": 2.0,
+          "max": 13,
+          "sharePixelsIdentical": 0.28154
+        }
+      },
+      "aventador": {
+        "garage": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.009852,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 7,
+          "sharePixelsIdentical": 0.981883
+        },
+        "wheel": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.027484,
+          "p95": 0.0,
+          "p99": 1.0,
+          "max": 7,
+          "sharePixelsIdentical": 0.952544
+        },
+        "road": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.512547,
+          "p95": 1.0,
+          "p99": 2.0,
+          "max": 2,
+          "sharePixelsIdentical": 0.284308
+        }
+      },
+      "giulia": {
+        "garage": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 1e-06,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 1,
+          "sharePixelsIdentical": 0.999996
+        },
+        "wheel": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 5e-06,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 1,
+          "sharePixelsIdentical": 0.999985
+        },
+        "road": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.514158,
+          "p95": 1.0,
+          "p99": 2.0,
+          "max": 2,
+          "sharePixelsIdentical": 0.284594
+        }
+      },
+      "porsche_spyder": {
+        "garage": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.000532,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 1,
+          "sharePixelsIdentical": 0.998622
+        },
+        "wheel": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.0092,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 34,
+          "sharePixelsIdentical": 0.991223
+        },
+        "road": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.511282,
+          "p95": 1.0,
+          "p99": 2.0,
+          "max": 2,
+          "sharePixelsIdentical": 0.285329
+        }
+      },
+      "camry": {
+        "garage": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0,
+          "sharePixelsIdentical": 1.0
+        },
+        "wheel": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0,
+          "sharePixelsIdentical": 1.0
+        },
+        "road": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.515375,
+          "p95": 1.0,
+          "p99": 2.0,
+          "max": 2,
+          "sharePixelsIdentical": 0.283835
+        }
+      },
+      "passat": {
+        "garage": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0,
+          "sharePixelsIdentical": 1.0
+        },
+        "wheel": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0,
+          "sharePixelsIdentical": 1.0
+        },
+        "road": {
+          "width": 1094,
+          "height": 615,
+          "MAE255": 0.514461,
+          "p95": 1.0,
+          "p99": 2.0,
+          "max": 2,
+          "sharePixelsIdentical": 0.284545
+        }
+      }
+    },
+    "result": "All 7 selected cars rendered in actual game garage, extreme wheel close-up and road before/after. Unmodified Audi/Passat garage/wheel matched exactly. Road differences on changed models match unchanged controls (mean ~0.51/255); VAZ has small normal/roughness highlight changes near wheels, no meaningful loss of source colour/texture detail. All 49 matching GPU cache-key texture-instance pairs reused exact WebGLTexture object; two Audi pairs with different sampler/color-space cache keys remained independent; clone disposal retained original handle; zero GL or JS errors."
+  },
+  "limitations": {
+    "maximumInputTextureDimension": 1024,
+    "maximumOutputTextureDimension": 1024,
+    "reasonNotFurtherReduced": [
+      "Cullinan: all four 1024 maps are detailed paint/wheel/body/cabin diffuse atlases; keep optics/instruments and trim sharp.",
+      "Challenger: sole 1024 carbon-fiber diffuse weave retained.",
+      "Skyline: sole 1024 cockpit instrument atlas retained.",
+      "Passat: license plate diffuse and emboss normal retained; exact LOD source sharing only.",
+      "Escalade: already <=512 optical/plate/crest textures.",
+      "Audi: <=512 cabin, optic and minor normal maps; lossless sharing only.",
+      "Golf/Focus: no embedded player GLB raster textures.",
+      "All relevant high-frequency paint, lights, logos, plates, cockpit art, and garage tire base/normal textures preserved; not all 1024 maps are candidates."
+    ],
+    "memory": "RGBA8 full mip chain size estimate is not device VRAM measurement. Combined LOD identity savings apply only if both tiers were uploaded and same sampler/color-space/cache parameters; differing parameters allocate separately. GLTF assets share only within an ID and cache lifetime. Runtime render targets, mirror/road/display resolution untouched."
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "menu": {
+    "time": 2,
+    "cycle": null,
+    "envMaps": 2,
+    "presets": [
+      "2"
+    ],
+    "hasTimeSelector": false,
+    "routes": [
+      "ДВИЖЕНИЕ\nПопутное\nВстречное",
+      "ЛОКАЦИЯ\nГород\nПобережье\nНовогодняя трасса",
+      "ПОГОДА\nЯсно\nДождь"
+    ],
+    "funds": 1190000,
+    "car": "golf",
+    "weather": true,
+    "oldTimeMethod": "undefined"
+  },
+  "scenes": [
+    {
+      "location": "city",
+      "weather": true,
+      "time": 2,
+      "wet": 0.6777000000000001,
+      "traffic": 28,
+      "triangles": 226998,
+      "calls": 529,
+      "glError": 0,
+      "headlight": true,
+      "envCorrect": true,
+      "roadCache": [
+        "oneway_0",
+        "oneway_1"
+      ],
+      "volume": 15,
+      "sky": [
+        "topColor",
+        "horizonColor",
+        "clock"
+      ],
+      "screen": [
+        962,
+        444
+      ],
+      "shaftUniform": false
+    },
+    {
+      "location": "city",
+      "weather": false,
+      "time": 2,
+      "wet": 0,
+      "traffic": 28,
+      "triangles": 159147,
+      "calls": 293,
+      "glError": 0,
+      "headlight": true,
+      "envCorrect": true,
+      "roadCache": [
+        "oneway_0",
+        "oneway_1"
+      ],
+      "volume": 15,
+      "sky": [
+        "topColor",
+        "horizonColor",
+        "clock"
+      ],
+      "screen": [
+        962,
+        444
+      ],
+      "shaftUniform": false
+    },
+    {
+      "location": "coastal",
+      "weather": false,
+      "time": 2,
+      "wet": 0,
+      "traffic": 28,
+      "triangles": 197619,
+      "calls": 282,
+      "glError": 0,
+      "headlight": true,
+      "envCorrect": true,
+      "roadCache": [
+        "oneway_0",
+        "oneway_1"
+      ],
+      "volume": 15,
+      "sky": [
+        "topColor",
+        "horizonColor",
+        "clock"
+      ],
+      "screen": [
+        962,
+        444
+      ],
+      "shaftUniform": false
+    },
+    {
+      "location": "winter",
+      "weather": true,
+      "time": 2,
+      "wet": 0,
+      "traffic": 28,
+      "triangles": 222865,
+      "calls": 277,
+      "glError": 0,
+      "headlight": true,
+      "envCorrect": true,
+      "roadCache": [
+        "oneway_0",
+        "oneway_1"
+      ],
+      "volume": 15,
+      "sky": [
+        "topColor",
+        "horizonColor",
+        "clock"
+      ],
+      "screen": [
+        962,
+        444
+      ],
+      "shaftUniform": false
+    }
+  ],
+  "errors": []
+}

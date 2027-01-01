@@ -1,0 +1,92 @@
+{
+  "garage-default.png": {
+    "mae": 0.6218299359544094,
+    "lit_mae": 0.0010005470971812174,
+    "exactPixelPct": 72.48628884826326,
+    "lowerHalfMae": 1.0838855127862362e-05
+  },
+  "garage-inspect-0.png": {
+    "mae": 1.0899233572510736,
+    "lit_mae": 0.10065438053767697,
+    "exactPixelPct": 63.31589481974984,
+    "lowerHalfMae": 0.03927880666613677
+  },
+  "garage-inspect-1.png": {
+    "mae": 0.5487302883376327,
+    "lit_mae": 0.0057900844068255845,
+    "exactPixelPct": 74.5030384923875,
+    "lowerHalfMae": 0.02452110325093395
+  },
+  "garage-inspect-2.png": {
+    "mae": 1.1681558049295113,
+    "lit_mae": 0.09567986729713487,
+    "exactPixelPct": 62.19262813333237,
+    "lowerHalfMae": 0.03744704014952803
+  },
+  "garage-inspect-3.png": {
+    "mae": 0.57195855703526,
+    "lit_mae": 0.004681360676032079,
+    "exactPixelPct": 73.04611571561735,
+    "lowerHalfMae": 0.025673634846196645
+  },
+  "garage-inspect-4.png": {
+    "mae": 0.05659869500184261,
+    "lit_mae": 9.921077825895006e-06,
+    "exactPixelPct": 98.16299470341279,
+    "lowerHalfMae": 1.3247489600720663e-05
+  },
+  "garage-inspect-5.png": {
+    "mae": 0.058907371144077285,
+    "lit_mae": 6.109504311477193e-06,
+    "exactPixelPct": 98.18394982332667,
+    "lowerHalfMae": 4.817268945716605e-06
+  },
+  "garage-return.png": {
+    "mae": 0.6218299359544094,
+    "lit_mae": 0.0010005470971812174,
+    "exactPixelPct": 72.48628884826326,
+    "lowerHalfMae": 1.0838855127862362e-05
+  },
+  "showroom-default.png": {
+    "mae": 0.1323502491732362,
+    "lit_mae": 0.02929981889103249,
+    "exactPixelPct": 84.77068595501153,
+    "lowerHalfMae": 0.03677864408330985
+  },
+  "showroom-inspect-0.png": {
+    "mae": 0.08274382004610126,
+    "lit_mae": 0.04713435067413205,
+    "exactPixelPct": 85.5156765974666,
+    "lowerHalfMae": 0.09147271137573976
+  },
+  "showroom-inspect-1.png": {
+    "mae": 0.05682450448367307,
+    "lit_mae": 0.04326351443615884,
+    "exactPixelPct": 91.5059505314652,
+    "lowerHalfMae": 0.06720571906169236
+  },
+  "showroom-inspect-2.png": {
+    "mae": 0.08021475384960004,
+    "lit_mae": 0.04028474019621993,
+    "exactPixelPct": 85.1901496484598,
+    "lowerHalfMae": 0.08324963328540151
+  },
+  "showroom-inspect-3.png": {
+    "mae": 0.05599653638362803,
+    "lit_mae": 0.04317132018849371,
+    "exactPixelPct": 91.53647997340867,
+    "lowerHalfMae": 0.0664433862510327
+  },
+  "showroom-inspect-4.png": {
+    "mae": 0.12334617135507367,
+    "lit_mae": 0.017173206244067932,
+    "exactPixelPct": 81.2001864283082,
+    "lowerHalfMae": 0.04800649367853883
+  },
+  "showroom-inspect-5.png": {
+    "mae": 0.12214064980140808,
+    "lit_mae": 0.0154370578652563,
+    "exactPixelPct": 81.34687226770527,
+    "lowerHalfMae": 0.04737181849494066
+  }
+}

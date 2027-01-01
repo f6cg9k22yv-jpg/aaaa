@@ -1,0 +1,99 @@
+{
+  "old": {
+    "scenes": [
+      {
+        "state": "garage",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 377167,
+        "calls": 155,
+        "glError": 0,
+        "studioReflect": null
+      },
+      {
+        "state": "showroom",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 376915,
+        "calls": 146,
+        "glError": 0,
+        "studioReflect": null
+      }
+    ],
+    "errors": []
+  },
+  "refined": {
+    "scenes": [
+      {
+        "state": "garage",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 2,
+        "calls": 1,
+        "glError": 0,
+        "studioReflect": {
+          "frames": 1,
+          "width": 720,
+          "height": 333
+        }
+      },
+      {
+        "state": "showroom",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 2,
+        "calls": 1,
+        "glError": 0,
+        "studioReflect": {
+          "frames": 2,
+          "width": 720,
+          "height": 333
+        }
+      }
+    ],
+    "errors": []
+  },
+  "cleanup": {
+    "scenes": [
+      {
+        "state": "garage",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 2,
+        "calls": 1,
+        "glError": 0,
+        "studioReflect": {
+          "frames": 1,
+          "width": 720,
+          "height": 333
+        }
+      },
+      {
+        "state": "showroom",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 2,
+        "calls": 1,
+        "glError": 0,
+        "studioReflect": {
+          "frames": 2,
+          "width": 720,
+          "height": 333
+        }
+      },
+      {
+        "beforeRace": {
+          "rooms": 0,
+          "studioReflection": null,
+          "sceneMembers": 0
+        },
+        "state": "playing",
+        "studioReflection": null,
+        "glError": 0,
+        "sceneMembers": 0
+      }
+    ],
+    "errors": []
+  },
+  "note": "Screenshots are real game renders. Renderer info reports only last blit pass in the refined view; not a valid scene total. Cleanup test verified no studio rooms in active race and no retained studio reflection target marker."
+}

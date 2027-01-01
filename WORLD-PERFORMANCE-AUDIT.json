@@ -1,0 +1,1983 @@
+{
+  "baseline_v6.22": {
+    "scenes": [
+      {
+        "calls": 329,
+        "tri": 352003,
+        "counts": {
+          "mirror": {
+            "distant city": {
+              "calls": 6,
+              "triangles": 20196
+            },
+            "roadside tiles": {
+              "calls": 9,
+              "triangles": 4832
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 120
+            },
+            "city architecture": {
+              "calls": 58,
+              "triangles": 34301
+            },
+            "city alpha foliage": {
+              "calls": 5,
+              "triangles": 6540
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "shadow sun": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "city fine details": {
+              "calls": 2,
+              "triangles": 1548
+            },
+            "city alpha foliage": {
+              "calls": 3,
+              "triangles": 3924
+            },
+            "city shadow proxy": {
+              "calls": 3,
+              "triangles": 29360
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            },
+            "player shadow proxy": {
+              "calls": 2,
+              "triangles": 24
+            }
+          },
+          "main": {
+            "traffic": {
+              "calls": 11,
+              "triangles": 27990
+            },
+            "traffic lod": {
+              "calls": 24,
+              "triangles": 16041
+            },
+            "traffic wheels": {
+              "calls": 16,
+              "triangles": 3841
+            },
+            "roadside tiles": {
+              "calls": 14,
+              "triangles": 5856
+            },
+            "distant city": {
+              "calls": 6,
+              "triangles": 20988
+            },
+            "cockpit": {
+              "calls": 39,
+              "triangles": 54645
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 144
+            },
+            "city fine details": {
+              "calls": 14,
+              "triangles": 45469
+            },
+            "city architecture": {
+              "calls": 69,
+              "triangles": 42575
+            },
+            "city alpha foliage": {
+              "calls": 8,
+              "triangles": 17076
+            },
+            "player shadow proxy": {
+              "calls": 2,
+              "triangles": 24
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "post or other": {
+            "screen effects": {
+              "calls": 11,
+              "triangles": 22
+            }
+          }
+        },
+        "renderBuffer": [
+          729,
+          410
+        ],
+        "rendererMemory": {
+          "geometries": 280,
+          "textures": 86
+        },
+        "programs": 70,
+        "post": {
+          "samples": 2,
+          "volumeScale": 182,
+          "volumeLights": 16,
+          "bloomLevels": 5
+        },
+        "night": false,
+        "wet": false,
+        "mode": 0,
+        "location": "city"
+      },
+      {
+        "calls": 580,
+        "tri": 580735,
+        "counts": {
+          "mirror": {
+            "distant city": {
+              "calls": 6,
+              "triangles": 20196
+            },
+            "roadside tiles": {
+              "calls": 14,
+              "triangles": 4842
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 2,
+              "triangles": 132
+            },
+            "distant windows": {
+              "calls": 6,
+              "triangles": 1920
+            },
+            "city architecture": {
+              "calls": 58,
+              "triangles": 34301
+            },
+            "city alpha foliage": {
+              "calls": 5,
+              "triangles": 6540
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "spray": {
+              "calls": 1,
+              "triangles": 0
+            },
+            "batched traffic effects": {
+              "calls": 6,
+              "triangles": 332
+            },
+            "weather particles": {
+              "calls": 1,
+              "triangles": 0
+            }
+          },
+          "reflection": {
+            "traffic lod": {
+              "calls": 28,
+              "triangles": 8746
+            },
+            "roadside tiles": {
+              "calls": 16,
+              "triangles": 4846
+            },
+            "distant city": {
+              "calls": 5,
+              "triangles": 17736
+            },
+            "instanced lamp/pools": {
+              "calls": 2,
+              "triangles": 130
+            },
+            "distant windows": {
+              "calls": 5,
+              "triangles": 1620
+            },
+            "city architecture": {
+              "calls": 59,
+              "triangles": 36335
+            },
+            "city alpha foliage": {
+              "calls": 5,
+              "triangles": 6540
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 6,
+              "triangles": 332
+            }
+          },
+          "shadow sun": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "city fine details": {
+              "calls": 2,
+              "triangles": 1548
+            },
+            "city alpha foliage": {
+              "calls": 3,
+              "triangles": 3924
+            },
+            "city shadow proxy": {
+              "calls": 3,
+              "triangles": 29360
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            },
+            "player shadow proxy": {
+              "calls": 2,
+              "triangles": 24
+            }
+          },
+          "shadow lamps": {
+            "roadside tiles": {
+              "calls": 10,
+              "triangles": 6736
+            },
+            "city fine details": {
+              "calls": 4,
+              "triangles": 3096
+            },
+            "city alpha foliage": {
+              "calls": 7,
+              "triangles": 9156
+            },
+            "city shadow proxy": {
+              "calls": 7,
+              "triangles": 57041
+            },
+            "traffic shadow proxy": {
+              "calls": 8,
+              "triangles": 7204
+            },
+            "traffic lod": {
+              "calls": 11,
+              "triangles": 10232
+            },
+            "player shadow proxy": {
+              "calls": 4,
+              "triangles": 48
+            }
+          },
+          "shadow headlights": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "city fine details": {
+              "calls": 2,
+              "triangles": 1548
+            },
+            "city alpha foliage": {
+              "calls": 3,
+              "triangles": 3924
+            },
+            "city shadow proxy": {
+              "calls": 3,
+              "triangles": 33699
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            }
+          },
+          "main": {
+            "traffic": {
+              "calls": 11,
+              "triangles": 27990
+            },
+            "traffic lod": {
+              "calls": 24,
+              "triangles": 16041
+            },
+            "traffic wheels": {
+              "calls": 16,
+              "triangles": 3841
+            },
+            "roadside tiles": {
+              "calls": 21,
+              "triangles": 5870
+            },
+            "distant city": {
+              "calls": 6,
+              "triangles": 20988
+            },
+            "cockpit": {
+              "calls": 42,
+              "triangles": 54765
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 2,
+              "triangles": 154
+            },
+            "distant windows": {
+              "calls": 6,
+              "triangles": 1884
+            },
+            "city fine details": {
+              "calls": 14,
+              "triangles": 45469
+            },
+            "city architecture": {
+              "calls": 69,
+              "triangles": 42575
+            },
+            "city alpha foliage": {
+              "calls": 8,
+              "triangles": 17076
+            },
+            "player shadow proxy": {
+              "calls": 2,
+              "triangles": 24
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 6,
+              "triangles": 332
+            },
+            "player light effects": {
+              "calls": 4,
+              "triangles": 8
+            },
+            "spray": {
+              "calls": 1,
+              "triangles": 0
+            },
+            "weather particles": {
+              "calls": 1,
+              "triangles": 0
+            }
+          },
+          "post or other": {
+            "screen effects": {
+              "calls": 12,
+              "triangles": 24
+            }
+          }
+        },
+        "renderBuffer": [
+          729,
+          410
+        ],
+        "rendererMemory": {
+          "geometries": 294,
+          "textures": 86
+        },
+        "programs": 77,
+        "post": {
+          "samples": 2,
+          "volumeScale": 182,
+          "volumeLights": 16,
+          "bloomLevels": 5
+        },
+        "night": true,
+        "wet": true,
+        "mode": 0,
+        "location": "city"
+      },
+      {
+        "calls": 596,
+        "tri": 598438,
+        "counts": {
+          "reflection": {
+            "traffic lod": {
+              "calls": 28,
+              "triangles": 8746
+            },
+            "roadside tiles": {
+              "calls": 16,
+              "triangles": 4846
+            },
+            "distant city": {
+              "calls": 5,
+              "triangles": 17736
+            },
+            "instanced lamp/pools": {
+              "calls": 2,
+              "triangles": 132
+            },
+            "distant windows": {
+              "calls": 5,
+              "triangles": 1620
+            },
+            "player body": {
+              "calls": 20,
+              "triangles": 12555
+            },
+            "city architecture": {
+              "calls": 59,
+              "triangles": 39550
+            },
+            "city alpha foliage": {
+              "calls": 5,
+              "triangles": 6540
+            },
+            "player wheels": {
+              "calls": 16,
+              "triangles": 16281
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 6,
+              "triangles": 332
+            },
+            "player light effects": {
+              "calls": 6,
+              "triangles": 12
+            }
+          },
+          "shadow sun": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "city fine details": {
+              "calls": 2,
+              "triangles": 1548
+            },
+            "city alpha foliage": {
+              "calls": 3,
+              "triangles": 3924
+            },
+            "city shadow proxy": {
+              "calls": 3,
+              "triangles": 29360
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            },
+            "player body": {
+              "calls": 13,
+              "triangles": 9559
+            },
+            "player wheels": {
+              "calls": 16,
+              "triangles": 16281
+            }
+          },
+          "shadow lamps": {
+            "roadside tiles": {
+              "calls": 10,
+              "triangles": 6736
+            },
+            "city fine details": {
+              "calls": 4,
+              "triangles": 3096
+            },
+            "city alpha foliage": {
+              "calls": 7,
+              "triangles": 9156
+            },
+            "city shadow proxy": {
+              "calls": 7,
+              "triangles": 57041
+            },
+            "traffic shadow proxy": {
+              "calls": 8,
+              "triangles": 7204
+            },
+            "traffic lod": {
+              "calls": 11,
+              "triangles": 10232
+            },
+            "player body": {
+              "calls": 26,
+              "triangles": 19118
+            },
+            "player wheels": {
+              "calls": 32,
+              "triangles": 32562
+            }
+          },
+          "shadow headlights": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "city fine details": {
+              "calls": 2,
+              "triangles": 1548
+            },
+            "city alpha foliage": {
+              "calls": 3,
+              "triangles": 3924
+            },
+            "city shadow proxy": {
+              "calls": 3,
+              "triangles": 33699
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            }
+          },
+          "main": {
+            "traffic": {
+              "calls": 11,
+              "triangles": 27990
+            },
+            "traffic lod": {
+              "calls": 24,
+              "triangles": 16041
+            },
+            "traffic wheels": {
+              "calls": 16,
+              "triangles": 3841
+            },
+            "roadside tiles": {
+              "calls": 21,
+              "triangles": 5870
+            },
+            "distant city": {
+              "calls": 6,
+              "triangles": 20988
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 2,
+              "triangles": 156
+            },
+            "distant windows": {
+              "calls": 6,
+              "triangles": 1884
+            },
+            "player body": {
+              "calls": 20,
+              "triangles": 12555
+            },
+            "city fine details": {
+              "calls": 14,
+              "triangles": 45850
+            },
+            "city architecture": {
+              "calls": 70,
+              "triangles": 45814
+            },
+            "city alpha foliage": {
+              "calls": 8,
+              "triangles": 17076
+            },
+            "player wheels": {
+              "calls": 16,
+              "triangles": 16281
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 6,
+              "triangles": 332
+            },
+            "player light effects": {
+              "calls": 6,
+              "triangles": 12
+            },
+            "spray": {
+              "calls": 1,
+              "triangles": 0
+            },
+            "weather particles": {
+              "calls": 1,
+              "triangles": 0
+            }
+          },
+          "post or other": {
+            "screen effects": {
+              "calls": 12,
+              "triangles": 24
+            }
+          }
+        },
+        "renderBuffer": [
+          729,
+          410
+        ],
+        "rendererMemory": {
+          "geometries": 295,
+          "textures": 86
+        },
+        "programs": 77,
+        "post": {
+          "samples": 2,
+          "volumeScale": 182,
+          "volumeLights": 16,
+          "bloomLevels": 5
+        },
+        "night": true,
+        "wet": true,
+        "mode": 1,
+        "location": "city"
+      },
+      {
+        "calls": 187,
+        "tri": 200950,
+        "counts": {
+          "mirror": {
+            "coastal": {
+              "calls": 6,
+              "triangles": 18000
+            },
+            "roadside tiles": {
+              "calls": 9,
+              "triangles": 4832
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ocean": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 120
+            },
+            "plants": {
+              "calls": 6,
+              "triangles": 10368
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "shadow sun": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "plants": {
+              "calls": 3,
+              "triangles": 5184
+            },
+            "coastal": {
+              "calls": 3,
+              "triangles": 9000
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            },
+            "player shadow proxy": {
+              "calls": 2,
+              "triangles": 24
+            }
+          },
+          "main": {
+            "traffic": {
+              "calls": 11,
+              "triangles": 27990
+            },
+            "traffic lod": {
+              "calls": 24,
+              "triangles": 16041
+            },
+            "traffic wheels": {
+              "calls": 16,
+              "triangles": 3841
+            },
+            "coastal": {
+              "calls": 6,
+              "triangles": 18000
+            },
+            "roadside tiles": {
+              "calls": 14,
+              "triangles": 5856
+            },
+            "cockpit": {
+              "calls": 39,
+              "triangles": 54645
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ocean": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 144
+            },
+            "plants": {
+              "calls": 6,
+              "triangles": 10368
+            },
+            "player shadow proxy": {
+              "calls": 2,
+              "triangles": 24
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "post or other": {
+            "screen effects": {
+              "calls": 11,
+              "triangles": 22
+            }
+          }
+        },
+        "renderBuffer": [
+          729,
+          410
+        ],
+        "rendererMemory": {
+          "geometries": 307,
+          "textures": 86
+        },
+        "programs": 81,
+        "post": {
+          "samples": 2,
+          "volumeScale": 182,
+          "volumeLights": 16,
+          "bloomLevels": 5
+        },
+        "night": false,
+        "wet": false,
+        "mode": 0,
+        "location": "coastal"
+      },
+      {
+        "calls": 186,
+        "tri": 308218,
+        "counts": {
+          "mirror": {
+            "winter": {
+              "calls": 14,
+              "triangles": 80288
+            },
+            "roadside tiles": {
+              "calls": 9,
+              "triangles": 4832
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 120
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "shadow sun": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "winter": {
+              "calls": 3,
+              "triangles": 17616
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            },
+            "player shadow proxy": {
+              "calls": 2,
+              "triangles": 24
+            }
+          },
+          "main": {
+            "traffic": {
+              "calls": 11,
+              "triangles": 27990
+            },
+            "traffic lod": {
+              "calls": 24,
+              "triangles": 16041
+            },
+            "traffic wheels": {
+              "calls": 16,
+              "triangles": 3841
+            },
+            "winter": {
+              "calls": 14,
+              "triangles": 80288
+            },
+            "roadside tiles": {
+              "calls": 14,
+              "triangles": 5856
+            },
+            "cockpit": {
+              "calls": 39,
+              "triangles": 54645
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 144
+            },
+            "player shadow proxy": {
+              "calls": 2,
+              "triangles": 24
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "post or other": {
+            "screen effects": {
+              "calls": 11,
+              "triangles": 22
+            }
+          }
+        },
+        "renderBuffer": [
+          729,
+          410
+        ],
+        "rendererMemory": {
+          "geometries": 332,
+          "textures": 86
+        },
+        "programs": 83,
+        "post": {
+          "samples": 2,
+          "volumeScale": 182,
+          "volumeLights": 16,
+          "bloomLevels": 5
+        },
+        "night": false,
+        "wet": false,
+        "mode": 0,
+        "location": "winter"
+      }
+    ],
+    "misc": {
+      "frames": 6,
+      "state": "playing",
+      "traffic": 38,
+      "times": {
+        "player physics": {
+          "calls": 12,
+          "ms": 3.2000000001862645
+        },
+        "traffic AI/physics": {
+          "calls": 12,
+          "ms": 7.199999999254942
+        },
+        "player model": {
+          "calls": 6,
+          "ms": 0.20000000018626451
+        },
+        "camera": {
+          "calls": 6,
+          "ms": 0.10000000009313226
+        },
+        "lights": {
+          "calls": 6,
+          "ms": 0.5000000004656613
+        },
+        "world update": {
+          "calls": 6,
+          "ms": 0.3000000002793968
+        },
+        "audio controller": {
+          "calls": 6,
+          "ms": 1.3000000002793968
+        },
+        "traffic view": {
+          "calls": 228,
+          "ms": 0.6999999992549419
+        },
+        "render prep + GPU submission": {
+          "calls": 6,
+          "ms": 79.8999999994412
+        },
+        "HUD": {
+          "calls": 6,
+          "ms": 2.0000000004656613
+        }
+      },
+      "hud": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "backdrop": "none",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.4) 0px 1px 2px)"
+        }
+      ],
+      "device": "WebKit WebGL",
+      "timerQuery": true,
+      "memory": {
+        "geometries": 352,
+        "textures": 89
+      },
+      "distance": 2.5170773965593565
+    },
+    "errors": []
+  },
+  "optimized_v6.23": {
+    "scenes": [
+      {
+        "calls": 318,
+        "tri": 156068,
+        "counts": {
+          "mirror": {
+            "distant city": {
+              "calls": 6,
+              "triangles": 1658
+            },
+            "roadside tiles": {
+              "calls": 9,
+              "triangles": 4832
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 120
+            },
+            "city architecture": {
+              "calls": 69,
+              "triangles": 8196
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "shadow sun": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "city shadow proxy": {
+              "calls": 3,
+              "triangles": 3732
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            },
+            "player shadow proxy": {
+              "calls": 1,
+              "triangles": 998
+            }
+          },
+          "main": {
+            "traffic": {
+              "calls": 11,
+              "triangles": 27990
+            },
+            "traffic lod": {
+              "calls": 24,
+              "triangles": 16041
+            },
+            "traffic wheels": {
+              "calls": 16,
+              "triangles": 3841
+            },
+            "distant city": {
+              "calls": 6,
+              "triangles": 1660
+            },
+            "roadside tiles": {
+              "calls": 14,
+              "triangles": 5856
+            },
+            "cockpit": {
+              "calls": 39,
+              "triangles": 54645
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 144
+            },
+            "city architecture": {
+              "calls": 82,
+              "triangles": 9846
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "post or other": {
+            "screen effects": {
+              "calls": 11,
+              "triangles": 22
+            }
+          }
+        },
+        "renderBuffer": [
+          729,
+          410
+        ],
+        "rendererMemory": {
+          "geometries": 262,
+          "textures": 85
+        },
+        "programs": 69,
+        "post": {
+          "samples": 2,
+          "volumeScale": 182,
+          "volumeLights": 15,
+          "bloomLevels": 5
+        },
+        "night": false,
+        "wet": false,
+        "mode": 0,
+        "location": "city"
+      },
+      {
+        "calls": 540,
+        "tri": 235610,
+        "counts": {
+          "mirror": {
+            "distant city": {
+              "calls": 6,
+              "triangles": 1658
+            },
+            "roadside tiles": {
+              "calls": 16,
+              "triangles": 4846
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 2,
+              "triangles": 132
+            },
+            "distant windows": {
+              "calls": 6,
+              "triangles": 1740
+            },
+            "city architecture": {
+              "calls": 69,
+              "triangles": 8196
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "spray": {
+              "calls": 1,
+              "triangles": 0
+            },
+            "batched traffic effects": {
+              "calls": 6,
+              "triangles": 332
+            },
+            "weather particles": {
+              "calls": 1,
+              "triangles": 0
+            }
+          },
+          "reflection": {
+            "traffic lod": {
+              "calls": 28,
+              "triangles": 8746
+            },
+            "roadside tiles": {
+              "calls": 15,
+              "triangles": 3894
+            },
+            "distant city": {
+              "calls": 4,
+              "triangles": 1114
+            },
+            "instanced lamp/pools": {
+              "calls": 2,
+              "triangles": 106
+            },
+            "distant windows": {
+              "calls": 4,
+              "triangles": 1176
+            },
+            "city architecture": {
+              "calls": 54,
+              "triangles": 6618
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 6,
+              "triangles": 332
+            }
+          },
+          "shadow sun": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "city shadow proxy": {
+              "calls": 3,
+              "triangles": 3732
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            },
+            "player shadow proxy": {
+              "calls": 1,
+              "triangles": 998
+            }
+          },
+          "shadow lamps": {
+            "roadside tiles": {
+              "calls": 10,
+              "triangles": 6736
+            },
+            "city shadow proxy": {
+              "calls": 7,
+              "triangles": 7483
+            },
+            "traffic shadow proxy": {
+              "calls": 8,
+              "triangles": 7204
+            },
+            "traffic lod": {
+              "calls": 11,
+              "triangles": 10232
+            },
+            "player shadow proxy": {
+              "calls": 2,
+              "triangles": 1996
+            }
+          },
+          "shadow headlights": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "city shadow proxy": {
+              "calls": 3,
+              "triangles": 4498
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            }
+          },
+          "main": {
+            "traffic": {
+              "calls": 11,
+              "triangles": 27990
+            },
+            "traffic lod": {
+              "calls": 24,
+              "triangles": 16041
+            },
+            "traffic wheels": {
+              "calls": 16,
+              "triangles": 3841
+            },
+            "distant city": {
+              "calls": 6,
+              "triangles": 1660
+            },
+            "roadside tiles": {
+              "calls": 21,
+              "triangles": 5870
+            },
+            "cockpit": {
+              "calls": 42,
+              "triangles": 54765
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 2,
+              "triangles": 154
+            },
+            "distant windows": {
+              "calls": 6,
+              "triangles": 1704
+            },
+            "city architecture": {
+              "calls": 82,
+              "triangles": 9846
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 6,
+              "triangles": 332
+            },
+            "player light effects": {
+              "calls": 4,
+              "triangles": 8
+            },
+            "spray": {
+              "calls": 1,
+              "triangles": 0
+            },
+            "weather particles": {
+              "calls": 1,
+              "triangles": 0
+            }
+          },
+          "post or other": {
+            "screen effects": {
+              "calls": 12,
+              "triangles": 24
+            }
+          }
+        },
+        "renderBuffer": [
+          729,
+          410
+        ],
+        "rendererMemory": {
+          "geometries": 276,
+          "textures": 85
+        },
+        "programs": 76,
+        "post": {
+          "samples": 2,
+          "volumeScale": 182,
+          "volumeLights": 15,
+          "bloomLevels": 5
+        },
+        "night": true,
+        "wet": true,
+        "mode": 0,
+        "location": "city"
+      },
+      {
+        "calls": 468,
+        "tri": 220413,
+        "counts": {
+          "reflection": {
+            "traffic lod": {
+              "calls": 28,
+              "triangles": 8746
+            },
+            "roadside tiles": {
+              "calls": 15,
+              "triangles": 3894
+            },
+            "distant city": {
+              "calls": 4,
+              "triangles": 1114
+            },
+            "instanced lamp/pools": {
+              "calls": 2,
+              "triangles": 108
+            },
+            "distant windows": {
+              "calls": 4,
+              "triangles": 1176
+            },
+            "player body": {
+              "calls": 20,
+              "triangles": 12555
+            },
+            "city architecture": {
+              "calls": 54,
+              "triangles": 6618
+            },
+            "player wheels": {
+              "calls": 16,
+              "triangles": 16281
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 6,
+              "triangles": 332
+            },
+            "player light effects": {
+              "calls": 6,
+              "triangles": 12
+            }
+          },
+          "shadow sun": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "city shadow proxy": {
+              "calls": 3,
+              "triangles": 3732
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            },
+            "player shadow proxy": {
+              "calls": 1,
+              "triangles": 998
+            }
+          },
+          "shadow lamps": {
+            "roadside tiles": {
+              "calls": 10,
+              "triangles": 6736
+            },
+            "city shadow proxy": {
+              "calls": 7,
+              "triangles": 7483
+            },
+            "traffic shadow proxy": {
+              "calls": 8,
+              "triangles": 7204
+            },
+            "traffic lod": {
+              "calls": 11,
+              "triangles": 10232
+            },
+            "player shadow proxy": {
+              "calls": 2,
+              "triangles": 1996
+            }
+          },
+          "shadow headlights": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "city shadow proxy": {
+              "calls": 3,
+              "triangles": 4498
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            }
+          },
+          "main": {
+            "traffic": {
+              "calls": 11,
+              "triangles": 27990
+            },
+            "traffic lod": {
+              "calls": 24,
+              "triangles": 16041
+            },
+            "traffic wheels": {
+              "calls": 16,
+              "triangles": 3841
+            },
+            "roadside tiles": {
+              "calls": 21,
+              "triangles": 5870
+            },
+            "distant city": {
+              "calls": 6,
+              "triangles": 1660
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 2,
+              "triangles": 156
+            },
+            "distant windows": {
+              "calls": 6,
+              "triangles": 1704
+            },
+            "player body": {
+              "calls": 20,
+              "triangles": 12555
+            },
+            "city architecture": {
+              "calls": 82,
+              "triangles": 9846
+            },
+            "player wheels": {
+              "calls": 16,
+              "triangles": 16281
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 6,
+              "triangles": 332
+            },
+            "player light effects": {
+              "calls": 6,
+              "triangles": 12
+            },
+            "spray": {
+              "calls": 1,
+              "triangles": 0
+            },
+            "weather particles": {
+              "calls": 1,
+              "triangles": 0
+            }
+          },
+          "post or other": {
+            "screen effects": {
+              "calls": 12,
+              "triangles": 24
+            }
+          }
+        },
+        "renderBuffer": [
+          729,
+          410
+        ],
+        "rendererMemory": {
+          "geometries": 276,
+          "textures": 85
+        },
+        "programs": 76,
+        "post": {
+          "samples": 2,
+          "volumeScale": 182,
+          "volumeLights": 15,
+          "bloomLevels": 5
+        },
+        "night": true,
+        "wet": true,
+        "mode": 1,
+        "location": "city"
+      },
+      {
+        "calls": 184,
+        "tri": 148860,
+        "counts": {
+          "mirror": {
+            "roadside tiles": {
+              "calls": 9,
+              "triangles": 4832
+            },
+            "coastal": {
+              "calls": 6,
+              "triangles": 5232
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ocean": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 120
+            },
+            "plants": {
+              "calls": 6,
+              "triangles": 1920
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "shadow sun": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "plants": {
+              "calls": 3,
+              "triangles": 960
+            },
+            "coastal": {
+              "calls": 3,
+              "triangles": 2616
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            },
+            "player shadow proxy": {
+              "calls": 1,
+              "triangles": 998
+            }
+          },
+          "main": {
+            "traffic": {
+              "calls": 11,
+              "triangles": 27990
+            },
+            "traffic lod": {
+              "calls": 24,
+              "triangles": 16041
+            },
+            "traffic wheels": {
+              "calls": 16,
+              "triangles": 3841
+            },
+            "coastal": {
+              "calls": 6,
+              "triangles": 5232
+            },
+            "roadside tiles": {
+              "calls": 14,
+              "triangles": 5856
+            },
+            "cockpit": {
+              "calls": 39,
+              "triangles": 54645
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ocean": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 144
+            },
+            "plants": {
+              "calls": 6,
+              "triangles": 1920
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "post or other": {
+            "screen effects": {
+              "calls": 11,
+              "triangles": 22
+            }
+          }
+        },
+        "renderBuffer": [
+          729,
+          410
+        ],
+        "rendererMemory": {
+          "geometries": 288,
+          "textures": 85
+        },
+        "programs": 80,
+        "post": {
+          "samples": 2,
+          "volumeScale": 182,
+          "volumeLights": 15,
+          "bloomLevels": 5
+        },
+        "night": false,
+        "wet": false,
+        "mode": 0,
+        "location": "coastal"
+      },
+      {
+        "calls": 183,
+        "tri": 166160,
+        "counts": {
+          "mirror": {
+            "winter": {
+              "calls": 14,
+              "triangles": 13920
+            },
+            "roadside tiles": {
+              "calls": 9,
+              "triangles": 4832
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 120
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "shadow sun": {
+            "roadside tiles": {
+              "calls": 5,
+              "triangles": 2904
+            },
+            "winter": {
+              "calls": 3,
+              "triangles": 7344
+            },
+            "traffic shadow proxy": {
+              "calls": 4,
+              "triangles": 3602
+            },
+            "traffic lod": {
+              "calls": 8,
+              "triangles": 7469
+            },
+            "player shadow proxy": {
+              "calls": 1,
+              "triangles": 998
+            }
+          },
+          "main": {
+            "traffic": {
+              "calls": 11,
+              "triangles": 27990
+            },
+            "traffic lod": {
+              "calls": 24,
+              "triangles": 16041
+            },
+            "traffic wheels": {
+              "calls": 16,
+              "triangles": 3841
+            },
+            "winter": {
+              "calls": 14,
+              "triangles": 13920
+            },
+            "roadside tiles": {
+              "calls": 14,
+              "triangles": 5856
+            },
+            "cockpit": {
+              "calls": 39,
+              "triangles": 54645
+            },
+            "road": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "ground": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "instanced lamp/pools": {
+              "calls": 1,
+              "triangles": 144
+            },
+            "sky": {
+              "calls": 1,
+              "triangles": 1216
+            },
+            "batched traffic effects": {
+              "calls": 1,
+              "triangles": 36
+            }
+          },
+          "post or other": {
+            "screen effects": {
+              "calls": 11,
+              "triangles": 22
+            }
+          }
+        },
+        "renderBuffer": [
+          729,
+          410
+        ],
+        "rendererMemory": {
+          "geometries": 313,
+          "textures": 85
+        },
+        "programs": 82,
+        "post": {
+          "samples": 2,
+          "volumeScale": 182,
+          "volumeLights": 15,
+          "bloomLevels": 5
+        },
+        "night": false,
+        "wet": false,
+        "mode": 0,
+        "location": "winter"
+      }
+    ],
+    "misc": {
+      "frames": 6,
+      "state": "playing",
+      "traffic": 38,
+      "times": {
+        "player physics": {
+          "calls": 12,
+          "ms": 2.599999999627471
+        },
+        "traffic AI/physics": {
+          "calls": 12,
+          "ms": 2.3999999999068677
+        },
+        "player model": {
+          "calls": 6,
+          "ms": 0
+        },
+        "camera": {
+          "calls": 6,
+          "ms": 0.20000000018626451
+        },
+        "lights": {
+          "calls": 6,
+          "ms": 0.10000000009313226
+        },
+        "world update": {
+          "calls": 6,
+          "ms": 0.39999999990686774
+        },
+        "audio controller": {
+          "calls": 6,
+          "ms": 8.90000000083819
+        },
+        "traffic view": {
+          "calls": 228,
+          "ms": 1.2999999998137355
+        },
+        "render prep + GPU submission": {
+          "calls": 6,
+          "ms": 54.6999999997206
+        },
+        "HUD": {
+          "calls": 6,
+          "ms": 0.6000000000931323
+        }
+      },
+      "hud": [
+        {
+          "tag": "svg",
+          "cls": "",
+          "backdrop": "none",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.4) 0px 1px 2px)"
+        }
+      ],
+      "device": "WebKit WebGL",
+      "timerQuery": true,
+      "memory": {
+        "geometries": 329,
+        "textures": 88
+      },
+      "distance": 2.5170773965593565
+    },
+    "errors": []
+  },
+  "note": "Same synthetic scenario and seed; WebGL software renderer; geometry counts, not real mobile FPS."
+}

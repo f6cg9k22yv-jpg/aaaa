@@ -1,0 +1,81 @@
+{
+  "method": "Real WebGL2 game in headless Chromium software renderer, fixed 640x360 viewport, actual 729x410 drawing buffer, Ultra, 28 traffic units at fixed locations, each recorded frame includes main, mirror, any due wet-road reflection, shadow and postprocess passes. GPU time and phone FPS not measured. Isolated disabling tests not additive.",
+  "results": [
+    {
+      "scene": "city day dry cockpit",
+      "resolution": [
+        729,
+        410
+      ],
+      "trafficPool": 28,
+      "before": {
+        "triangles": 424159,
+        "drawCalls": 399
+      },
+      "after": {
+        "triangles": 350206,
+        "drawCalls": 347
+      },
+      "trianglesReductionPct": 17.44,
+      "drawCallReductionPct": 13.03
+    },
+    {
+      "scene": "city night rain cockpit",
+      "resolution": [
+        729,
+        410
+      ],
+      "trafficPool": 28,
+      "before": {
+        "triangles": 817098,
+        "drawCalls": 729
+      },
+      "after": {
+        "triangles": 589668,
+        "drawCalls": 601
+      },
+      "trianglesReductionPct": 27.83,
+      "drawCallReductionPct": 17.56
+    }
+  ],
+  "smoke": {
+    "trafficPool": 38,
+    "uniqueTrafficModels": 13,
+    "allFourWheels": true,
+    "cameraModes": [
+      {
+        "mode": 0,
+        "state": "playing",
+        "distance": 1.2556387867140244,
+        "speed": 90.67868033959756,
+        "pool": 38,
+        "ratio": 1.14
+      },
+      {
+        "mode": 1,
+        "state": "playing",
+        "distance": 2.5204448337405934,
+        "speed": 91.34417978776904,
+        "pool": 38,
+        "ratio": 1.14
+      },
+      {
+        "mode": 2,
+        "state": "playing",
+        "distance": 3.7945578560834723,
+        "speed": 92.0167435802242,
+        "pool": 38,
+        "ratio": 1.14
+      }
+    ],
+    "adaptiveResolution": false,
+    "playerModel": "golf",
+    "jsErrors": []
+  },
+  "reflectionSchedule": {
+    "testedFrames": 14,
+    "actualUpdateFrames": 5,
+    "skippedPreparationFrames": 9,
+    "missedActualReflectionPasses": 0
+  }
+}

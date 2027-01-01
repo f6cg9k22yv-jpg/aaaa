@@ -1,0 +1,149 @@
+{
+  "models": [
+    {
+      "id": "vaz2107",
+      "name": "ВАЗ 2107",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "focus",
+      "name": "Ford Focus",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "passat",
+      "name": "VW Passat B5.5",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "camry",
+      "name": "Audi A7 Sportback",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "escalade",
+      "name": "Cadillac Escalade 2008",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "skyline_r34",
+      "name": "Nissan Skyline R34",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "giulia",
+      "name": "BMW M3 E30",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "corvette_c5",
+      "name": "Chevrolet Corvette C7",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "challenger",
+      "name": "Dodge Challenger SRT Demon",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "cullinan",
+      "name": "Rolls-Royce Cullinan",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "porsche_spyder",
+      "name": "Porsche 911 Spyder",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    },
+    {
+      "id": "aventador",
+      "name": "Lamborghini Aventador",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    }
+  ],
+  "errors": []
+}

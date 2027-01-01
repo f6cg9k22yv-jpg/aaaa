@@ -1,0 +1,125 @@
+{
+  "entry": "index.html wrapper -> game.html iframe",
+  "cards": [
+    {
+      "id": "vaz2107",
+      "name": "ВАЗ 2107",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "6cbd6ff8738f10e79b29160d83aaae3c80fe73d17cbf645c37ed7beef994bbc6"
+    },
+    {
+      "id": "golf",
+      "name": "VW Golf",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "01c3e3b7cdbe143f5cf814076c2e25c5feeffa2284df6533225f8e7ae6a5315c"
+    },
+    {
+      "id": "focus",
+      "name": "Ford Focus",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "49579fe1b11a4e2dcb07e17e4e3623ab8dcbbedea4d984ec9bbc59b55f983921"
+    },
+    {
+      "id": "passat",
+      "name": "VW Passat B5.5",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "ad993c3084503e8452be9230a1df1ed688ad00d21d4b9e87d5c635a248d25972"
+    },
+    {
+      "id": "camry",
+      "name": "Audi A7 Sportback",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "6e38ad61291ce11fcd913dd19cd31a0dbdab59259ac1cd1f757678f9e39f3417"
+    },
+    {
+      "id": "escalade",
+      "name": "Cadillac Escalade 2008",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "f59495dc5f29c778803d01e72f7944fa145b58cf03cabd76d282d08093482074"
+    },
+    {
+      "id": "skyline_r34",
+      "name": "Nissan Skyline R34",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "703b666b67ff0a0fcefd69b535493f6efb40f4de8663eac191f80e4c63df2aa1"
+    },
+    {
+      "id": "giulia",
+      "name": "BMW M3 E30",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "06c325f12af3c17c367e8b5989a08e81d9b1d0ebcea89208bd5aa430a129a37c"
+    },
+    {
+      "id": "corvette_c5",
+      "name": "Chevrolet Corvette C7",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "744f0cc91b1a92f3ea139172fd2b76adfab3972f369cbba0290dbe54b340f3cd"
+    },
+    {
+      "id": "challenger",
+      "name": "Dodge Challenger SRT Demon",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "0b4cb81183bcedcbb45836bdcf5f42991857acbe3d715994fd1dd6dcf4687733"
+    },
+    {
+      "id": "cullinan",
+      "name": "Rolls-Royce Cullinan",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "75ede506a0d053f52a06ef66b2c124c129d66d602daa344fd9e543aa729b8461"
+    },
+    {
+      "id": "porsche_spyder",
+      "name": "Porsche 911 Spyder",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "b45bd6266853af5ecff98c8ab8bf3b56709137913a6479a99f1a9c468b04f8b8"
+    },
+    {
+      "id": "aventador",
+      "name": "Lamborghini Aventador",
+      "size": [
+        360,
+        158
+      ],
+      "srcSHA256": "3ba07c9f5c6407ab861dd7253497ef2b2a01bc91e16c67715889488d30096606"
+    }
+  ],
+  "errors": [],
+  "extraThumbnailNetworkRequests": [],
+  "dataURLOnly": true
+}

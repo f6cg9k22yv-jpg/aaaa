@@ -1,0 +1,57 @@
+{
+  "migration": {
+    "selected": "vaz2107",
+    "money": 1190000,
+    "ownedGolf": false,
+    "tuningGolf": false,
+    "traffic": [
+      "camry",
+      "challenger",
+      "focus",
+      "giulia",
+      "aventador",
+      "escalade",
+      "cullinan",
+      "passat",
+      "corvette_c5",
+      "vaz2107",
+      "skyline_r34",
+      "porsche_spyder"
+    ]
+  },
+  "garage": [
+    "ВАЗ 2107Седан",
+    "Ford FocusКомпакт",
+    "VW Passat B5.5Седан",
+    "Audi A7 SportbackСедан",
+    "Cadillac Escalade 2008Внедорожник",
+    "Nissan Skyline R34Спорткар",
+    "BMW M3 E30Спорткар",
+    "Chevrolet Corvette C7Спорткар",
+    "Dodge Challenger SRT DemonМаслкар",
+    "Rolls-Royce CullinanВнедорожник",
+    "Porsche 911 SpyderСуперкар",
+    "Lamborghini AventadorСуперкар"
+  ],
+  "passat": {
+    "id": "passat",
+    "selected": 3,
+    "saved": "passat",
+    "money": 1190000
+  },
+  "showroom": [
+    "ВАЗ 2107Седан$ 0В гараже",
+    "Ford FocusКомпакт$ 4 700В гараже",
+    "VW Passat B5.5Седан$ 5 300В гараже",
+    "Audi A7 SportbackСедан$ 7 900В гараже",
+    "Cadillac Escalade 2008Внедорожник$ 11 800В гараже",
+    "Nissan Skyline R34Спорткар$ 15 800В гараже",
+    "BMW M3 E30Спорткар$ 17 500В гараже",
+    "Chevrolet Corvette C7Спорткар$ 19 200В гараже",
+    "Dodge Challenger SRT DemonМаслкар$ 22 500В гараже",
+    "Rolls-Royce CullinanВнедорожник$ 35 000В гараже",
+    "Porsche 911 SpyderСуперкар$ 43 000В гараже",
+    "Lamborghini AventadorСуперкар$ 58 000В гараже"
+  ],
+  "errors": []
+}

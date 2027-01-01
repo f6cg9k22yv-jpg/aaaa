@@ -1,0 +1,39 @@
+{
+  "scenes": [
+    {
+      "state": "showroom",
+      "id": "challenger",
+      "cover": true,
+      "mode": "showroom",
+      "root": "Black showroom cover",
+      "children": 1,
+      "triangles": 8320,
+      "glError": 0,
+      "data": "true",
+      "modelAsset": null
+    },
+    {
+      "state": "showroom",
+      "id": "challenger",
+      "asset": "challenger",
+      "visible": true,
+      "reveal": true,
+      "elapsed": 0.42000000000000004,
+      "glError": 0
+    },
+    {
+      "state": "showroom",
+      "id": "challenger",
+      "asset": "challenger",
+      "reveal": false,
+      "covered": false,
+      "visible": true,
+      "children": [
+        ""
+      ],
+      "glError": 0,
+      "data": null
+    }
+  ],
+  "errors": []
+}

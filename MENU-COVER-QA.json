@@ -1,0 +1,21 @@
+{
+  "scenes": {
+    "parking": {
+      "scene": "parking",
+      "covered": true,
+      "gl": 0,
+      "yaw": -2.39,
+      "pitch": 0.132,
+      "coverMode": "menu"
+    },
+    "skyline": {
+      "scene": "skyline",
+      "covered": true,
+      "gl": 0,
+      "yaw": -2.39,
+      "pitch": 0.132,
+      "coverMode": "menu"
+    }
+  },
+  "errors": []
+}

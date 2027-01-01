@@ -1,0 +1,22 @@
+[
+  {
+    "lod": "garage",
+    "changedPaintNormals": 287,
+    "totalPaintVertices": 2528,
+    "totalTriangles": 49511,
+    "materialsUnchanged": true,
+    "positionUVindexUnchanged": true,
+    "maxAngularChange": 50.46010208129883,
+    "sha256": "2a1a698369938feba19b8efdf10e35f14dddf4df2175441e5a2b9fa7fda01c8b"
+  },
+  {
+    "lod": "race",
+    "changedPaintNormals": 262,
+    "totalPaintVertices": 2101,
+    "totalTriangles": 30510,
+    "materialsUnchanged": true,
+    "positionUVindexUnchanged": true,
+    "maxAngularChange": 50.47669982910156,
+    "sha256": "b20fcacd64aa7effafcffb4f32ccdc3189eb69db9c01e666d676342e731fb90a"
+  }
+]

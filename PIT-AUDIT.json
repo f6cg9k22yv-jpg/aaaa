@@ -1,0 +1,59 @@
+{
+  "garage": [
+    {
+      "state": "garage",
+      "car": "golf",
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      },
+      "visible": true,
+      "quads": 4,
+      "roughness": 0.87,
+      "lamps": {
+        "fixtures": 2,
+        "spotSamples": 2,
+        "oldLightsVisible": [
+          false,
+          false,
+          false
+        ],
+        "shadowMaps": 2
+      },
+      "gl": 0,
+      "pitChildren": 46
+    },
+    {
+      "state": "garage",
+      "car": "golf",
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      },
+      "visible": true,
+      "quads": 4,
+      "roughness": 0.87,
+      "lamps": {
+        "fixtures": 2,
+        "spotSamples": 2,
+        "oldLightsVisible": [
+          false,
+          false,
+          false
+        ],
+        "shadowMaps": 2
+      },
+      "gl": 0,
+      "pitChildren": 46
+    }
+  ],
+  "showroom": {
+    "state": "showroom",
+    "roughness": 0.28,
+    "hasPit": false,
+    "gl": 0
+  },
+  "errors": []
+}

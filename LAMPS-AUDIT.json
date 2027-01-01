@@ -1,0 +1,124 @@
+{
+  "final": {
+    "scenes": [
+      {
+        "state": "garage",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 2,
+        "calls": 1,
+        "glError": 0,
+        "studioReflect": {
+          "frames": 1,
+          "width": 720,
+          "height": 333
+        },
+        "lighting": {
+          "fixtures": 2,
+          "spotSamples": 2,
+          "oldLightsVisible": [
+            false,
+            false,
+            false
+          ],
+          "shadowMaps": 2
+        }
+      },
+      {
+        "state": "showroom",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 2,
+        "calls": 1,
+        "glError": 0,
+        "studioReflect": {
+          "frames": 3,
+          "width": 720,
+          "height": 333
+        },
+        "lighting": {
+          "fixtures": 1,
+          "spotSamples": 4,
+          "oldLightsVisible": [
+            false,
+            false,
+            false
+          ],
+          "shadowMaps": 4
+        }
+      }
+    ],
+    "errors": []
+  },
+  "actual": {
+    "scenes": [
+      {
+        "state": "garage",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 2,
+        "calls": 1,
+        "glError": 0,
+        "studioReflect": {
+          "frames": 1,
+          "width": 720,
+          "height": 333
+        },
+        "lighting": {
+          "fixtures": 2,
+          "spotSamples": 2,
+          "oldLightsVisible": [
+            false,
+            false,
+            false
+          ],
+          "shadowMaps": 2
+        }
+      }
+    ],
+    "errors": []
+  },
+  "cleanup": {
+    "scenes": [
+      {
+        "state": "garage",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 2,
+        "calls": 1,
+        "glError": 0,
+        "studioReflect": {
+          "frames": 1,
+          "width": 720,
+          "height": 333
+        }
+      },
+      {
+        "state": "showroom",
+        "car": "camry",
+        "asset": "camry",
+        "tri": 2,
+        "calls": 1,
+        "glError": 0,
+        "studioReflect": {
+          "frames": 2,
+          "width": 720,
+          "height": 333
+        }
+      },
+      {
+        "beforeRace": {
+          "rooms": 0,
+          "studioReflection": null,
+          "sceneMembers": 0
+        },
+        "state": "playing",
+        "studioReflection": null,
+        "glError": 0,
+        "sceneMembers": 0
+      }
+    ],
+    "errors": []
+  },
+  "note": "Screenshots from actual game; wide camera test only used an elevated aim for fixtures. Rendering counts refer to final MSAA blit. Lamp shadow maps counted from enabled fixture lights. Cleaned bay resources on exit."
+}

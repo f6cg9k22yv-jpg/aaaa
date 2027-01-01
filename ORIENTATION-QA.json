@@ -1,0 +1,55 @@
+[
+  {
+    "outer": [
+      390,
+      844
+    ],
+    "frame": [
+      390,
+      844
+    ],
+    "rect": [
+      390,
+      844
+    ],
+    "transform": "none",
+    "rotated": "false"
+  },
+  {
+    "outer": [
+      844,
+      390
+    ],
+    "frame": [
+      844,
+      390
+    ],
+    "rect": [
+      844,
+      390
+    ],
+    "transform": "none",
+    "rotated": "false"
+  },
+  {
+    "outer": [
+      390,
+      844
+    ],
+    "frame": [
+      390,
+      844
+    ],
+    "rect": [
+      390,
+      844
+    ],
+    "transform": "none",
+    "rotated": "false"
+  },
+  {
+    "menu": true,
+    "settings": true,
+    "errors": []
+  }
+]

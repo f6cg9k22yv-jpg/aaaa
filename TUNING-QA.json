@@ -1,0 +1,357 @@
+{
+  "steps": [
+    {
+      "label": "menu",
+      "state": "menu",
+      "id": "focus",
+      "asset": "focus",
+      "visible": true,
+      "cover": false,
+      "reveal": true,
+      "inspect": false,
+      "gasHeld": false,
+      "demo": false,
+      "money": 250000,
+      "selected": 2,
+      "owned": {
+        "vaz2107": true,
+        "focus": true
+      },
+      "mechanical": null,
+      "lamps": [],
+      "gl": 0,
+      "buttons": [
+        "В заезд",
+        "Гараж",
+        "Автосалон",
+        "Тюнинг",
+        "Настройки"
+      ]
+    },
+    {
+      "label": "normal-garage",
+      "state": "garage",
+      "id": "focus",
+      "asset": "focus",
+      "visible": true,
+      "cover": false,
+      "reveal": false,
+      "inspect": false,
+      "gasHeld": false,
+      "demo": false,
+      "money": 250000,
+      "selected": 2,
+      "owned": {
+        "vaz2107": true,
+        "focus": true
+      },
+      "mechanical": null,
+      "lamps": [
+        {
+          "name": "Indirect bounce of both workshop pendants",
+          "visible": true,
+          "type": "HemisphereLight"
+        },
+        {
+          "name": "Old industrial pendant shade",
+          "visible": true,
+          "type": "Mesh"
+        },
+        {
+          "name": "Old industrial pendant shade",
+          "visible": true,
+          "type": "Mesh"
+        }
+      ],
+      "gl": 0,
+      "buttons": [
+        "Меню",
+        "Осмотр",
+        "Завести",
+        "Тюнинг",
+        "ВАЗ 2107Седан",
+        "Ford FocusКомпакт"
+      ]
+    },
+    {
+      "label": "engine-settled",
+      "state": "garage",
+      "id": "focus",
+      "asset": "focus",
+      "visible": true,
+      "cover": false,
+      "reveal": false,
+      "inspect": false,
+      "gasHeld": false,
+      "demo": false,
+      "money": 250000,
+      "selected": 2,
+      "owned": {
+        "vaz2107": true,
+        "focus": true
+      },
+      "mechanical": {
+        "mode": "engine",
+        "progress": 1,
+        "focus": {
+          "mode": "engine",
+          "mix": 1,
+          "x": 0,
+          "y": 2.3300000131130214,
+          "z": -1.565,
+          "span": 2.83,
+          "progress": 1,
+          "hoodTriangles": 197
+        },
+        "key": "ecu",
+        "car": "focus",
+        "hoodTriangles": 197,
+        "engine": "I4",
+        "bodyY": 0,
+        "wheels": 0,
+        "engineY": 2.6499999999999995,
+        "hoodAngle": 1.07,
+        "exit": null
+      },
+      "lamps": [
+        {
+          "name": "Indirect bounce of both workshop pendants",
+          "visible": true,
+          "type": "HemisphereLight"
+        },
+        {
+          "name": "Old industrial pendant shade",
+          "visible": false,
+          "type": "Mesh"
+        },
+        {
+          "name": "Old industrial pendant shade",
+          "visible": false,
+          "type": "Mesh"
+        }
+      ],
+      "gl": 0,
+      "buttons": [
+        "Гараж",
+        "Осмотр",
+        "Завести",
+        "Сток ЭБУУстановлено",
+        "Stage 1$ 730",
+        "Stage 2$ 1 570",
+        "Stage 3 Race$ 2 750",
+        "Установлено",
+        "ЭБУ / Чип-тюнинг",
+        "Впуск и Выпуск",
+        "Поршневая и Блок",
+        "Турбина (Turbo)",
+        "Мотор",
+        "Ходовая",
+        "Стенс",
+        "Кузов",
+        "Салон"
+      ]
+    },
+    {
+      "label": "turbo-preview",
+      "state": "garage",
+      "id": "focus",
+      "asset": "focus",
+      "visible": true,
+      "cover": false,
+      "reveal": false,
+      "inspect": false,
+      "gasHeld": false,
+      "demo": false,
+      "money": 250000,
+      "selected": 2,
+      "owned": {
+        "vaz2107": true,
+        "focus": true
+      },
+      "mechanical": {
+        "mode": "engine",
+        "progress": 1,
+        "focus": {
+          "mode": "engine",
+          "mix": 1,
+          "x": 0,
+          "y": 2.3300000131130214,
+          "z": -1.565,
+          "span": 2.83,
+          "progress": 1,
+          "hoodTriangles": 197
+        },
+        "key": "induction",
+        "car": "focus",
+        "hoodTriangles": 197,
+        "engine": "I4",
+        "bodyY": 0,
+        "wheels": 0,
+        "engineY": 2.6499999999999995,
+        "hoodAngle": 1.07,
+        "exit": null
+      },
+      "lamps": [
+        {
+          "name": "Indirect bounce of both workshop pendants",
+          "visible": true,
+          "type": "HemisphereLight"
+        },
+        {
+          "name": "Old industrial pendant shade",
+          "visible": false,
+          "type": "Mesh"
+        },
+        {
+          "name": "Old industrial pendant shade",
+          "visible": false,
+          "type": "Mesh"
+        }
+      ],
+      "gl": 0,
+      "buttons": [
+        "Гараж",
+        "Осмотр",
+        "Завести",
+        "Без апгрейдаУстановлено",
+        "Турбина Street$ 1 080",
+        "Гибрид Twin-Scroll$ 2 210",
+        "Big Single / Twin GT$ 3 830",
+        "Сброс",
+        "Купить за $ 3 830",
+        "ЭБУ / Чип-тюнинг",
+        "Впуск и Выпуск",
+        "Поршневая и Блок",
+        "Турбина (Turbo)",
+        "Мотор",
+        "Ходовая",
+        "Стенс",
+        "Кузов",
+        "Салон"
+      ]
+    },
+    {
+      "label": "chassis-settled",
+      "state": "garage",
+      "id": "focus",
+      "asset": "focus",
+      "visible": true,
+      "cover": false,
+      "reveal": false,
+      "inspect": false,
+      "gasHeld": false,
+      "demo": false,
+      "money": 250000,
+      "selected": 2,
+      "owned": {
+        "vaz2107": true,
+        "focus": true
+      },
+      "mechanical": {
+        "mode": "chassis",
+        "progress": 1,
+        "focus": {
+          "mode": "chassis",
+          "mix": 1,
+          "x": 0,
+          "y": 0.4300000131130219,
+          "z": 0,
+          "span": 3.0084,
+          "progress": 1
+        },
+        "key": "brakes",
+        "car": "focus",
+        "hoodTriangles": 0,
+        "engine": null,
+        "bodyY": 1.48,
+        "wheels": 0,
+        "engineY": null,
+        "hoodAngle": 0,
+        "exit": null
+      },
+      "lamps": [
+        {
+          "name": "Indirect bounce of both workshop pendants",
+          "visible": true,
+          "type": "HemisphereLight"
+        },
+        {
+          "name": "Old industrial pendant shade",
+          "visible": false,
+          "type": "Mesh"
+        },
+        {
+          "name": "Old industrial pendant shade",
+          "visible": false,
+          "type": "Mesh"
+        }
+      ],
+      "gl": 0,
+      "buttons": [
+        "Гараж",
+        "Осмотр",
+        "Завести",
+        "Сток тормозаУстановлено",
+        "Перфорированные$ 570",
+        "6-поршневые Sport$ 1 230",
+        "Карбон-керамика$ 2 210",
+        "Установлено",
+        "Тормозная система",
+        "Подвеска",
+        "Шины и Зацеп",
+        "Облегчение кузова",
+        "Мотор",
+        "Ходовая",
+        "Стенс",
+        "Кузов",
+        "Салон"
+      ]
+    },
+    {
+      "label": "return-garage",
+      "state": "garage",
+      "id": "focus",
+      "asset": "focus",
+      "visible": true,
+      "cover": false,
+      "reveal": false,
+      "inspect": false,
+      "gasHeld": false,
+      "demo": false,
+      "money": 250000,
+      "selected": 2,
+      "owned": {
+        "vaz2107": true,
+        "focus": true
+      },
+      "mechanical": null,
+      "lamps": [
+        {
+          "name": "Indirect bounce of both workshop pendants",
+          "visible": true,
+          "type": "HemisphereLight"
+        },
+        {
+          "name": "Old industrial pendant shade",
+          "visible": true,
+          "type": "Mesh"
+        },
+        {
+          "name": "Old industrial pendant shade",
+          "visible": true,
+          "type": "Mesh"
+        }
+      ],
+      "gl": 0,
+      "buttons": [
+        "Меню",
+        "Осмотр",
+        "Завести",
+        "Тюнинг",
+        "ВАЗ 2107Седан",
+        "Ford FocusКомпакт"
+      ]
+    }
+  ],
+  "errors": []
+}

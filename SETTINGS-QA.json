@@ -1,0 +1,181 @@
+{
+  "screens": [
+    {
+      "name": "00-home",
+      "state": "menu",
+      "viewport": [
+        844,
+        390
+      ],
+      "canvas": [
+        844,
+        390
+      ],
+      "gl": 0,
+      "body": [
+        844,
+        390
+      ]
+    },
+    {
+      "name": "01-Графика",
+      "state": "menu",
+      "viewport": [
+        844,
+        390
+      ],
+      "canvas": [
+        844,
+        390
+      ],
+      "gl": 0,
+      "body": [
+        844,
+        390
+      ]
+    },
+    {
+      "name": "02-Звук",
+      "state": "menu",
+      "viewport": [
+        844,
+        390
+      ],
+      "canvas": [
+        962,
+        444
+      ],
+      "gl": 0,
+      "body": [
+        844,
+        390
+      ]
+    },
+    {
+      "name": "03-Физика",
+      "state": "menu",
+      "viewport": [
+        844,
+        390
+      ],
+      "canvas": [
+        962,
+        444
+      ],
+      "gl": 0,
+      "body": [
+        844,
+        390
+      ]
+    },
+    {
+      "name": "04-Управление",
+      "state": "menu",
+      "viewport": [
+        844,
+        390
+      ],
+      "canvas": [
+        962,
+        444
+      ],
+      "gl": 0,
+      "body": [
+        844,
+        390
+      ]
+    },
+    {
+      "name": "05-Интерфейс",
+      "state": "menu",
+      "viewport": [
+        844,
+        390
+      ],
+      "canvas": [
+        962,
+        444
+      ],
+      "gl": 0,
+      "body": [
+        844,
+        390
+      ]
+    },
+    {
+      "name": "06-Приборы",
+      "state": "menu",
+      "viewport": [
+        844,
+        390
+      ],
+      "canvas": [
+        962,
+        444
+      ],
+      "gl": 0,
+      "body": [
+        844,
+        390
+      ]
+    },
+    {
+      "name": "07-hud-editor",
+      "state": "menu",
+      "viewport": [
+        844,
+        390
+      ],
+      "canvas": [
+        962,
+        444
+      ],
+      "gl": 0,
+      "body": [
+        844,
+        390
+      ]
+    },
+    {
+      "name": "08-rotation",
+      "state": "menu",
+      "viewport": [
+        844,
+        390
+      ],
+      "canvas": [
+        962,
+        444
+      ],
+      "gl": 0,
+      "body": [
+        844,
+        390
+      ]
+    },
+    {
+      "name": "09-rotation-settings",
+      "state": "menu",
+      "viewport": [
+        844,
+        390
+      ],
+      "canvas": [
+        962,
+        444
+      ],
+      "gl": 0,
+      "body": [
+        844,
+        390
+      ]
+    }
+  ],
+  "routes": {
+    "w": 844,
+    "h": 390,
+    "location": "coastal",
+    "panel": "function"
+  },
+  "errors": []
+}

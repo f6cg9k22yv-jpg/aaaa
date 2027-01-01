@@ -1,0 +1,101 @@
+{
+  "initial": {
+    "outer": [
+      390,
+      844
+    ],
+    "inner": [
+      844,
+      390
+    ],
+    "rotated": "true",
+    "rect": [
+      0,
+      0,
+      390,
+      844
+    ],
+    "landscape": true,
+    "canvas": null,
+    "balance": null,
+    "state": null,
+    "transform": "translateX(390px) rotate(90deg)",
+    "testId": null
+  },
+  "landscape": {
+    "outer": [
+      844,
+      390
+    ],
+    "inner": [
+      844,
+      390
+    ],
+    "rotated": "false",
+    "rect": [
+      0,
+      0,
+      844,
+      390
+    ],
+    "landscape": true,
+    "canvas": [
+      844,
+      390
+    ],
+    "balance": 1190000,
+    "state": "playing",
+    "transform": "none",
+    "testId": "same-game-session"
+  },
+  "shortPortrait": {
+    "outer": [
+      390,
+      700
+    ],
+    "inner": [
+      700,
+      390
+    ],
+    "rotated": "true",
+    "rect": [
+      0,
+      0,
+      390,
+      700
+    ],
+    "landscape": true,
+    "canvas": [
+      700,
+      390
+    ],
+    "balance": 1190000,
+    "state": "playing",
+    "transform": "translateX(390px) rotate(90deg)",
+    "testId": "same-game-session"
+  },
+  "controls": {
+    "gas": [
+      1,
+      0
+    ],
+    "brake": [
+      1,
+      0
+    ],
+    "gas-landscape": [
+      1,
+      0
+    ],
+    "gas-small": [
+      1,
+      0
+    ]
+  },
+  "camera": [
+    0,
+    1
+  ],
+  "errors": [],
+  "environment": "Chromium mobile emulation; physical iPhone Safari not tested"
+}

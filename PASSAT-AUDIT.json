@@ -1,0 +1,12 @@
+[
+  {
+    "lod": "garage",
+    "sha256": "5c5f7d1abeb36be7ea628aeb3c158d1a5d3a0dfd74173f157e6e21dda3acebf4",
+    "geometry_binary_unchanged": true
+  },
+  {
+    "lod": "race",
+    "sha256": "c1b81b17ad8c72f6a1fb6709a8bdb93845bce621e43ef4c63a61a6779da4e6b1",
+    "geometry_binary_unchanged": true
+  }
+]

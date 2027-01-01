@@ -37,16 +37,13 @@ noscript{position:fixed;inset:0;display:grid;place-items:center;color:#fff;font:
     const bottom=Math.round(parseFloat(style.paddingBottom)||0);
     const w=Math.max(1,width-left-right),h=Math.max(1,height-top-bottom);
     const x=Math.round(v?.offsetLeft||0)+left,y=Math.round(v?.offsetTop||0)+top;
-    const turned=h>w;
-    const key=[w,h,x,y,turned].join(',');
+    const key=[w,h,x,y].join(',');
     if(key===previous)return;
     previous=key;
     Object.assign(box.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px',right:'auto',bottom:'auto'});
-    // A real landscape iframe viewport gets the original responsive game CSS,
-    // canvas aspect and native hit testing. Only the outer frame is rotated.
-    Object.assign(game.style,{width:(turned?h:w)+'px',height:(turned?w:h)+'px',
-      transform:turned?'translateX('+w+'px) rotate(90deg)':'none'});
-    box.dataset.rotated=turned?'true':'false';
+    // Follow the device's actual orientation without rotating the game frame.
+    Object.assign(game.style,{width:w+'px',height:h+'px',transform:'none'});
+    box.dataset.rotated='false';
   }
   function queue(){if(!frame)frame=requestAnimationFrame(layout);}
   layout();

@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "escalade",
+      "name": "Cadillac Escalade 2008",
+      "visible": true,
+      "cover": false,
+      "gl": 0,
+      "pit": {
+        "width": 1,
+        "length": 6.96,
+        "depth": 1.65
+      }
+    }
+  ],
+  "errors": []
+}

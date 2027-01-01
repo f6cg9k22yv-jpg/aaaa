@@ -1,0 +1,649 @@
+{
+  "currentCars": 13,
+  "arraySlots": 14,
+  "retiredSlot": 1,
+  "retiredSlotPreserved": true,
+  "assets": {
+    "vaz2107": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        199,
+        147,
+        853,
+        552
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        236,
+        146
+      ],
+      "bytes": 12278,
+      "opaquePixels": 18256,
+      "transparentPixels": 36092,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 0,
+      "name": "ВАЗ 2107",
+      "render": {
+        "id": "vaz2107",
+        "marker": "vaz2107",
+        "meshes": 13,
+        "tris": 19905,
+        "paint": "9b2226",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "78daf95617386011f92e3f38449e373b6dd7da57d542cdbf5baa726d24f40f99"
+    },
+    "golf": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        170,
+        138,
+        816,
+        584
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        211,
+        146
+      ],
+      "bytes": 12708,
+      "opaquePixels": 18189,
+      "transparentPixels": 36203,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 2,
+      "name": "VW Golf",
+      "render": {
+        "id": "golf",
+        "marker": "golf",
+        "meshes": 33,
+        "tris": 45343,
+        "paint": "d92534",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "599fbab4aa68da794385af957b5fa44b6cdf1c01c8fec0d119677e5b304dc60f"
+    },
+    "focus": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        179,
+        147,
+        818,
+        557
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        228,
+        146
+      ],
+      "bytes": 13600,
+      "opaquePixels": 20307,
+      "transparentPixels": 34156,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 3,
+      "name": "Ford Focus",
+      "render": {
+        "id": "focus",
+        "marker": "focus",
+        "meshes": 40,
+        "tris": 54209,
+        "paint": "1b67dc",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "a253b962080d2cc655e326472eb7a9af7366bb4116c97fcb79769128d47bdb0a"
+    },
+    "passat": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        196,
+        171,
+        814,
+        531
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        251,
+        146
+      ],
+      "bytes": 11704,
+      "opaquePixels": 21246,
+      "transparentPixels": 33211,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 4,
+      "name": "VW Passat B5.5",
+      "render": {
+        "id": "passat",
+        "marker": "passat",
+        "meshes": 45,
+        "tris": 49511,
+        "paint": "5d6a7a",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "3fce18fba62f455f2f477cde297a871851fc3bf648c45586581c33ab243a5391"
+    },
+    "camry": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        196,
+        170,
+        822,
+        534
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        251,
+        146
+      ],
+      "bytes": 12676,
+      "opaquePixels": 22063,
+      "transparentPixels": 32521,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 5,
+      "name": "Audi A7 Sportback",
+      "render": {
+        "id": "camry",
+        "marker": "camry",
+        "meshes": 69,
+        "tris": 189006,
+        "paint": "1f2935",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "a5239ec494f4d6d2e72c10daafb794461e8264655e8d9ab75553bd0ca8a22233"
+    },
+    "escalade": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        189,
+        130,
+        828,
+        558
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        218,
+        146
+      ],
+      "bytes": 11520,
+      "opaquePixels": 18407,
+      "transparentPixels": 35959,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 6,
+      "name": "Cadillac Escalade 2008",
+      "render": {
+        "id": "escalade",
+        "marker": "escalade",
+        "meshes": 47,
+        "tris": 47239,
+        "paint": "141820",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "49f8a197f1f2df394c4dad186f05e8133d3a9a3384f86471b2d7a8b9d0406d87"
+    },
+    "skyline_r34": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        202,
+        158,
+        830,
+        555
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        231,
+        146
+      ],
+      "bytes": 13780,
+      "opaquePixels": 19012,
+      "transparentPixels": 35239,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 7,
+      "name": "Nissan Skyline R34",
+      "render": {
+        "id": "skyline_r34",
+        "marker": "skyline_r34",
+        "meshes": 46,
+        "tris": 63951,
+        "paint": "1150cc",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "ba64492f2c407e44235926ae7734a01f497bd9acc98dbd09c891e9fafc79a105"
+    },
+    "giulia": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        200,
+        156,
+        834,
+        547
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        237,
+        146
+      ],
+      "bytes": 13846,
+      "opaquePixels": 19474,
+      "transparentPixels": 34751,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 8,
+      "name": "BMW M3 E30",
+      "render": {
+        "id": "giulia",
+        "marker": "giulia",
+        "meshes": 60,
+        "tris": 89283,
+        "paint": "d95718",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "586d4408308008f0f786b1c2a756bfd09b24052ba3fd814b62069adea49d86e4"
+    },
+    "corvette_c5": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        189,
+        174,
+        838,
+        539
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        260,
+        146
+      ],
+      "bytes": 14658,
+      "opaquePixels": 22999,
+      "transparentPixels": 31424,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 9,
+      "name": "Chevrolet Corvette C7",
+      "render": {
+        "id": "corvette_c5",
+        "marker": "corvette_c5",
+        "meshes": 54,
+        "tris": 86198,
+        "paint": "2385ad",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "f72dab60875f61498aa59c36142294c044de5e755f8f0211842e9935dae6aa57"
+    },
+    "challenger": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        188,
+        174,
+        836,
+        546
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        254,
+        146
+      ],
+      "bytes": 12316,
+      "opaquePixels": 21308,
+      "transparentPixels": 33406,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 10,
+      "name": "Dodge Challenger SRT Demon",
+      "render": {
+        "id": "challenger",
+        "marker": "challenger",
+        "meshes": 43,
+        "tris": 189567,
+        "paint": "a71b20",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "5b72e17f9b90006654fd32b4688845c6ad6c8899616c6412b02f37949d100bbb"
+    },
+    "cullinan": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        192,
+        157,
+        815,
+        555
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        229,
+        146
+      ],
+      "bytes": 11344,
+      "opaquePixels": 19260,
+      "transparentPixels": 35374,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 11,
+      "name": "Rolls-Royce Cullinan",
+      "render": {
+        "id": "cullinan",
+        "marker": "cullinan",
+        "meshes": 18,
+        "tris": 18265,
+        "paint": "1b2436",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "a0dbeeba13cd08cf2360440a2220e3009d56a56b8e1e5c3ec3c410dadac3f4a6"
+    },
+    "porsche_spyder": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        231,
+        197,
+        800,
+        526
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        253,
+        146
+      ],
+      "bytes": 12576,
+      "opaquePixels": 22089,
+      "transparentPixels": 32365,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 12,
+      "name": "Porsche 911 Spyder",
+      "render": {
+        "id": "porsche_spyder",
+        "marker": "porsche_spyder",
+        "meshes": 32,
+        "tris": 53124,
+        "paint": "cfd6df",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "fcb7070772ac272a9d423f636b00b9d5e9942ab9ae44a53368910dc7fcd315d3"
+    },
+    "aventador": {
+      "rawSize": [
+        1094,
+        615
+      ],
+      "sourceBBox": [
+        170,
+        161,
+        825,
+        542
+      ],
+      "thumbSize": [
+        360,
+        158
+      ],
+      "croppedSize": [
+        251,
+        146
+      ],
+      "bytes": 14222,
+      "opaquePixels": 21462,
+      "transparentPixels": 32827,
+      "backgroundRGB": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      "etIndex": 13,
+      "name": "Lamborghini Aventador",
+      "render": {
+        "id": "aventador",
+        "marker": "aventador",
+        "meshes": 23,
+        "tris": 17614,
+        "paint": "f28c18",
+        "fov": 34,
+        "sceneEnvironment": true,
+        "width": 1094,
+        "height": 615
+      },
+      "webpSHA256": "1dab3cbcb89bd4658ac1943e6f6d3682653be8b80af75c79e1f9bc33d34e5dda"
+    }
+  },
+  "payloadBytes": 223291,
+  "baseArchiveSHA256": "6e90c1b47dd765a8a8255a8140fc68734da45d36b200d2d17faa0d3c8810955f",
+  "renderMethod": "Exact v6.29 running game garage models verified via fleetAsset markers/Porsche original paint node. Existing garage model geometry, materials and environment, isolated neutral studio lighting and front-left 3/4 camera. Two real WebGL captures against black/white backgrounds reconstruct transparent alpha; aspect-preserving cropped WebP 360x158.",
+  "sourceRenderErrors": []
+}

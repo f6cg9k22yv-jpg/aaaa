@@ -1,0 +1,30 @@
+{
+  "scenes": [
+    {
+      "id": "camry",
+      "cover": true,
+      "asset": null,
+      "children": 1
+    },
+    {
+      "id": "challenger",
+      "cover": true,
+      "asset": null,
+      "children": 1
+    },
+    {
+      "id": "golf",
+      "cover": false,
+      "asset": "golf",
+      "children": 1
+    },
+    {
+      "id": "golf",
+      "cover": false,
+      "asset": "golf",
+      "reveal": false,
+      "children": 1
+    }
+  ],
+  "errors": []
+}

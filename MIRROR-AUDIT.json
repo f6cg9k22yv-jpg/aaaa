@@ -1,0 +1,121 @@
+{
+  "v6.24": {
+    "counts": {
+      "mirror": {
+        "calls": 138,
+        "triangles": 29050,
+        "cheapMaterials": 0
+      },
+      "reflection": {
+        "calls": 103,
+        "triangles": 17622,
+        "cheapMaterials": 0
+      },
+      "other": {
+        "calls": 53,
+        "triangles": 35859,
+        "cheapMaterials": 0
+      },
+      "main": {
+        "calls": 174,
+        "triangles": 75803,
+        "cheapMaterials": 0
+      }
+    },
+    "glError": 0,
+    "escaped": 0,
+    "mirror": [
+      640,
+      180
+    ],
+    "main": [
+      729,
+      410
+    ],
+    "rearDue": true,
+    "roadPlanar": 1,
+    "shadowNeed": false,
+    "time": 2,
+    "traffic": 28,
+    "weather": true,
+    "cadence": [
+      {
+        "mainRate": 30,
+        "mirrorFrames": 20
+      },
+      {
+        "mainRate": 60,
+        "mirrorFrames": 20
+      },
+      {
+        "mainRate": 90,
+        "mirrorFrames": 20
+      },
+      {
+        "mainRate": 120,
+        "mirrorFrames": 20
+      }
+    ],
+    "errors": []
+  },
+  "v6.25": {
+    "counts": {
+      "mirror": {
+        "calls": 113,
+        "triangles": 22234,
+        "cheapMaterials": 51
+      },
+      "reflection": {
+        "calls": 86,
+        "triangles": 14498,
+        "cheapMaterials": 0
+      },
+      "other": {
+        "calls": 53,
+        "triangles": 36731,
+        "cheapMaterials": 0
+      },
+      "main": {
+        "calls": 174,
+        "triangles": 75805,
+        "cheapMaterials": 0
+      }
+    },
+    "glError": 0,
+    "escaped": 0,
+    "mirror": [
+      480,
+      135
+    ],
+    "main": [
+      729,
+      410
+    ],
+    "rearDue": true,
+    "roadPlanar": 1,
+    "shadowNeed": false,
+    "time": 2,
+    "traffic": 28,
+    "weather": true,
+    "cadence": [
+      {
+        "mainRate": 30,
+        "mirrorFrames": 30
+      },
+      {
+        "mainRate": 60,
+        "mirrorFrames": 30
+      },
+      {
+        "mainRate": 90,
+        "mirrorFrames": 30
+      },
+      {
+        "mainRate": 120,
+        "mirrorFrames": 30
+      }
+    ],
+    "errors": []
+  },
+  "notes": "Real WebGL per-pass geometry draws, identical selected Golf scenario with 28 traffic units. Procedural scene timing may vary slightly. Scheduler tested for one simulated second at each base rate. No iPhone performance claims."
+}

@@ -1,0 +1,40 @@
+{
+  "scenes": [
+    {
+      "state": "showroom",
+      "id": "challenger",
+      "cover": true,
+      "mode": "showroom",
+      "root": "Black showroom cover",
+      "children": 1,
+      "triangles": 8320,
+      "glError": 0,
+      "data": "true",
+      "modelAsset": null
+    },
+    {
+      "lockLoading": {
+        "yaw": 2.24,
+        "drag": false,
+        "locked": true
+      },
+      "lockReveal": {
+        "yaw": 2.24,
+        "drag": false,
+        "locked": true
+      },
+      "unlocked": {
+        "yaw": 1.3849999999999998,
+        "drag": false,
+        "locked": false
+      },
+      "frames": 36,
+      "after": {
+        "id": "challenger",
+        "visible": true,
+        "reveal": false
+      }
+    }
+  ],
+  "errors": []
+}

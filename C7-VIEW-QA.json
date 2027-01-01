@@ -1,0 +1,117 @@
+{
+  "tests": [
+    {
+      "name": "start-ui",
+      "state": "playing"
+    },
+    {
+      "name": "m01-city-clear-cockpit",
+      "state": "playing",
+      "id": "corvette_c5",
+      "speed": 88,
+      "gear": 3,
+      "steer": 0,
+      "location": "city",
+      "weather": false,
+      "time": 2,
+      "mode": "oneway",
+      "camera": 0,
+      "traffic": 28,
+      "weatherParticles": false,
+      "sideMirror": true,
+      "mirrorAudit": {
+        "left": {
+          "triangles": 680,
+          "bounds": [
+            [
+              -1.068729043006897,
+              0.8263572454452515,
+              -0.07182211428880692
+            ],
+            [
+              -0.919509768486023,
+              0.921578049659729,
+              -0.01847546547651291
+            ]
+          ],
+          "type": "source glass"
+        },
+        "right": true,
+        "overlay": false
+      },
+      "mirrorMap": true,
+      "exteriorVisible": false,
+      "headLight": true,
+      "highBeam": 0,
+      "hornCooldown": 0,
+      "hud": true,
+      "glError": 0,
+      "triangles": 107724,
+      "canvas": [
+        624,
+        288
+      ],
+      "quality": 1,
+      "profile": "Высокий"
+    },
+    {
+      "name": "eye",
+      "coords": [
+        -0.39,
+        1.055,
+        0.23
+      ]
+    },
+    {
+      "name": "ultra-rain",
+      "state": "playing",
+      "id": "corvette_c5",
+      "speed": 87,
+      "gear": 3,
+      "steer": 0,
+      "location": "city",
+      "weather": true,
+      "time": 2,
+      "mode": "oneway",
+      "camera": 0,
+      "traffic": 28,
+      "weatherParticles": true,
+      "sideMirror": true,
+      "mirrorAudit": {
+        "left": {
+          "triangles": 680,
+          "bounds": [
+            [
+              -1.068729043006897,
+              0.8263572454452515,
+              -0.07182211428880692
+            ],
+            [
+              -0.919509768486023,
+              0.921578049659729,
+              -0.01847546547651291
+            ]
+          ],
+          "type": "source glass"
+        },
+        "right": true,
+        "overlay": false
+      },
+      "mirrorMap": true,
+      "exteriorVisible": false,
+      "headLight": true,
+      "highBeam": 0,
+      "hornCooldown": 0,
+      "hud": true,
+      "glError": 0,
+      "triangles": 2,
+      "canvas": [
+        624,
+        288
+      ],
+      "quality": 2,
+      "profile": "Ультра"
+    }
+  ],
+  "errors": []
+}

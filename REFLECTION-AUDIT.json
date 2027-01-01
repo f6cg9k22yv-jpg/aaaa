@@ -1,0 +1,52 @@
+{
+  "method": "Real WebGL2 game, same Ultra/density and fixed placement; procedural scenery may vary slightly. Physical phone FPS and thermals not measured.",
+  "oldMobileReflectionTarget": [
+    480,
+    270
+  ],
+  "newMobileReflectionTarget": [
+    420,
+    236
+  ],
+  "oldReflectionSamples": 3,
+  "newReflectionSamples": 2,
+  "roadExtraDetailTextures": 0,
+  "scenes": [
+    {
+      "nightRain": false,
+      "before": {
+        "triangles": 350206,
+        "calls": 347,
+        "reflectionPass": []
+      },
+      "after": {
+        "triangles": 352438,
+        "calls": 347,
+        "reflectionPass": []
+      }
+    },
+    {
+      "nightRain": true,
+      "before": {
+        "triangles": 589668,
+        "calls": 601,
+        "reflectionPass": [
+          [
+            88485,
+            146
+          ]
+        ]
+      },
+      "after": {
+        "triangles": 581120,
+        "calls": 582,
+        "reflectionPass": [
+          [
+            77501,
+            127
+          ]
+        ]
+      }
+    }
+  ]
+}

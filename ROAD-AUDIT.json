@@ -1,0 +1,40 @@
+{
+  "method": "Same fixed traffic placement and Ultra settings, base road procedural random draws changed, so exact scenery triangles may vary slightly. WebGL software renderer; no phone FPS or thermal measurements.",
+  "removedRoadDetailTextures": 2,
+  "roadTriangles": 2,
+  "defaultReflections": 1,
+  "exactReflectionMode": 2,
+  "scenes": [
+    {
+      "nightRain": false,
+      "before": {
+        "triangles": 350206,
+        "calls": 347,
+        "reflectionPass": []
+      },
+      "after": {
+        "triangles": 358611,
+        "calls": 345,
+        "reflectionPass": []
+      }
+    },
+    {
+      "nightRain": true,
+      "before": {
+        "triangles": 589668,
+        "calls": 601,
+        "reflectionPass": [
+          [
+            88485,
+            146
+          ]
+        ]
+      },
+      "after": {
+        "triangles": 498512,
+        "calls": 453,
+        "reflectionPass": []
+      }
+    }
+  ]
+}

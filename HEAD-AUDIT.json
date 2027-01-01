@@ -1,0 +1,50 @@
+[
+  {
+    "lod": "garage",
+    "counts": {
+      "head_light_lens": {
+        "housing_or_cover_triangles": 66,
+        "other_triangles": 3840,
+        "same_total": true
+      },
+      "head_light_reflector": {
+        "housing_or_cover_triangles": 326,
+        "other_triangles": 348,
+        "same_total": true
+      },
+      "projector_bezels": {
+        "new_triangles": 256,
+        "count": 4
+      },
+      "perimeter_gasket": {
+        "new_triangles": 60
+      }
+    },
+    "sha256": "203d408c58196c5e71d16a582a0f09b3c8aabe2556366532b79f1c0a21d3eed6",
+    "original_vertices_textures_unchanged": true
+  },
+  {
+    "lod": "race",
+    "counts": {
+      "head_light_lens": {
+        "housing_or_cover_triangles": 66,
+        "other_triangles": 3136,
+        "same_total": true
+      },
+      "head_light_reflector": {
+        "housing_or_cover_triangles": 280,
+        "other_triangles": 272,
+        "same_total": true
+      },
+      "projector_bezels": {
+        "new_triangles": 256,
+        "count": 4
+      },
+      "perimeter_gasket": {
+        "new_triangles": 60
+      }
+    },
+    "sha256": "d8637ea15e7af474c2166dfa2941b13a2e9602034e77b1008ecce4c1cc76c308",
+    "original_vertices_textures_unchanged": true
+  }
+]
